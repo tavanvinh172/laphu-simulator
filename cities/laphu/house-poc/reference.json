@@ -1,0 +1,2271 @@
+{
+ "name": "Nhà góc ngõ có trụ viền đỏ",
+ "overture": {
+  "id": "442ccd1e-ec93-44c2-b100-90792dd9c6e2",
+  "release": "2026-12-16.0",
+  "source": "Google Open Buildings via Overture",
+  "localRoofprint": [
+   [
+    42.86,
+    64.12
+   ],
+   [
+    59.1,
+    59.65
+   ],
+   [
+    57.71,
+    54.62
+   ],
+   [
+    41.48,
+    59.09
+   ],
+   [
+    42.86,
+    64.12
+   ]
+  ],
+  "status": "Candidate roofprint from the previous spatial join. The visible canopy and porch extend beyond it. Regional registration remains uncertain and the photo mesh is not warped to the roofprint."
+ },
+ "anchor": [
+  48.72,
+  71.73
+ ],
+ "spawn": {
+  "x": 50.05,
+  "z": 79.5,
+  "target": [
+   50.45,
+   3.7,
+   70.55
+  ]
+ },
+ "collision": [
+  [
+   46.4,
+   68.3
+  ],
+  [
+   47.25,
+   71.12
+  ],
+  [
+   47.71,
+   71.36
+  ],
+  [
+   48.12,
+   69.99
+  ],
+  [
+   49.62,
+   70.65
+  ],
+  [
+   49.48,
+   72.15
+  ],
+  [
+   50.14,
+   72.5
+  ],
+  [
+   59.1,
+   68.88
+  ],
+  [
+   58.05,
+   65.62
+  ],
+  [
+   46.4,
+   68.3
+  ]
+ ],
+ "comparisonViews": [
+  "3634175706844496",
+  "1032166334733908",
+  "7026511420742354",
+  "6878686365543355"
+ ],
+ "tracks": {
+  "left_pier_ground": {
+   "3634175706844496": [
+    278,
+    791
+   ],
+   "1032166334733908": [
+    379,
+    723
+   ],
+   "1041426900431907": [
+    431,
+    706
+   ]
+  },
+  "right_pier_ground": {
+   "3634175706844496": [
+    560,
+    846
+   ],
+   "1032166334733908": [
+    548,
+    746
+   ],
+   "1041426900431907": [
+    598,
+    717
+   ]
+  },
+  "right_pier_cap": {
+   "3634175706844496": [
+    551,
+    442
+   ],
+   "1032166334733908": [
+    542,
+    508
+   ],
+   "1041426900431907": [
+    589,
+    524
+   ]
+  },
+  "front_grille_floor": {
+   "3634175706844496": [
+    979,
+    619
+   ],
+   "1032166334733908": [
+    833,
+    616
+   ],
+   "1041426900431907": [
+    813,
+    613
+   ]
+  },
+  "board_tl": {
+   "3634175706844496": [
+    999,
+    542
+   ],
+   "1032166334733908": [
+    837,
+    568
+   ],
+   "1041426900431907": [
+    818,
+    575
+   ]
+  },
+  "board_tr": {
+   "3634175706844496": [
+    1095,
+    542
+   ],
+   "1032166334733908": [
+    916,
+    565
+   ],
+   "1041426900431907": [
+    877,
+    573
+   ]
+  },
+  "board_br": {
+   "3634175706844496": [
+    1120,
+    640
+   ],
+   "1032166334733908": [
+    930,
+    632
+   ],
+   "1041426900431907": [
+    886,
+    628
+   ]
+  },
+  "board_bl": {
+   "3634175706844496": [
+    1020,
+    646
+   ],
+   "1032166334733908": [
+    850,
+    635
+   ],
+   "1041426900431907": [
+    826,
+    629
+   ]
+  },
+  "plinth_top_left": {
+   "3634175706844496": [
+    612,
+    640
+   ],
+   "1032166334733908": [
+    575,
+    632
+   ],
+   "1041426900431907": [
+    619,
+    625
+   ]
+  },
+  "roof_left": {
+   "3634175706844496": [
+    421,
+    144
+   ],
+   "1032166334733908": [
+    461,
+    247
+   ],
+   "1041426900431907": [
+    464,
+    275
+   ]
+  },
+  "awning_tip_left": {
+   "3634175706844496": [
+    221,
+    245
+   ],
+   "1032166334733908": [
+    345,
+    395
+   ],
+   "1041426900431907": [
+    438,
+    432
+   ]
+  },
+  "front_grille_upper_left": {
+   "3634175706844496": [
+    534,
+    311
+   ],
+   "1032166334733908": [
+    532,
+    424
+   ],
+   "1041426900431907": [
+    589,
+    449
+   ]
+  },
+  "side_join_grille_base": {
+   "7026511420742354": [
+    166,
+    639
+   ],
+   "308046602061256": [
+    422,
+    635
+   ],
+   "881304290241660": [
+    379,
+    672
+   ],
+   "6878686365543355": [
+    646,
+    613
+   ],
+   "1063484284806251": [
+    707,
+    628
+   ]
+  },
+  "side_join_upper": {
+   "308046602061256": [
+    468,
+    137
+   ],
+   "6878686365543355": [
+    646,
+    255
+   ],
+   "1063484284806251": [
+    693,
+    187
+   ]
+  },
+  "upper_roof_right": {
+   "1032166334733908": [
+    710,
+    250
+   ],
+   "1041426900431907": [
+    682,
+    291
+   ],
+   "1410822449858628": [
+    672,
+    327
+   ]
+  },
+  "gable_ridge": {
+   "1041426900431907": [
+    871,
+    182
+   ],
+   "1410822449858628": [
+    816,
+    270
+   ]
+  },
+  "gable_emblem": {
+   "1041426900431907": [
+    877,
+    233
+   ],
+   "1410822449858628": [
+    822,
+    310
+   ]
+  },
+  "gable_left_cap": {
+   "1041426900431907": [
+    789,
+    274
+   ],
+   "1410822449858628": [
+    748,
+    342
+   ]
+  },
+  "gate_pier_left_cap": {
+   "3634175706844496": [
+    340,
+    484
+   ],
+   "1032166334733908": [
+    420,
+    530
+   ],
+   "1041426900431907": [
+    462,
+    541
+   ]
+  }
+ },
+ "groundTracks": [
+  "left_pier_ground",
+  "right_pier_ground"
+ ],
+ "planes": {
+  "gate": {
+   "tracks": [
+    "left_pier_ground",
+    "right_pier_ground"
+   ],
+   "toward": [
+    -0.3,
+    0,
+    1
+   ]
+  },
+  "front": {
+   "tracks": [
+    "right_pier_ground",
+    "plinth_top_left",
+    "front_grille_floor",
+    "board_bl",
+    "board_tr"
+   ],
+   "toward": [
+    0.3,
+    0,
+    1
+   ]
+  },
+  "side": {
+   "tracks": [
+    "left_pier_ground",
+    "side_join_grille_base",
+    "side_join_upper"
+   ],
+   "toward": [
+    -1,
+    0,
+    0.2
+   ]
+  },
+  "arch-wall": {
+   "base": "front",
+   "translate": [
+    -3.3,
+    0,
+    -5.65
+   ],
+   "status": "upper wing plane from triangulated roof-left corner and observed frontage parallelism"
+  },
+  "gable": {
+   "tracks": [
+    "gable_ridge",
+    "gable_emblem",
+    "gable_left_cap"
+   ],
+   "toward": [
+    0.5,
+    0,
+    1
+   ]
+  },
+  "vestibule": {
+   "base": "gate",
+   "offset": -1.2,
+   "status": "estimated recess depth, visible through gate"
+  },
+  "leaf": {
+   "base": "gate",
+   "offset": -0.28,
+   "status": "estimated setback, photographed folded metal gate"
+  },
+  "eaves": {
+   "tracks": [
+    "side_join_upper",
+    "awning_tip_left",
+    "front_grille_upper_left"
+   ],
+   "vertical": false,
+   "status": "estimated slope through traced eave tip and side-lattice top"
+  },
+  "floor": {
+   "tracks": [
+    "left_pier_ground",
+    "right_pier_ground"
+   ],
+   "horizontal": true,
+   "rise": 0.055
+  },
+  "upper-recess": {
+   "base": "gable",
+   "offset": -0.95,
+   "status": "estimated veranda setback, visible surface"
+  },
+  "gable-back": {
+   "base": "gable",
+   "offset": -0.08,
+   "status": "estimated soffit continuation beneath the documented gable edge"
+  },
+  "arch-back": {
+   "base": "arch-wall",
+   "offset": -0.06,
+   "status": "estimated backing wall 6 cm behind the photo facade"
+  },
+  "side-back": {
+   "base": "side",
+   "offset": -0.03,
+   "status": "estimated upper west enclosure just behind the photographed wall"
+  },
+  "main-back": {
+   "base": "arch-wall",
+   "offset": -5.2,
+   "status": "estimated rear wall at the 5.2 m depth suggested by the Overture roofprint; registration uncertain"
+  },
+  "main-east": {
+   "tracks": [
+    "east_south",
+    "east_north"
+   ],
+   "toward": [
+    1,
+    0,
+    0
+   ],
+   "status": "estimated east closure wall; tree-occluded in photos"
+  },
+  "wing-west": {
+   "tracks": [
+    "wing_west_front",
+    "wing_west_back"
+   ],
+   "toward": [
+    -1,
+    0,
+    0
+   ],
+   "status": "estimated veranda wing west side at the photographed left column line"
+  },
+  "wing-east": {
+   "tracks": [
+    "wing_east_front",
+    "wing_east_back"
+   ],
+   "toward": [
+    1,
+    0,
+    0
+   ],
+   "status": "estimated tree-occluded east wall of the veranda wing, tucked behind the projected tree plane"
+  },
+  "roof": {
+   "tracks": [
+    "gable_ridge",
+    "upper_roof_right"
+   ],
+   "horizontal": true,
+   "status": "texture orientation plane for estimated roof surfaces"
+  },
+  "upper-recess-back": {
+   "base": "upper-recess",
+   "offset": -0.12,
+   "status": "estimated backing behind the photographed recessed veranda wall"
+  },
+  "front-back": {
+   "base": "front",
+   "offset": -0.02,
+   "status": "estimated plaster band immediately behind the photographed right wall"
+  }
+ },
+ "patches": [
+  {
+   "name": "Front plaster and red-framed infill",
+   "photo": "3634175706844496",
+   "plane": "front",
+   "outline": [
+    [
+     571,
+     625
+    ],
+    [
+     987,
+     615
+    ],
+    [
+     1015,
+     782
+    ],
+    [
+     566,
+     846
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane",
+   "holes": [
+    [
+     [
+      661,
+      618
+     ],
+     [
+      685,
+      619
+     ],
+     [
+      698,
+      824
+     ],
+     [
+      669,
+      828
+     ]
+    ],
+    [
+     [
+      738,
+      615
+     ],
+     [
+      757,
+      615
+     ],
+     [
+      781,
+      808
+     ],
+     [
+      756,
+      815
+     ]
+    ],
+    [
+     [
+      604,
+      780
+     ],
+     [
+      674,
+      778
+     ],
+     [
+      678,
+      855
+     ],
+     [
+      608,
+      853
+     ]
+    ]
+   ],
+   "fillFrom": [
+    {
+     "photo": "347087154635886",
+     "outline": [
+      [
+       779,
+       636
+      ],
+      [
+       1074,
+       631
+      ],
+      [
+       1125,
+       822
+      ],
+      [
+       792,
+       893
+      ]
+     ],
+     "holes": [
+      [
+       [
+        852,
+        642
+       ],
+       [
+        875,
+        641
+       ],
+       [
+        896,
+        830
+       ],
+       [
+        868,
+        837
+       ]
+      ],
+      [
+       [
+        920,
+        640
+       ],
+       [
+        944,
+        639
+       ],
+       [
+        973,
+        843
+       ],
+       [
+        945,
+        847
+       ]
+      ],
+      [
+       [
+        833,
+        809
+       ],
+       [
+        905,
+        808
+       ],
+       [
+        910,
+        900
+       ],
+       [
+        835,
+        900
+       ]
+      ]
+     ]
+    }
+   ],
+   "retainSourceAtGaps": true
+  },
+  {
+   "name": "Front metal grille",
+   "photo": "3634175706844496",
+   "plane": "front",
+   "outline": [
+    [
+     536,
+     306
+    ],
+    [
+     922,
+     305
+    ],
+    [
+     979,
+     618
+    ],
+    [
+     584,
+     630
+    ],
+    [
+     588,
+     474
+    ],
+    [
+     548,
+     447
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane",
+   "holes": [
+    [
+     [
+      632,
+      316
+     ],
+     [
+      669,
+      313
+     ],
+     [
+      687,
+      630
+     ],
+     [
+      666,
+      632
+     ]
+    ],
+    [
+     [
+      698,
+      430
+     ],
+     [
+      762,
+      432
+     ],
+     [
+      778,
+      624
+     ],
+     [
+      749,
+      628
+     ]
+    ]
+   ],
+   "fillFrom": [
+    {
+     "photo": "347087154635886",
+     "outline": [
+      [
+       698,
+       250
+      ],
+      [
+       1032,
+       320
+      ],
+      [
+       1075,
+       615
+      ],
+      [
+       774,
+       641
+      ]
+     ],
+     "holes": [
+      [
+       [
+        808,
+        278
+       ],
+       [
+        839,
+        277
+       ],
+       [
+        878,
+        642
+       ],
+       [
+        853,
+        645
+       ]
+      ],
+      [
+       [
+        875,
+        411
+       ],
+       [
+        932,
+        407
+       ],
+       [
+        955,
+        634
+       ],
+       [
+        927,
+        639
+       ]
+      ]
+     ]
+    }
+   ],
+   "retainSourceAtGaps": true
+  },
+  {
+   "name": "Right plaster wall with side shutter",
+   "photo": "1032166334733908",
+   "plane": "front",
+   "outline": [
+    [
+     830,
+     573
+    ],
+    [
+     833,
+     520
+    ],
+    [
+     866,
+     507
+    ],
+    [
+     907,
+     487
+    ],
+    [
+     1003,
+     476
+    ],
+    [
+     1114,
+     473
+    ],
+    [
+     1138,
+     704
+    ],
+    [
+     835,
+     734
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane",
+   "holes": [
+    [
+     [
+      836,
+      564
+     ],
+     [
+      920,
+      564
+     ],
+     [
+      932,
+      635
+     ],
+     [
+      846,
+      640
+     ]
+    ]
+   ],
+   "retainSourceAtGaps": true
+  },
+  {
+   "name": "Attached notice board",
+   "photo": "1032166334733908",
+   "plane": "front",
+   "outline": [
+    [
+     838,
+     569
+    ],
+    [
+     916,
+     567
+    ],
+    [
+     928,
+     631
+    ],
+    [
+     850,
+     635
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "Left red-trim pier",
+   "photo": "347087154635886",
+   "plane": "gate",
+   "outline": [
+    [
+     319,
+     449
+    ],
+    [
+     392,
+     448
+    ],
+    [
+     354,
+     821
+    ],
+    [
+     290,
+     860
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "Right red-trim pier",
+   "photo": "347087154635886",
+   "plane": "gate",
+   "outline": [
+    [
+     663,
+     421
+    ],
+    [
+     745,
+     411
+    ],
+    [
+     788,
+     897
+    ],
+    [
+     697,
+     881
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "Grille transom above entrance",
+   "photo": "347087154635886",
+   "plane": "gate",
+   "outline": [
+    [
+     372,
+     307
+    ],
+    [
+     680,
+     250
+    ],
+    [
+     704,
+     414
+    ],
+    [
+     376,
+     453
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "Left folded metal gate leaf",
+   "photo": "347087154635886",
+   "plane": "leaf",
+   "outline": [
+    [
+     418,
+     484
+    ],
+    [
+     482,
+     475
+    ],
+    [
+     500,
+     791
+    ],
+    [
+     460,
+     811
+    ],
+    [
+     401,
+     812
+    ]
+   ],
+   "confidence": "estimated hinge setback"
+  },
+  {
+   "name": "Right folded metal gate leaf",
+   "photo": "347087154635886",
+   "plane": "leaf",
+   "outline": [
+    [
+     614,
+     472
+    ],
+    [
+     668,
+     466
+    ],
+    [
+     695,
+     836
+    ],
+    [
+     615,
+     832
+    ]
+   ],
+   "confidence": "estimated hinge setback"
+  },
+  {
+   "name": "Recess visible through the gate",
+   "photo": "347087154635886",
+   "plane": "vestibule",
+   "outline": [
+    [
+     494,
+     449
+    ],
+    [
+     614,
+     440
+    ],
+    [
+     615,
+     704
+    ],
+    [
+     501,
+     704
+    ]
+   ],
+   "confidence": "estimated depth, source pixels"
+  },
+  {
+   "name": "Terracotta tiled threshold",
+   "photo": "347087154635886",
+   "plane": "floor",
+   "outline": [
+    [
+     398,
+     809
+    ],
+    [
+     694,
+     838
+    ],
+    [
+     791,
+     899
+    ],
+    [
+     278,
+     898
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "Sheet-metal awning underside",
+   "photo": "347087154635886",
+   "plane": "eaves",
+   "outline": [
+    [
+     351,
+     66
+    ],
+    [
+     815,
+     186
+    ],
+    [
+     1118,
+     280
+    ],
+    [
+     1040,
+     326
+    ],
+    [
+     685,
+     249
+    ],
+    [
+     376,
+     317
+    ]
+   ],
+   "confidence": "estimated slope, traced outline"
+  },
+  {
+   "name": "West side painted base",
+   "photo": "6878686365543355",
+   "plane": "side",
+   "outline": [
+    [
+     648,
+     615
+    ],
+    [
+     888,
+     611
+    ],
+    [
+     935,
+     746
+    ],
+    [
+     647,
+     819
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "West side metal lattice",
+   "photo": "308046602061256",
+   "plane": "side",
+   "outline": [
+    [
+     471,
+     130
+    ],
+    [
+     963,
+     223
+    ],
+    [
+     1024,
+     611
+    ],
+    [
+     424,
+     634
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane",
+   "holes": [
+    [
+     [
+      464,
+      118
+     ],
+     [
+      485,
+      120
+     ],
+     [
+      453,
+      633
+     ],
+     [
+      420,
+      640
+     ]
+    ]
+   ],
+   "fillFrom": [
+    {
+     "photo": "6878686365543355",
+     "outline": [
+      [
+       650,
+       282
+      ],
+      [
+       871,
+       431
+      ],
+      [
+       893,
+       613
+      ],
+      [
+       647,
+       615
+      ]
+     ],
+     "holes": [
+      [
+       [
+        666,
+        490
+       ],
+       [
+        870,
+        456
+       ],
+       [
+        890,
+        511
+       ],
+       [
+        651,
+        551
+       ]
+      ]
+     ]
+    }
+   ],
+   "retainSourceAtGaps": true
+  },
+  {
+   "name": "West wall plaster and louver",
+   "photo": "6878686365543355",
+   "plane": "side",
+   "outline": [
+    [
+     0,
+     177
+    ],
+    [
+     196,
+     37
+    ],
+    [
+     646,
+     258
+    ],
+    [
+     649,
+     818
+    ],
+    [
+     378,
+     898
+    ],
+    [
+     0,
+     899
+    ]
+   ],
+   "confidence": "wall plane measured at grille seam"
+  },
+  {
+   "name": "Upper arches, twin windows and decorated eaves",
+   "photo": "1410822449858628",
+   "plane": "arch-wall",
+   "outline": [
+    [
+     487,
+     319
+    ],
+    [
+     669,
+     324
+    ],
+    [
+     690,
+     351
+    ],
+    [
+     690,
+     468
+    ],
+    [
+     505,
+     481
+    ],
+    [
+     491,
+     456
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane",
+   "holes": [
+    [
+     [
+      521,
+      322
+     ],
+     [
+      527,
+      322
+     ],
+     [
+      602,
+      475
+     ],
+     [
+      586,
+      474
+     ]
+    ],
+    [
+     [
+      516,
+      373
+     ],
+     [
+      535,
+      369
+     ],
+     [
+      552,
+      452
+     ],
+     [
+      524,
+      465
+     ]
+    ]
+   ],
+   "fillFrom": [
+    {
+     "photo": "1041426900431907",
+     "outline": [
+      [
+       462,
+       278
+      ],
+      [
+       679,
+       287
+      ],
+      [
+       698,
+       357
+      ],
+      [
+       695,
+       435
+      ],
+      [
+       474,
+       429
+      ]
+     ],
+     "holes": [
+      [
+       [
+        469,
+        297
+       ],
+       [
+        489,
+        297
+       ],
+       [
+        516,
+        425
+       ],
+       [
+        491,
+        430
+       ]
+      ],
+      [
+       [
+        550,
+        328
+       ],
+       [
+        572,
+        328
+       ],
+       [
+        604,
+        436
+       ],
+       [
+        577,
+        436
+       ]
+      ]
+     ]
+    }
+   ],
+   "retainSourceAtGaps": true
+  },
+  {
+   "name": "Tiled gable and decorative medallion",
+   "photo": "1041426900431907",
+   "plane": "gable",
+   "outline": [
+    [
+     758,
+     246
+    ],
+    [
+     873,
+     184
+    ],
+    [
+     919,
+     195
+    ],
+    [
+     990,
+     232
+    ],
+    [
+     969,
+     272
+    ],
+    [
+     914,
+     277
+    ],
+    [
+     804,
+     268
+    ],
+    [
+     782,
+     279
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "Upper veranda column",
+   "photo": "1041426900431907",
+   "plane": "gable",
+   "outline": [
+    [
+     783,
+     271
+    ],
+    [
+     796,
+     270
+    ],
+    [
+     811,
+     393
+    ],
+    [
+     792,
+     400
+    ]
+   ],
+   "confidence": "projected-from-multi-view-plane"
+  },
+  {
+   "name": "Recessed upper veranda wall",
+   "photo": "1410822449858628",
+   "plane": "upper-recess",
+   "outline": [
+    [
+     685,
+     388
+    ],
+    [
+     728,
+     345
+    ],
+    [
+     790,
+     338
+    ],
+    [
+     862,
+     348
+    ],
+    [
+     900,
+     372
+    ],
+    [
+     935,
+     410
+    ],
+    [
+     952,
+     470
+    ],
+    [
+     930,
+     520
+    ],
+    [
+     880,
+     545
+    ],
+    [
+     820,
+     548
+    ],
+    [
+     770,
+     540
+    ],
+    [
+     735,
+     505
+    ],
+    [
+     705,
+     470
+    ]
+   ],
+   "confidence": "estimated setback, visible veranda wall, balcony and the real tree covering its right side in the source view"
+  },
+  {
+   "name": "Veranda junction and balcony sill",
+   "photo": "1041426900431907",
+   "plane": "gable-back",
+   "outline": [
+    [
+     694,
+     355
+    ],
+    [
+     743,
+     303
+    ],
+    [
+     779,
+     271
+    ],
+    [
+     794,
+     275
+    ],
+    [
+     765,
+     359
+    ],
+    [
+     757,
+     413
+    ],
+    [
+     721,
+     442
+    ],
+    [
+     699,
+     438
+    ]
+   ],
+   "confidence": "photographed junction with estimated soffit setback"
+  },
+  {
+   "name": "Concrete at the street threshold",
+   "photo": "1032166334733908",
+   "plane": "floor",
+   "outline": [
+    [
+     223,
+     745
+    ],
+    [
+     373,
+     731
+    ],
+    [
+     509,
+     754
+    ],
+    [
+     693,
+     744
+    ],
+    [
+     950,
+     726
+    ],
+    [
+     1164,
+     725
+    ],
+    [
+     1199,
+     858
+    ],
+    [
+     1198,
+     899
+    ],
+    [
+     195,
+     899
+    ]
+   ],
+   "confidence": "photo-projected adjoining street patch, exterior context only"
+  },
+  {
+   "name": "West upper wall above the cornice",
+   "photo": "6878686365543355",
+   "plane": "side",
+   "outline": [
+    [
+     260,
+     0
+    ],
+    [
+     637,
+     0
+    ],
+    [
+     650,
+     262
+    ],
+    [
+     646,
+     258
+    ],
+    [
+     260,
+     70
+    ]
+   ],
+   "confidence": "projected from the photographed west side; real wall strip above the cornice to frame top"
+  },
+  {
+   "name": "Estimated main front backing wall",
+   "photo": "6878686365543355",
+   "swatch": [
+    230,
+    280,
+    600,
+    760
+   ],
+   "swatchRepeat": true,
+   "plane": "arch-back",
+   "vertices": [
+    [
+     46.93,
+     0,
+     66.704
+    ],
+    [
+     53.5,
+     0,
+     64.566
+    ],
+    [
+     53.5,
+     11.72,
+     64.566
+    ],
+    [
+     46.93,
+     11.72,
+     66.704
+    ]
+   ],
+   "confidence": "estimated enclosure: plain plaster sampled from this house, clipped at the measured west wall corner so it does not project into the open side gap"
+  },
+  {
+   "name": "Estimated main west wall and upper flank",
+   "photo": "6878686365543355",
+   "swatch": [
+    230,
+    280,
+    600,
+    760
+   ],
+   "swatchRepeat": true,
+   "plane": "side-back",
+   "vertices": [
+    [
+     46.57410561,
+     0,
+     62.4
+    ],
+    [
+     46.960892609999995,
+     0,
+     67.05
+    ],
+    [
+     46.960892609999995,
+     11.72,
+     67.05
+    ],
+    [
+     46.57410561,
+     11.72,
+     62.4
+    ]
+   ],
+   "confidence": "estimated enclosure behind real west wall photo; plaster texture sampled from this house",
+   "swatchTint": [
+    1.0,
+    0.99,
+    0.97
+   ]
+  },
+  {
+   "name": "Estimated main rear wall",
+   "photo": "6878686365543355",
+   "swatch": [
+    230,
+    280,
+    600,
+    760
+   ],
+   "swatchRepeat": true,
+   "swatchTint": [
+    1.0,
+    0.99,
+    0.96
+   ],
+   "plane": "main-back",
+   "vertices": [
+    [
+     46.5,
+     0,
+     61.96
+    ],
+    [
+     53.5,
+     0,
+     59.68
+    ],
+    [
+     53.5,
+     11.72,
+     59.68
+    ],
+    [
+     46.5,
+     11.72,
+     61.96
+    ]
+   ],
+   "confidence": "estimated enclosure for unphotographed rear; plaster texture sampled from this house"
+  },
+  {
+   "name": "Estimated main east wall",
+   "photo": "6878686365543355",
+   "swatch": [
+    230,
+    280,
+    600,
+    760
+   ],
+   "swatchRepeat": true,
+   "swatchTint": [
+    1.0,
+    0.99,
+    0.96
+   ],
+   "plane": "main-east",
+   "vertices": [
+    [
+     53.5,
+     0,
+     59.68
+    ],
+    [
+     53.5,
+     0,
+     64.58
+    ],
+    [
+     53.5,
+     11.72,
+     64.58
+    ],
+    [
+     53.5,
+     11.72,
+     59.68
+    ]
+   ],
+   "confidence": "estimated enclosure for tree-occluded east side; plaster texture sampled from this house"
+  },
+  {
+   "name": "Estimated main roof front slope",
+   "plane": "roof",
+   "vertices": [
+    [
+     46.65,
+     11.72,
+     67.1
+    ],
+    [
+     53.89,
+     11.72,
+     64.94
+    ],
+    [
+     52.88,
+     12.6,
+     62.46
+    ],
+    [
+     47.32,
+     12.6,
+     64.11
+    ]
+   ],
+   "confidence": "estimated hip roof above measured facade and triangulated ridge height; tile texture sampled from this house",
+   "photo": "6878686365543355",
+   "swatchQuad": [
+    [
+     68,
+     112
+    ],
+    [
+     232,
+     150
+    ],
+    [
+     238,
+     184
+    ],
+    [
+     68,
+     158
+    ]
+   ],
+   "swatchSize": [
+    320,
+    90
+   ],
+   "swatchRepeat": true,
+   "swatchScale": 0.55,
+   "swatchTint": [
+    1.35,
+    1.22,
+    1.2
+   ]
+  },
+  {
+   "name": "Estimated main roof back slope",
+   "plane": "roof",
+   "vertices": [
+    [
+     46.15,
+     11.72,
+     61.68
+    ],
+    [
+     53.71,
+     11.72,
+     59.42
+    ],
+    [
+     52.88,
+     12.6,
+     62.46
+    ],
+    [
+     47.32,
+     12.6,
+     64.11
+    ]
+   ],
+   "confidence": "estimated hip roof for unphotographed back slope; tile texture sampled from this house",
+   "photo": "6878686365543355",
+   "swatchQuad": [
+    [
+     68,
+     112
+    ],
+    [
+     232,
+     150
+    ],
+    [
+     238,
+     184
+    ],
+    [
+     68,
+     158
+    ]
+   ],
+   "swatchSize": [
+    320,
+    90
+   ],
+   "swatchRepeat": true,
+   "swatchScale": 0.55,
+   "swatchTint": [
+    1.35,
+    1.22,
+    1.2
+   ]
+  },
+  {
+   "name": "Estimated main roof west hip",
+   "plane": "roof",
+   "vertices": [
+    [
+     46.65,
+     11.72,
+     67.1
+    ],
+    [
+     46.15,
+     11.72,
+     61.68
+    ],
+    [
+     47.32,
+     12.6,
+     64.11
+    ]
+   ],
+   "confidence": "estimated hip roof side for unphotographed west slope; tile texture sampled from this house",
+   "photo": "6878686365543355",
+   "swatchQuad": [
+    [
+     68,
+     112
+    ],
+    [
+     232,
+     150
+    ],
+    [
+     238,
+     184
+    ],
+    [
+     68,
+     158
+    ]
+   ],
+   "swatchSize": [
+    320,
+    90
+   ],
+   "swatchRepeat": true,
+   "swatchScale": 0.55,
+   "swatchTint": [
+    1.35,
+    1.22,
+    1.2
+   ]
+  },
+  {
+   "name": "Estimated main roof east hip",
+   "plane": "roof",
+   "vertices": [
+    [
+     53.89,
+     11.72,
+     64.94
+    ],
+    [
+     53.71,
+     11.72,
+     59.42
+    ],
+    [
+     52.88,
+     12.6,
+     62.46
+    ]
+   ],
+   "confidence": "estimated hip roof side for unphotographed east slope; tile texture sampled from this house",
+   "photo": "6878686365543355",
+   "swatchQuad": [
+    [
+     68,
+     112
+    ],
+    [
+     232,
+     150
+    ],
+    [
+     238,
+     184
+    ],
+    [
+     68,
+     158
+    ]
+   ],
+   "swatchSize": [
+    320,
+    90
+   ],
+   "swatchRepeat": true,
+   "swatchScale": 0.55,
+   "swatchTint": [
+    1.35,
+    1.22,
+    1.2
+   ]
+  },
+  {
+   "name": "Estimated veranda wing roof west slope",
+   "plane": "roof",
+   "vertices": [
+    [
+     55.1,
+     9.78,
+     71.36
+    ],
+    [
+     55.1,
+     9.78,
+     65.2
+    ],
+    [
+     53.05,
+     7.78,
+     65.2
+    ],
+    [
+     53.05,
+     7.78,
+     71.36
+    ]
+   ],
+   "confidence": "estimated cross-gable roof behind the photographed gable; tile texture sampled from this house",
+   "photo": "6878686365543355",
+   "swatchQuad": [
+    [
+     68,
+     112
+    ],
+    [
+     232,
+     150
+    ],
+    [
+     238,
+     184
+    ],
+    [
+     68,
+     158
+    ]
+   ],
+   "swatchSize": [
+    320,
+    90
+   ],
+   "swatchRepeat": true,
+   "swatchScale": 0.55,
+   "swatchTint": [
+    1.35,
+    1.22,
+    1.2
+   ]
+  },
+  {
+   "name": "Estimated veranda wing roof east slope",
+   "plane": "roof",
+   "vertices": [
+    [
+     55.1,
+     9.78,
+     71.36
+    ],
+    [
+     58.05,
+     7.78,
+     71.36
+    ],
+    [
+     58.05,
+     7.78,
+     65.2
+    ],
+    [
+     55.1,
+     9.78,
+     65.2
+    ]
+   ],
+   "confidence": "estimated cross-gable roof behind the photographed gable; tile texture sampled from this house",
+   "photo": "6878686365543355",
+   "swatchQuad": [
+    [
+     68,
+     112
+    ],
+    [
+     232,
+     150
+    ],
+    [
+     238,
+     184
+    ],
+    [
+     68,
+     158
+    ]
+   ],
+   "swatchSize": [
+    320,
+    90
+   ],
+   "swatchRepeat": true,
+   "swatchScale": 0.55,
+   "swatchTint": [
+    1.35,
+    1.22,
+    1.2
+   ]
+  },
+  {
+   "name": "Estimated veranda wing west wall",
+   "photo": "6878686365543355",
+   "swatch": [
+    230,
+    280,
+    600,
+    760
+   ],
+   "swatchRepeat": true,
+   "swatchTint": [
+    1.05,
+    1.03,
+    0.98
+   ],
+   "plane": "wing-west",
+   "vertices": [
+    [
+     53.9,
+     0,
+     65.2
+    ],
+    [
+     53.9,
+     0,
+     71.0
+    ],
+    [
+     53.9,
+     7.8,
+     71.0
+    ],
+    [
+     53.9,
+     7.8,
+     65.2
+    ]
+   ],
+   "confidence": "estimated enclosure behind porch roof and gable junction; plaster texture sampled from this house"
+  },
+  {
+   "name": "Estimated veranda wing east wall",
+   "photo": "6878686365543355",
+   "swatch": [
+    230,
+    280,
+    600,
+    760
+   ],
+   "swatchRepeat": true,
+   "swatchTint": [
+    1.05,
+    1.03,
+    0.98
+   ],
+   "plane": "wing-east",
+   "vertices": [
+    [
+     57.2,
+     0,
+     65.2
+    ],
+    [
+     57.2,
+     0,
+     69.5
+    ],
+    [
+     57.2,
+     7.8,
+     69.5
+    ],
+    [
+     57.2,
+     7.8,
+     65.2
+    ]
+   ],
+   "confidence": "estimated enclosure for tree-occluded east side of wing; plaster texture sampled from this house"
+  },
+  {
+   "name": "Estimated veranda backing wall",
+   "photo": "6878686365543355",
+   "swatch": [
+    230,
+    280,
+    570,
+    560
+   ],
+   "swatchRepeat": true,
+   "swatchTint": [
+    1.06,
+    1.03,
+    0.98
+   ],
+   "plane": "upper-recess-back",
+   "vertices": [
+    [
+     53.4,
+     3.35,
+     70.2720983
+    ],
+    [
+     58.0,
+     3.35,
+     70.1077403
+    ],
+    [
+     58.0,
+     8.35,
+     70.1077403
+    ],
+    [
+     53.4,
+     8.35,
+     70.2720983
+    ]
+   ],
+   "confidence": "estimated backing behind photographed recessed veranda wall and under tree; plaster texture sampled from this house"
+  }
+ ],
+ "uncertainty": [
+  "Texture pixels come from credited Mapillary views. The gate is a folding metal gate, and there is no evidence for a roller shutter on this house.",
+  "Absolute plan is tied to the Mapillary SfM coordinates, not to a survey. Relative sizes come from triangulated features and planar photo projection.",
+  "The unphotographed back, rear roof slopes and tree-occluded east side are enclosed with plain, clearly labelled estimated surfaces carrying plaster or roof-tile pixels sampled from this house itself; interiors beyond the visible entry stay open. Corrugated awning slope, porch and door recesses, and the collision outline are approximations.",
+  "Tree-covered and unphotographed areas are enclosed only with plain surfaces carrying plaster or roof-tile pixels sampled from this house itself; no windows, doors or ornaments are invented there, and every such surface is labelled estimated in house.json.",
+  "The veranda tree is projected together with the recessed veranda wall from view 1410822449858628 onto the estimated veranda setback plane; it is a photo projection of real foliage, not a modelled tree."
+ ],
+ "points": {
+  "east_south": [
+   53.5,
+   0,
+   64.58
+  ],
+  "east_north": [
+   53.5,
+   0,
+   59.7
+  ],
+  "wing_west_front": [
+   53.9,
+   0,
+   71.0
+  ],
+  "wing_west_back": [
+   53.9,
+   0,
+   65.2
+  ],
+  "wing_east_front": [
+   57.2,
+   0,
+   69.5
+  ],
+  "wing_east_back": [
+   57.2,
+   0,
+   65.2
+  ]
+ }
+}

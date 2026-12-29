@@ -1,0 +1,123 @@
+{
+ "schemaVersion": 1,
+ "licence": "ODbL 1.0",
+ "source": "OpenStreetMap, Overture Maps Foundation, Mapillary",
+ "overture": {
+  "release": "2026-12-16.0",
+  "added": 21935,
+  "duplicates": 286
+ },
+ "imagery": {
+  "status": "reviewed-observations",
+  "coverage": {
+   "images": 27571,
+   "eligibleViews": 8630,
+   "analyzedViews": 0,
+   "pendingViews": 8630
+  },
+  "analyzedViews": 11,
+  "reviewedViews": 11,
+  "detections": 17,
+  "rejected": 8,
+  "matchedBuildings": 8,
+  "matchedOvertureBuildings": 8
+ },
+ "buildings": {
+  "total": 22641,
+  "photoSupported": 8,
+  "withoutPhoto": 22633
+ },
+ "furniture": {
+  "coverage": "city-scope",
+  "fetched": 58126,
+  "flat": 7657,
+  "ignored": 18518,
+  "byKind": {
+   "lamp": {
+    "detections": 9138,
+    "kept": 7438,
+    "placed": 4533
+   },
+   "pole": {
+    "detections": 8389,
+    "kept": 7529,
+    "placed": 4866
+   },
+   "sign": {
+    "detections": 9599,
+    "kept": 5711,
+    "placed": 3870
+   },
+   "bin": {
+    "detections": 1788,
+    "kept": 1659,
+    "placed": 1217
+   },
+   "junction-box": {
+    "detections": 1583,
+    "kept": 1382,
+    "placed": 900
+   },
+   "barrier": {
+    "detections": 76,
+    "kept": 0,
+    "placed": 0
+   },
+   "cone": {
+    "detections": 165,
+    "kept": 0,
+    "placed": 0
+   },
+   "hydrant": {
+    "detections": 181,
+    "kept": 179,
+    "placed": 121
+   },
+   "bench": {
+    "detections": 525,
+    "kept": 481,
+    "placed": 338
+   },
+   "traffic-light": {
+    "detections": 397,
+    "kept": 258,
+    "placed": 203
+   },
+   "crossing-light": {
+    "detections": 101,
+    "kept": 83,
+    "placed": 68
+   },
+   "bike-rack": {
+    "detections": 7,
+    "kept": 7,
+    "placed": 5
+   },
+   "parking-meter": {
+    "detections": 2,
+    "kept": 2,
+    "placed": 1
+   }
+  },
+  "quality": {
+   "fewImages": 0,
+   "old": 0,
+   "stale": 554,
+   "temporary": 346
+  },
+  "mergedDetections": 4372,
+  "signDetectionsAbsorbed": 1565,
+  "placement": {
+   "outside": 6027,
+   "building": 1641,
+   "carriageway": 939,
+   "snappedToPavement": 6857
+  },
+  "existing": {
+   "duplicate": 0,
+   "clash": 0,
+   "compared": 267
+  },
+  "placed": 16122
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "schemaVersion": 1,
+ "licence": "ODbL 1.0",
+ "sourceImagery": "Mapillary, CC BY-SA 4.0",
+ "observations": [
+  {
+   "view": {
+    "id": "1357733841520256-270",
+    "position": [
+     105.73160034767,
+     20.984054668567
+    ],
+    "xy": [
+     10.43,
+     -95.73
+    ],
+    "heading": 270,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.90530057790568,
+     -1.7171809834607,
+     1.7617316628709
+    ],
+    "captured": "2023-11-15T11:24:45.714Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "1357733841520256",
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.134,
+      "top": 0.035,
+      "right": 0.28,
+      "bottom": 0.699
+     },
+     "confidence": 0.96,
+     "wallColor": "#afa99b",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.158,
+        "top": 0.442,
+        "right": 0.262,
+        "bottom": 0.688
+       },
+       "color": "#4b6056",
+       "text": null
+      },
+      {
+       "type": "sign",
+       "box": {
+        "left": 0.158,
+        "top": 0.295,
+        "right": 0.263,
+        "bottom": 0.443
+       },
+       "color": "#dfdedb",
+       "text": null
+      },
+      {
+       "type": "window",
+       "box": {
+        "left": 0.211,
+        "top": 0.025,
+        "right": 0.252,
+        "bottom": 0.115
+       },
+       "color": "#5d707a",
+       "text": null
+      }
+     ]
+    },
+    {
+     "box": {
+      "left": 0.647,
+      "top": 0.008,
+      "right": 0.788,
+      "bottom": 0.659
+     },
+     "confidence": 0.88,
+     "wallColor": "#5b6265",
+     "material": "metal",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.696,
+        "top": 0.399,
+        "right": 0.775,
+        "bottom": 0.644
+       },
+       "color": "#383c37",
+       "text": null
+      }
+     ]
+    },
+    {
+     "box": {
+      "left": 0.523,
+      "top": 0.31,
+      "right": 0.606,
+      "bottom": 0.581
+     },
+     "confidence": 0.91,
+     "wallColor": "#b8b5a5",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.566,
+        "top": 0.416,
+        "right": 0.602,
+        "bottom": 0.572
+       },
+       "color": "#2c463c",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "1357733841520256-90",
+    "position": [
+     105.73160034767,
+     20.984054668567
+    ],
+    "xy": [
+     10.43,
+     -95.73
+    ],
+    "heading": 90,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.90530057790568,
+     -1.7171809834607,
+     1.7617316628709
+    ],
+    "captured": "2023-11-15T11:24:45.714Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "1357733841520256",
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.517,
+      "top": 0.126,
+      "right": 0.745,
+      "bottom": 0.755
+     },
+     "confidence": 0.94,
+     "wallColor": "#a7a79d",
+     "material": "render",
+     "roofMaterial": "metal",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.62,
+        "top": 0.255,
+        "right": 0.727,
+        "bottom": 0.703
+       },
+       "color": "#46554d",
+       "text": null
+      },
+      {
+       "type": "window",
+       "box": {
+        "left": 0.523,
+        "top": 0.445,
+        "right": 0.551,
+        "bottom": 0.516
+       },
+       "color": "#645e53",
+       "text": null
+      }
+     ]
+    },
+    {
+     "box": {
+      "left": 0.04,
+      "top": 0.085,
+      "right": 0.135,
+      "bottom": 0.61
+     },
+     "confidence": 0.92,
+     "wallColor": "#9c9a90",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.014,
+        "top": 0.299,
+        "right": 0.092,
+        "bottom": 0.591
+       },
+       "color": "#4b695f",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "1098062831181011-270",
+    "position": [
+     105.73163363381,
+     20.984559653421
+    ],
+    "xy": [
+     13.9,
+     -151.64
+    ],
+    "heading": 270,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.60440282995612,
+     1.7994308393861,
+     -1.6418928223215
+    ],
+    "captured": "2023-11-15T11:33:41.870Z",
+    "sequence": "GByteklH05TKEcPzmq6CRY",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "1098062831181011",
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.278,
+      "top": 0.004,
+      "right": 0.839,
+      "bottom": 0.989
+     },
+     "confidence": 0.96,
+     "wallColor": "#aeaba2",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.369,
+        "top": 0.14,
+        "right": 0.754,
+        "bottom": 0.979
+       },
+       "color": "#737d7d",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "1003697237405256-90",
+    "position": [
+     105.73194835931,
+     20.984115739527
+    ],
+    "xy": [
+     46.62,
+     -102.49
+    ],
+    "heading": 90,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.71208331855149,
+     -1.8771017449231,
+     1.8749074861162
+    ],
+    "captured": "2023-11-15T11:24:52.429Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "1003697237405256",
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.555,
+      "top": 0.258,
+      "right": 0.817,
+      "bottom": 0.646
+     },
+     "confidence": 0.97,
+     "wallColor": "#b9a785",
+     "material": "render",
+     "roofMaterial": "metal",
+     "roofColor": "#6c7d83",
+     "levels": 1,
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.627,
+        "top": 0.357,
+        "right": 0.804,
+        "bottom": 0.616
+       },
+       "color": "#333d40",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "3634175706844496-0",
+    "position": [
+     105.73198761169,
+     20.982496395074
+    ],
+    "xy": [
+     50.7,
+     76.79
+    ],
+    "heading": 0,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     1.6980460387649,
+     0.1511340926062,
+     0.60014510526058
+    ],
+    "captured": "2023-11-15T11:26:43.957Z",
+    "sequence": "hrOXaL9EF6Wz8f1SwRD2yH",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "3634175706844496",
+    "originalWidth": 4096,
+    "originalHeight": 2048,
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.166,
+      "top": 0.032,
+      "right": 0.87,
+      "bottom": 0.708
+     },
+     "confidence": 0.96,
+     "wallColor": "#c6c2aa",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.222,
+        "top": 0.357,
+        "right": 0.36,
+        "bottom": 0.693
+       },
+       "color": "#56534d",
+       "text": null
+      },
+      {
+       "type": "window",
+       "box": {
+        "left": 0.917,
+        "top": 0.32,
+        "right": 0.972,
+        "bottom": 0.51
+       },
+       "color": "#574d48",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "3161140307513958-90",
+    "position": [
+     105.73118832721,
+     20.98182992166
+    ],
+    "xy": [
+     -32.41,
+     150.58
+    ],
+    "heading": 90,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.64328572984878,
+     1.8175363683975,
+     -1.7739648147649
+    ],
+    "captured": "2023-11-15T12:30:53.195Z",
+    "sequence": "N0jJwQi4IWUBhMVSO6Y7cX",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "3161140307513958",
+    "originalWidth": 4096,
+    "originalHeight": 2048,
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.322,
+      "top": 0.041,
+      "right": 0.878,
+      "bottom": 0.691
+     },
+     "confidence": 0.97,
+     "wallColor": "#b3a390",
+     "material": "tile",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.457,
+        "top": 0.269,
+        "right": 0.805,
+        "bottom": 0.666
+       },
+       "color": "#564e43",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "648754017172158-90",
+    "position": [
+     105.73143850824,
+     20.979934623232
+    ],
+    "xy": [
+     -6.39,
+     360.42
+    ],
+    "heading": 90,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.57840320754071,
+     1.9253577854523,
+     -1.2537628280417
+    ],
+    "captured": "2023-11-15T12:32:28.039Z",
+    "sequence": "N0jJwQi4IWUBhMVSO6Y7cX",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "648754017172158",
+    "originalWidth": 4096,
+    "originalHeight": 2048,
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.389,
+      "top": 0.042,
+      "right": 0.996,
+      "bottom": 0.751
+     },
+     "confidence": 0.96,
+     "wallColor": "#c2ad94",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.513,
+        "top": 0.226,
+        "right": 0.988,
+        "bottom": 0.74
+       },
+       "color": "#999b8c",
+       "text": null
+      }
+     ]
+    },
+    {
+     "box": {
+      "left": 0.006,
+      "top": 0.008,
+      "right": 0.296,
+      "bottom": 0.714
+     },
+     "confidence": 0.89,
+     "wallColor": "#9a998b",
+     "material": "render",
+     "elements": [
+      {
+       "type": "sign",
+       "box": {
+        "left": 0.009,
+        "top": 0.015,
+        "right": 0.295,
+        "bottom": 0.121
+       },
+       "color": "#375141",
+       "text": "TU?N QUY?N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "773610431448793-195",
+    "position": [
+     105.73182878638,
+     20.982639310422
+    ],
+    "xy": [
+     34.19,
+     60.97
+    ],
+    "heading": 195,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.64497223134267,
+     -1.9682964923818,
+     1.9433328327363
+    ],
+    "captured": "2023-11-15T11:22:52.017Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "773610431448793",
+    "originalWidth": 4096,
+    "originalHeight": 2048,
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.188,
+      "top": 0.005,
+      "right": 0.846,
+      "bottom": 0.985
+     },
+     "confidence": 0.96,
+     "wallColor": "#cfcdc0",
+     "material": "render",
+     "elements": [
+      {
+       "type": "window",
+       "box": {
+        "left": 0.449,
+        "top": 0.091,
+        "right": 0.685,
+        "bottom": 0.632
+       },
+       "color": "#34484e",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "861554258852354-180",
+    "position": [
+     105.73247769013,
+     20.984159157652
+    ],
+    "xy": [
+     101.66,
+     -107.3
+    ],
+    "heading": 180,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     1.6555621979026,
+     0.66169172773355,
+     -0.40252158050027
+    ],
+    "captured": "2023-11-15T11:25:44.272Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "861554258852354",
+    "originalWidth": 4096,
+    "originalHeight": 2048,
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.066,
+      "top": 0.071,
+      "right": 0.984,
+      "bottom": 0.806
+     },
+     "confidence": 0.95,
+     "wallColor": "#c4c2b6",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.369,
+        "top": 0.281,
+        "right": 0.701,
+        "bottom": 0.782
+       },
+       "color": "#454340",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "3584703098463143-165",
+    "position": [
+     105.73103309043,
+     20.983063795196
+    ],
+    "xy": [
+     -48.55,
+     13.97
+    ],
+    "heading": 165,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.7075112941532,
+     1.7588641785549,
+     -1.6314631270487
+    ],
+    "captured": "2023-11-15T12:19:46.558Z",
+    "sequence": "LogxnBa9RFH46jJfAlckNT",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "3584703098463143",
+    "originalWidth": 4096,
+    "originalHeight": 2048,
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.005,
+      "top": 0.301,
+      "right": 0.186,
+      "bottom": 0.529
+     },
+     "confidence": 0.92,
+     "wallColor": "#ddd8c8",
+     "material": "render",
+     "roofColor": "#9f5948",
+     "roofMaterial": "tile",
+     "elements": []
+    },
+    {
+     "box": {
+      "left": 0.244,
+      "top": 0.456,
+      "right": 0.358,
+      "bottom": 0.548
+     },
+     "confidence": 0.96,
+     "wallColor": "#bdb8a7",
+     "material": "render",
+     "roofColor": "#b1b9ad",
+     "roofMaterial": "metal",
+     "levels": 1,
+     "elements": [
+      {
+       "type": "window",
+       "box": {
+        "left": 0.3,
+        "top": 0.467,
+        "right": 0.347,
+        "bottom": 0.522
+       },
+       "color": "#535652",
+       "text": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "view": {
+    "id": "1020241195941311-60",
+    "position": [
+     105.73112018232,
+     20.98600239963
+    ],
+    "xy": [
+     -39.49,
+     -311.38
+    ],
+    "heading": 60,
+    "positionSource": "mapillary-sfm",
+    "headingSource": "mapillary-sfm",
+    "rotation": [
+     0.95501254224567,
+     1.5393875142907,
+     -1.2735022110732
+    ],
+    "captured": "2023-11-15T11:35:38.237Z",
+    "sequence": "GByteklH05TKEcPzmq6CRY",
+    "author": "bemaps2_hn",
+    "camera": "spherical",
+    "parameters": [],
+    "orientation": 1,
+    "width": 896,
+    "height": 672,
+    "hfov": 86,
+    "imageId": "1020241195941311",
+    "originalWidth": 4096,
+    "originalHeight": 2048,
+    "pose": "mapillary-sfm",
+    "eyeHeight": 2.3
+   },
+   "observer": "assistant-visual-review",
+   "facades": [
+    {
+     "box": {
+      "left": 0.42,
+      "top": 0.008,
+      "right": 0.99,
+      "bottom": 0.7
+     },
+     "confidence": 0.88,
+     "wallColor": "#4f676c",
+     "material": "metal",
+     "elements": [
+      {
+       "type": "window",
+       "box": {
+        "left": 0.708,
+        "top": 0.179,
+        "right": 0.975,
+        "bottom": 0.227
+       },
+       "color": "#3f4846",
+       "text": null
+      }
+     ]
+    },
+    {
+     "box": {
+      "left": 0.237,
+      "top": 0.401,
+      "right": 0.323,
+      "bottom": 0.577
+     },
+     "confidence": 0.95,
+     "wallColor": "#a8a9a0",
+     "material": "render",
+     "elements": [
+      {
+       "type": "door",
+       "box": {
+        "left": 0.243,
+        "top": 0.436,
+        "right": 0.269,
+        "bottom": 0.555
+       },
+       "color": "#98936e",
+       "text": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

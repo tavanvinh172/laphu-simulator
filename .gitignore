@@ -1,0 +1,40 @@
+# Local credentials and developer configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.npmrc
+
+# Dependencies and generated files
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+/dist/
+/test-results/
+/playwright-report/
+/coverage/
+*.log
+
+# Local source imagery, downloads and intermediate geodata
+/data/raw/
+
+# Mapillary feature exports awaiting redistribution clearance (NOTICE.md)
+/public/cities/*/furniture.json
+!/public/cities/copenhagen-1760/furniture.json
+
+# Upstream sponsor artwork excluded from this fork (NOTICE.md)
+/public/branding/bind-logo.svg
+/public/branding/source.json
+
+# macOS metadata, including external drives
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# Upstream promotional video linked externally in the README
+/public/media/worldhood-tour.mp4

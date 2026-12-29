@@ -1,0 +1,382 @@
+{
+ "schemaVersion": 1,
+ "cities": [
+  {
+   "id": "tampere",
+   "name": "Tampere",
+   "country": "Suomi / Finland",
+   "dataRoot": "/cities/tampere",
+   "origin": [
+    23.76163,
+    61.4978
+   ],
+   "radius": 1500,
+   "projection": "+proj=tmerc +lat_0=61.4978 +lon_0=23.76163 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs",
+   "defaultStart": "Keskustori",
+   "status": "draft",
+   "maintainers": [
+    "vedvekkuli"
+   ],
+   "liveries": {
+    "tram": {
+     "green": "#b3372a",
+     "yellow": "#b3372a",
+     "black": "#1c1d20",
+     "operator": [
+      "TAMPERE",
+      "RATIKKA"
+     ],
+     "logo": false
+    },
+    "bus": {
+     "paint": "#1f4e9c",
+     "white": "#f4f5f6"
+    },
+    "note": "Tampere trams: red Škoda/Transtech Artic X34 with a black front. Nysse city buses: white with a blue lower body. Colours estimated from reference photos. Tram lettering is plain text, no operator logo."
+   },
+   "attribution": "Map data © OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright). Contains open data from the City of Tampere (street register, tree register), CC BY 4.0. Building heights from OSM tags or estimated by building type. Elevation: National Land Survey of Finland, Elevation model 2 m, CC BY 4.0, via Mapterhorn terrain tiles (mapterhorn.com). Street furniture positions from Mapillary map features (mapillary.com), under Mapillary Terms of Use (mapillary.com/terms). Façade colours and details described from Mapillary street-level photos (mapillary.com), CC BY-SA 4.0. Traffic signs, signals and stops from Digiroad, Finnish Transport Infrastructure Agency (Väylävirasto), CC BY 4.0. Pedestrian crossings, signal junctions and stops from City of Tampere open data, CC BY 4.0. Keskustori described from current photos: Wikimedia Commons (JIP, Drefer, kallerna, MOs810, Tiia Monto, Piquito; CC BY-SA) and Mapillary (jopparn; CC BY-SA 4.0); wall and paving photo textures CC BY-SA 4.0 (JIP, kallerna, MOs810); City of Tampere open data (3D building parts, street parts, tree register, public transport stops), CC BY 4.0.",
+   "fetchedAt": "2026-10-19",
+   "counts": {
+    "official": {
+     "streets": 1413,
+     "paths": 3555,
+     "green": 1542,
+     "osmRoadsKept": 218,
+     "osmRoadsReplaced": 3778,
+     "trees": 13456
+    },
+    "buildings": 3432,
+    "roads": 1631,
+    "pavement": 4004,
+    "parks": 3241,
+    "water": 41,
+    "trees": 13456,
+    "roadEdges": 15680,
+    "walkEdges": 44054,
+    "signals": 240,
+    "starts": 8,
+    "tramRoutes": 4,
+    "tramLines": "1 3",
+    "busRoutes": 111,
+    "busCorridors": 576,
+    "stops": 437,
+    "furniture": {
+     "placed": 8176,
+     "barrier": 96,
+     "bench": 93,
+     "bike-rack": 8,
+     "bin": 215,
+     "cone": 3,
+     "crossing-light": 449,
+     "hydrant": 2,
+     "junction-box": 184,
+     "lamp": 1142,
+     "parking-meter": 11,
+     "pole": 285,
+     "shelter": 64,
+     "sign": 5298,
+     "traffic-light": 326
+    },
+    "passages": 170,
+    "collision": {
+     "buildings": 3432,
+     "passagesCut": 135,
+     "trimmed": 141,
+     "kept": 18,
+     "trimmedArea": 345
+    }
+   },
+   "furniture": "furniture.json",
+   "facades": "facades.json",
+   "places": [
+    "keskustori"
+   ],
+   "terrain": {
+    "file": "terrain.pack",
+    "cell": 3,
+    "zoom": 15,
+    "base": 89,
+    "min": 76.3,
+    "max": 148.9,
+    "bridges": 153,
+    "gradeSpikes": 4,
+    "source": "Elevation: National Land Survey of Finland, Elevation model 2 m, CC BY 4.0, via Mapterhorn terrain tiles (mapterhorn.com)."
+   }
+  },
+  {
+   "id": "oulu",
+   "name": "Oulu",
+   "country": "Suomi / Finland",
+   "dataRoot": "/cities/oulu",
+   "origin": [
+    25.4702,
+    65.01179
+   ],
+   "radius": 1500,
+   "projection": "+proj=tmerc +lat_0=65.01179 +lon_0=25.4702 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs",
+   "defaultStart": "Kauppahalli",
+   "status": "draft",
+   "helpWanted": 68,
+   "maintainers": [
+    "zaw-ye-tun"
+   ],
+   "attribution": "Map data © OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright). Building heights from OSM tags or estimated by building type. Elevation: National Land Survey of Finland, Elevation model 2 m, CC BY 4.0, via Mapterhorn terrain tiles (mapterhorn.com). Appearance colours described from reference photographs by zaw-ye-tun, used with permission. Original photographs are not distributed as game assets. Oulu Market Square and Market Hall: OpenStreetMap contributors (ODbL); Estormiz CC0 photographs; original photographs by zaw-ye-tun used with permission. No photo textures distributed. Municipal shell geometry: City of Oulu, CC BY 4.0, tile 212221 (2017); converted, clipped to two buildings and recoloured by worldhood. Appearance: Estormiz CC0 photographs, 2026. Municipal height reference: City of Oulu, CC BY 4.0, tile 212221 (2017), component 226; extracted and converted by worldhood. Oulu Cathedral: OpenStreetMap footprint (ODbL 1.0); 56.5 m tower-height reference from City of Oulu high-rise report (2014). Original geometry interpreted from Leonhard Lenz and Estormiz CC0 photographs; other dimensions and colours estimated.",
+   "fetchedAt": "2026-10-14",
+   "counts": {
+    "official": {},
+    "buildings": 3748,
+    "roads": 4828,
+    "pavement": 7411,
+    "parks": 2833,
+    "water": 44,
+    "trees": 991,
+    "roadEdges": 23295,
+    "walkEdges": 51272,
+    "signals": 238,
+    "starts": 6,
+    "tramRoutes": 0,
+    "tramLines": "",
+    "busRoutes": 144,
+    "busCorridors": 564,
+    "stops": 194
+   },
+   "terrain": {
+    "file": "terrain.pack",
+    "cell": 3,
+    "base": 9,
+    "min": -0.8,
+    "max": 22.9,
+    "bridges": 202,
+    "gradeSpikes": 0,
+    "source": "Elevation: National Land Survey of Finland, Elevation model 2 m, CC BY 4.0, via Mapterhorn terrain tiles (mapterhorn.com)."
+   },
+   "liveries": {
+    "bus": {
+     "paint": "#c43d8d",
+     "white": "#edeae6",
+     "motif": "none",
+     "headlights": "round-triple",
+     "windscreen": "single",
+     "operatorLabel": "Oulun seudun liikenne"
+    },
+    "note": "Pink body, dark glazing, single windscreen and round triple headlights, from a photograph by zaw-ye-tun (February 2026); colours are approximate in winter light. Generic bus body with the operator name as plain lettering; no manufacturer badge or operator logo.",
+    "evidence": {
+     "photos": [
+      {
+       "id": "own_91444c5d9f11",
+       "captured": "2026-02"
+      }
+     ],
+     "source": "own-photo-sources.json",
+     "author": "zaw-ye-tun"
+    }
+   },
+   "facades": "facades.json",
+   "places": [
+    "market",
+    "waterfront",
+    "city-hall",
+    "cathedral"
+   ]
+  },
+  {
+   "id": "copenhagen",
+   "name": "Copenhagen",
+   "country": "Denmark",
+   "dataRoot": "/cities/copenhagen",
+   "origin": [
+    12.576,
+    55.68
+   ],
+   "radius": 2200,
+   "projection": "+proj=tmerc +lat_0=55.68 +lon_0=12.576 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs",
+   "defaultStart": "Nyhavn",
+   "status": "draft",
+   "maintainers": [
+    "babaliba-oss"
+   ],
+   "attribution": "Map data © OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright). Street furniture positions from Mapillary map features (mapillary.com), under Mapillary Terms of Use (mapillary.com/terms). Building heights from OSM tags or estimated by building type. Elevation: Mapterhorn terrain tiles (mapterhorn.com); see mapterhorn.com/attribution for the sources and licences of your area. Buildings: København 3D bymodel © Københavns Kommune 2013, CC BY 4.0. Street trees, street lights, bike racks, bollards and the SAVE register of building years: City of Copenhagen open data (CC BY 4.0). Façade colours and details described from Mapillary street-level photos (mapillary.com), CC BY-SA 4.0. 3D models (simplified and recoloured): Frederik V statue, \"Equestrian Statue in Copenhagen\" by alexabhisak, CC BY 4.0, sketchfab.com/3d-models/6575a75ae76f42e5909f93e8fa718445; HDMS Gorm by martyn169, CC BY 4.0, sketchfab.com/3d-models/18abc857c9bf474090ddb1ec772a05db; H.C. Andersen statue by rigsters, CC BY 4.0, sketchfab.com/3d-models/74f1cba24216401b9d843111ebae3737; hot-dog stand, \"Assignment 6 - Game Object (Giant Hot Dog Stand)\" by Ariel Stull, CC BY 4.0, sketchfab.com/3d-models/3bf2a7b21bc2472a9cacefb97b42b7a9; cargo bike, \"Day 249: Babboe cargo bike\" by alban, CC BY 4.0, sketchfab.com/3d-models/abf96aa58f734875bcacddf9d01d76b1; trees near the player, \"Realistic Tree\" by Daniel (danielpetrov), CC BY 4.0, sketchfab.com/3d-models/d989c0f801d847b9a74992ec4ddcfdfc, and \"Tree GN\" by TechArtBGN, CC BY 4.0, sketchfab.com/3d-models/40da979cb23f492583ec89c4196cff4e (both simplified). Pedestrian characters by Quaternius (quaternius.com), CC0. Walkers made from 3D models (rigged and recoloured): \"Woman Dress 2\" by Ali Şahan Yalçın, CC BY 4.0, sketchfab.com/3d-models/750b068dfbcf4a27932ea3d3f742ab9b. Bins: \"City Trash Can\" by _Tempus_, CC BY 4.0, sketchfab.com/3d-models/f336a10e46084212ab33de0ff811bd78; dogs, \"dog\" by neighbor, CC BY 4.0, sketchfab.com/3d-models/e395f26615ca445ab32f01ded17ff3bf; geese, \"Goose Low Poly\" by Atlas, CC BY 4.0, sketchfab.com/3d-models/3318893e41fc4d2f9f497776da95c13a; pant cans, the shape of \"Cans!\" by Tiago Oliveira, CC BY 4.0, sketchfab.com/3d-models/0db78b8bfcdb4c559b3bc8f63cbb5689; Halloween pumpkins, \"Halloween pumpkin\" by monsieurmo, CC BY 4.0, sketchfab.com/3d-models/4484260f38114ad0b78da570afc5116c, \"Halloween pumpkin\" by Nick Kotik, CC BY 4.0, sketchfab.com/3d-models/fc004242f4984d129c6a174ffcf5c0f7, and \"Halloween Pumpkin\" by Charlie Tinley, CC BY 4.0, sketchfab.com/3d-models/abb8d12f13b44c6686628abde758bf1a (simplified and recoloured).",
+   "fetchedAt": "2026-10-12",
+   "counts": {
+    "official": {},
+    "buildings": 18152,
+    "roads": 7813,
+    "pavement": 10491,
+    "parks": 2883,
+    "water": 210,
+    "trees": 15572,
+    "roadEdges": 46570,
+    "walkEdges": 104470,
+    "signals": 1161,
+    "starts": 8,
+    "tramRoutes": 16,
+    "tramLines": "B Bx C E F H A",
+    "busRoutes": 110,
+    "busCorridors": 431,
+    "stops": 837,
+    "furniture": {
+     "placed": 50152,
+     "barrier": 321,
+     "bench": 2202,
+     "bike-rack": 557,
+     "bin": 3412,
+     "cone": 42,
+     "crossing-light": 1569,
+     "hydrant": 317,
+     "junction-box": 1425,
+     "lamp": 13537,
+     "parking-meter": 203,
+     "pole": 6017,
+     "sign": 17633,
+     "traffic-light": 2917
+    }
+   },
+   "terrain": {
+    "file": "terrain.pack",
+    "cell": 3,
+    "base": 6,
+    "min": -16.4,
+    "max": 14.5,
+    "bridges": 460,
+    "gradeSpikes": 0,
+    "source": "Elevation: Mapterhorn terrain tiles (mapterhorn.com); see mapterhorn.com/attribution for the sources and licences of your area."
+   },
+   "estimatedFacades": true,
+   "furniture": "furniture.json",
+   "facades": "facades.json",
+   "liveries": {
+    "bus": {
+     "paint": "#f2b700",
+     "white": "#f6c935"
+    },
+    "note": "Movia city buses: yellow all over."
+   },
+   "police": {
+    "label": "POLITI"
+   }
+  },
+  {
+   "id": "copenhagen-1760",
+   "name": "Copenhagen 1760",
+   "country": "Denmark",
+   "dataRoot": "/cities/copenhagen-1760",
+   "origin": [
+    12.576,
+    55.68
+   ],
+   "radius": 2200,
+   "projection": "+proj=tmerc +lat_0=55.68 +lon_0=12.576 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs",
+   "defaultStart": "Nyhavn",
+   "status": "draft",
+   "maintainers": [
+    "babaliba-oss"
+   ],
+   "liveries": {
+    "bus": {
+     "paint": "#f2b700",
+     "white": "#f6c935"
+    },
+    "note": "Movia city buses: yellow all over."
+   },
+   "era": 1760,
+   "attribution": "Map data © OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright). Building heights from OSM tags or estimated by building type. Elevation: Mapterhorn terrain tiles (mapterhorn.com); see mapterhorn.com/attribution for the sources and licences of your area. Buildings: København 3D bymodel © Københavns Kommune 2013, CC BY 4.0. 3D models (simplified and recoloured): cannon, \"Pirate Cannon\" by maxwellmccurry, CC BY 4.0, sketchfab.com/3d-models/3c84e18c6b24408fa55156a72bf68b57; \"Merchant Schooner 3\" by agt14032013, CC BY 4.0, sketchfab.com/3d-models/4be7f7564de947a0ad3fb57a54292c3b; \"Swedish royal schooner yacht Amphion\" by Museovirasto (Finnish Heritage Agency), CC BY 4.0, sketchfab.com/3d-models/751174e48b764e829410cd323144833c; wagons, \"Horse Drawn Carriage 16\" and \"9\" by agt14032013, CC BY 4.0, sketchfab.com/3d-models/f122ad113739424cb2960bd9f78d8385 and 911d4dc6d89b48538e04fccfe9c963d1; frigate, \"Russian archipelago frigate Svjatoi Nikolai\" by Museovirasto (Finnish Heritage Agency), CC BY 4.0, sketchfab.com/3d-models/3e89828a09fa4a7e840a4ab3ce5482e2; galleon, \"GA Free_251_Weathered 18th Century Galleon\" by Galaxy Abundant, CC BY 4.0, sketchfab.com/3d-models/b097e67c207540628828ebb55afce914; barrels, \"Barrels\" by RipeR, CC BY 4.0, sketchfab.com/3d-models/71b622c6e4aa4a848d9b6fcdbfc27ad7; crates, \"Crate\" by SomeKevin, CC BY 4.0, sketchfab.com/3d-models/45a000ef6fda466d997a487b5a9640a1; night watchman, \"Augustusburger City Watchman // Stadtwächter\" by augustusburg_ger, CC BY 4.0, sketchfab.com/3d-models/91067f369c4f4a6caa3076dfc515005c; spinner, \"Пряха крестьянка с пряжей (low poly)\" by Department Historical Information Science MSU, CC BY 4.0, sketchfab.com/3d-models/f7dc59b8b7fe4ff692aaa586940f5fd4; market stalls, \"Elizabeth's Food Stand\" by bpcrews, CC BY 4.0, sketchfab.com/3d-models/2f5369d4ba6448f39ea02d90163b4afa; pigs, \"lowpoly pig\" by fabiotambone, CC BY 4.0, sketchfab.com/3d-models/26ae14bd0d2b4650b4bf878ca85ad06a; hens, \"Chicken\" by pooiloui2, CC BY 4.0, sketchfab.com/3d-models/98830a78e8c54354a7fbe5ca8346fbf9; coach, \"19th Century Carriage\" by Digital Goblin, CC BY 4.0, sketchfab.com/3d-models/db4460e67e164cdcb33b0c3ba31c641d; coach horses, \"Armored Horse\" by naminoff, CC BY 4.0, sketchfab.com/3d-models/98c3f1c40a6b422dba76bf5403e0a3d8; dogs, \"dog\" by neighbor, CC BY 4.0, sketchfab.com/3d-models/e395f26615ca445ab32f01ded17ff3bf; geese, \"Goose Low Poly\" by Atlas, CC BY 4.0, sketchfab.com/3d-models/3318893e41fc4d2f9f497776da95c13a; trees near the player, \"Realistic Tree\" by Daniel (danielpetrov), CC BY 4.0, sketchfab.com/3d-models/d989c0f801d847b9a74992ec4ddcfdfc, and \"Tree GN\" by TechArtBGN, CC BY 4.0, sketchfab.com/3d-models/40da979cb23f492583ec89c4196cff4e (both simplified). Pedestrian characters by Quaternius (quaternius.com), CC0. Walkers made from 3D models (rigged and recoloured): \"Victorian Woman dress 3d model\" by abauerenator, CC BY 4.0, sketchfab.com/3d-models/36195b0dbc59401aab9c30439055eded; merchant's wife, \"Купчиха 18-19 вв. в традиционной одежде\" by Department Historical Information Science MSU, CC BY 4.0, sketchfab.com/3d-models/fa6b4c3ce6504ecdb11c66832d6a0924; \"Royal Navy Shipboy\" by JanPohl, CC BY 4.0, sketchfab.com/3d-models/5dacf3bcbf354273a5d2848cddc42b3c; sailors, \"Pirate Crew - 3D Character Pack\" by Itom, CC BY 4.0, sketchfab.com/3d-models/2c026c589630421bacc39be55c69c3f0.",
+   "fetchedAt": "2026-10-13",
+   "counts": {
+    "official": {},
+    "buildings": 3670,
+    "roads": 1410,
+    "pavement": 1568,
+    "parks": 1918,
+    "water": 242,
+    "trees": 3792,
+    "roadEdges": 3208,
+    "walkEdges": 8878,
+    "signals": 0,
+    "starts": 16,
+    "tramRoutes": 0,
+    "tramLines": "",
+    "busRoutes": 0,
+    "busCorridors": 0,
+    "stops": 0
+   },
+   "terrain": {
+    "file": "terrain.pack",
+    "cell": 3,
+    "base": 6,
+    "min": -16.4,
+    "max": 14.5,
+    "bridges": 50,
+    "gradeSpikes": 0,
+    "source": "Elevation: Mapterhorn terrain tiles (mapterhorn.com); see mapterhorn.com/attribution for the sources and licences of your area."
+   },
+   "estimatedFacades": true,
+   "furniture": "furniture.json",
+   "police": {
+    "label": "POLITI"
+   }
+  },
+  {
+   "id": "laphu",
+   "name": "La Phù",
+   "country": "Việt Nam",
+   "dataRoot": "/cities/laphu",
+   "origin": [
+    105.7315,
+    20.98319
+   ],
+   "radius": 2000,
+   "projection": "+proj=tmerc +lat_0=20.98319 +lon_0=105.7315 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs",
+   "defaultStart": "Làng lụa La Phù",
+   "status": "draft",
+   "maintainers": [],
+   "attribution": "Map data © OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright). Building heights from source data or estimates. Supplemental buildings: Overture Maps Foundation, ODbL 1.0 (docs.overturemaps.org/attribution/). Underlying sources: Google Open Buildings, Microsoft ML Buildings. Facade observations inferred from Mapillary imagery (image and contributor attribution in building records). Street furniture positions from Mapillary map features (mapillary.com), under Mapillary Terms of Use (mapillary.com/terms). Elevation: Mapterhorn terrain tiles (mapterhorn.com); see mapterhorn.com/attribution for the sources and licences of your area. Supplemental buildings: Overture Maps Foundation, ODbL 1.0 (overturemaps.org). Building heights from OSM tags or estimated by building type.",
+   "fetchedAt": "2026-12-28",
+   "counts": {
+    "official": {},
+    "buildings": 22641,
+    "roads": 3332,
+    "pavement": 347,
+    "parks": 204,
+    "water": 46,
+    "trees": 267,
+    "passages": 1,
+    "collision": {
+     "buildings": 22641,
+     "passagesCut": 0,
+     "trimmed": 3596,
+     "kept": 292,
+     "trimmedArea": 26818
+    },
+    "roadEdges": 18919,
+    "walkEdges": 14890,
+    "signals": 33,
+    "starts": 2,
+    "tramRoutes": 0,
+    "tramLines": "",
+    "busRoutes": 26,
+    "busCorridors": 98,
+    "stops": 72,
+    "overtureBuildings": 21935,
+    "photoBuildings": 8,
+    "furniture": {
+     "placed": 16122
+    }
+   },
+   "reconstruction": "reconstruction.json",
+   "furniture": "furniture.json",
+   "terrain": {
+    "file": "terrain.pack",
+    "cell": 3,
+    "zoom": 12,
+    "base": 11,
+    "min": 5.2,
+    "max": 17.8,
+    "bridges": 87,
+    "gradeSpikes": 0,
+    "source": "Elevation: Mapterhorn terrain tiles (mapterhorn.com); see mapterhorn.com/attribution for the sources and licences of your area."
+   },
+   "housePoc": "house-poc/house.json",
+   "defaultExperience": true
+  }
+ ]
+}

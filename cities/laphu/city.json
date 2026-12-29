@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 1,
+ "id": "laphu",
+ "name": "La Phù",
+ "country": "Việt Nam",
+ "origin": [
+  105.7315,
+  20.98319
+ ],
+ "radiusMetres": 2000,
+ "terrainZoom": 12,
+ "overtureBuildings": {"file": "laphu-buildings.geojson"},
+ "reconstruction": {"sampleMetres": 16, "visionViewsPerBuild": 60},
+ "maintainers": [],
+ "status": "draft",
+ "note": "Origin and radius define the playable circle. Starts are chosen automatically from well-known named places; add your own in \"starts\" ({\"name\", \"at\": [lon, lat]} snaps to the nearest street, \"position\" instead of \"at\" is exact; optional \"heading\" in compass degrees, \"district\", \"street\") and pick the first one with \"defaultStart\". See docs/BUILD_YOUR_CITY.md.",
+ "starts": [
+  {
+   "name": "Làng lụa La Phù",
+   "at": [105.73105, 20.98272],
+   "heading": 173,
+   "district": "La Phù",
+   "street": "Đường La Phù"
+  }
+ ],
+ "defaultStart": "Làng lụa La Phù",
+ "source": {
+  "geocoder": "Nominatim / OpenStreetMap",
+  "displayName": "La Phù, Xã An Khánh, Thành phố Hà Nội, 13219, Việt Nam"
+ }
+}
