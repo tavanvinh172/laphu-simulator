@@ -1,0 +1,634 @@
+{
+ "type": "FeatureCollection",
+ "name": "footprints_overture.geojson",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "note": "Original Overture/Google Open Buildings roofprints (unmodified); red house roofprint is offset from measured shell (see findings F1)"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-01",
+    "overtureId": "7483245e-2d32-4b5f-b1fa-c4ccc3119687",
+    "side": "south",
+    "chainageM": 58.76,
+    "distanceToStreetM": 10.78,
+    "areaM2": 86.6955,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+2M63",
+    "confidence": 0.8068,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7315928,
+       20.9824833
+      ],
+      [
+       105.7316854,
+       20.9824884
+      ],
+      [
+       105.7316804,
+       20.9825694
+      ],
+      [
+       105.7315878,
+       20.9825644
+      ],
+      [
+       105.7315928,
+       20.9824833
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-02",
+    "overtureId": "b3067509-2a57-46f8-b114-199732f0bcbf",
+    "side": "south",
+    "chainageM": 65.41,
+    "distanceToStreetM": 10.85,
+    "areaM2": 32.8409,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+2M83",
+    "confidence": 0.7073,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7316854,
+       20.9824884
+      ],
+      [
+       105.7317205,
+       20.9824903
+      ],
+      [
+       105.7317155,
+       20.9825713
+      ],
+      [
+       105.7316804,
+       20.9825694
+      ],
+      [
+       105.7316854,
+       20.9824884
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-03",
+    "overtureId": "e8c8caaf-868a-4f68-81ff-75497956cfd8",
+    "side": "south",
+    "chainageM": 70.47,
+    "distanceToStreetM": 13.8,
+    "areaM2": 96.398,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+2P26",
+    "confidence": 0.7854,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7317237,
+       20.9824382
+      ],
+      [
+       105.7317864,
+       20.9824416
+      ],
+      [
+       105.7317782,
+       20.9825747
+      ],
+      [
+       105.7317155,
+       20.9825713
+      ],
+      [
+       105.7317237,
+       20.9824382
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-04",
+    "overtureId": "442ccd1e-ec93-44c2-b100-90792dd9c6e2",
+    "side": "north",
+    "chainageM": 87.02,
+    "distanceToStreetM": 11.88,
+    "areaM2": 87.9066,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+3Q93",
+    "confidence": 0.7936,
+    "role": "target-house (G2)",
+    "identityConfidence": "provisional: matched by previous spatial join; Overture roofprint offset from measured shell (see findings)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7319122,
+       20.9826109
+      ],
+      [
+       105.7320684,
+       20.9826512
+      ],
+      [
+       105.732055,
+       20.9826967
+      ],
+      [
+       105.7318989,
+       20.9826563
+      ],
+      [
+       105.7319122,
+       20.9826109
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-05",
+    "overtureId": "1ba6383f-1330-4298-9146-30bc6348129f",
+    "side": "south",
+    "chainageM": 92.42,
+    "distanceToStreetM": 10.67,
+    "areaM2": 90.0634,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+2P83",
+    "confidence": 0.7733,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.731863,
+       20.9824615
+      ],
+      [
+       105.7318557,
+       20.9825789
+      ],
+      [
+       105.7317782,
+       20.9825747
+      ],
+      [
+       105.7317836,
+       20.9824868
+      ],
+      [
+       105.7318279,
+       20.9824892
+      ],
+      [
+       105.7318297,
+       20.9824597
+      ],
+      [
+       105.731863,
+       20.9824615
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-06",
+    "overtureId": "7b632e23-1057-4c66-8838-08d51c1e63a2",
+    "side": "south",
+    "chainageM": 117.28,
+    "distanceToStreetM": 6.35,
+    "areaM2": 51.8883,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPJJ+XVR6",
+    "confidence": 0.8373,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7320785,
+       20.9824575
+      ],
+      [
+       105.7321781,
+       20.9824629
+      ],
+      [
+       105.7321753,
+       20.982508
+      ],
+      [
+       105.7320757,
+       20.9825026
+      ],
+      [
+       105.7320785,
+       20.9824575
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-07",
+    "overtureId": "c7b26008-2f2a-449e-b80e-a983051978fa",
+    "side": "north",
+    "chainageM": 132.03,
+    "distanceToStreetM": 11.67,
+    "areaM2": 43.0153,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+3W2M",
+    "confidence": 0.7987,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7322328,
+       20.9826125
+      ],
+      [
+       105.732304,
+       20.9826273
+      ],
+      [
+       105.7322915,
+       20.9826776
+      ],
+      [
+       105.7322205,
+       20.982662
+      ],
+      [
+       105.7322328,
+       20.9826125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-08",
+    "overtureId": "1e0660f2-0a3d-49af-9193-9f10d111e72e",
+    "side": "north",
+    "chainageM": 132.66,
+    "distanceToStreetM": 5.52,
+    "areaM2": 53.2288,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+2WJF",
+    "confidence": 0.8502,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7322213,
+       20.9825553
+      ],
+      [
+       105.7323183,
+       20.9825777
+      ],
+      [
+       105.7323071,
+       20.9826224
+      ],
+      [
+       105.7322099,
+       20.9826007
+      ],
+      [
+       105.7322213,
+       20.9825553
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-09",
+    "overtureId": "feb5d4ac-2763-47f7-a8e3-a50103f8c8b4",
+    "side": "south",
+    "chainageM": 139.33,
+    "distanceToStreetM": 6.91,
+    "areaM2": 49.4879,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": null,
+    "confidence": null,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7322878,
+       20.9824551
+      ],
+      [
+       105.7323736,
+       20.9824551
+      ],
+      [
+       105.7323736,
+       20.9825052
+      ],
+      [
+       105.7322878,
+       20.9825052
+      ],
+      [
+       105.7322878,
+       20.9824551
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-10",
+    "overtureId": "abfe0fce-217c-4d31-bf29-b4bdf47530e7",
+    "side": "north",
+    "chainageM": 144.86,
+    "distanceToStreetM": 13.41,
+    "areaM2": 97.039,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+3W9P",
+    "confidence": 0.813,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7323264,
+       20.9826156
+      ],
+      [
+       105.732425,
+       20.9826394
+      ],
+      [
+       105.7324031,
+       20.9827196
+      ],
+      [
+       105.7323045,
+       20.9826958
+      ],
+      [
+       105.7323264,
+       20.9826156
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-11",
+    "overtureId": "3edc9d2c-38c2-4121-b466-1db890aaeebb",
+    "side": "north",
+    "chainageM": 149.12,
+    "distanceToStreetM": 7.21,
+    "areaM2": 35.7264,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMJ+2XVJ",
+    "confidence": 0.7844,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7324471,
+       20.9825932
+      ],
+      [
+       105.7324488,
+       20.9826354
+      ],
+      [
+       105.7323754,
+       20.982638
+      ],
+      [
+       105.7323738,
+       20.9825957
+      ],
+      [
+       105.7324471,
+       20.9825932
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-12",
+    "overtureId": "58a8237e-aa88-4773-af03-f27b942f6d6a",
+    "side": "south",
+    "chainageM": 151.18,
+    "distanceToStreetM": 7.32,
+    "areaM2": 29.7045,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPJJ+XXWC",
+    "confidence": 0.82,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7324078,
+       20.9824642
+      ],
+      [
+       105.7324875,
+       20.982478
+      ],
+      [
+       105.7324813,
+       20.9825093
+      ],
+      [
+       105.7324016,
+       20.9824955
+      ],
+      [
+       105.7324078,
+       20.9824642
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-13",
+    "overtureId": "45f0ebde-803c-48c5-881f-cec8f5abae9b",
+    "side": "south",
+    "chainageM": 158.74,
+    "distanceToStreetM": 9.03,
+    "areaM2": 52.1163,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPJM+X2R4",
+    "confidence": 0.737,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7324957,
+       20.9824364
+      ],
+      [
+       105.7325557,
+       20.9824468
+      ],
+      [
+       105.7325414,
+       20.9825197
+      ],
+      [
+       105.7324813,
+       20.9825093
+      ],
+      [
+       105.7324957,
+       20.9824364
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-14",
+    "overtureId": "a0472e6e-2a39-4023-b80d-f8da767c7ffa",
+    "side": "north",
+    "chainageM": 159.9,
+    "distanceToStreetM": 6.04,
+    "areaM2": 79.8218,
+    "source": "Overture Maps 2026-12-16.0 / Google Open Buildings",
+    "license": "ODbL-1.0",
+    "recordId": "7PG7XPMM+22RF",
+    "confidence": 0.8224,
+    "role": "row-context house",
+    "identityConfidence": "provisional: Overture footprint only"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7324663,
+       20.9826487
+      ],
+      [
+       105.7324707,
+       20.9825753
+      ],
+      [
+       105.7325648,
+       20.9825802
+      ],
+      [
+       105.7325604,
+       20.9826537
+      ],
+      [
+       105.7324663,
+       20.9826487
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

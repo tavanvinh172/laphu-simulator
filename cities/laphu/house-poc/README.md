@@ -2,6 +2,8 @@
 
 Đây là phạm vi duy nhất của PoC: một ngôi nhà tại La Phù, không mở rộng sang công trình thứ hai. Toàn bộ hình học và texture được xây từ ảnh Mapillary thật, các mặt không nhìn thấy chỉ được bọc bằng bề mặt ước lượng trơn có ghi rõ trong `house.json`.
 
+> **Trạng thái G2:** `public/cities/laphu/house-poc/house.json` hiện là **schemaVersion 2** (bản tham số cải tiến: 35 mảnh ảnh + 17 khối có độ sâu, tán cây thể tích, bề mặt trung tính). Bản v1 gốc (35 mảnh, không có khối độ sâu) được đóng băng nguyên vẹn trong `test-results/g2/v1/` để đối chiếu và làm đối chứng va chạm. Mục 1–7 dưới đây mô tả bản v1; chi tiết bản cải tiến và kết quả QA G2 ở mục 8.
+
 ## 1. Ngôi nhà được chọn
 
 - Tên dùng trong game: **Nhà góc ngõ có trụ viền đỏ**
@@ -82,3 +84,49 @@ Kết quả kiểm tra va chạm walking: nhân vật giữ `W` đi từ spawn t
 - Ảnh: **bemaps2_hn** / Mapillary, CC BY-SA 4.0, ID ảnh và thời điểm chụp lưu trong `reference.json` và `house.json`. Texture trong `photo-atlas.png` là tác phẩm phái sinh theo CC BY-SA 4.0.
 - Đường bao công trình: Overture Maps Foundation / Google Open Buildings, ODbL 1.0.
 - Thư viện: Three.js, OpenCV, NumPy, SciPy, Playwright, FFmpeg.
+
+## 8. G2 · Bản tham số cải tiến và kết quả nghiệm thu
+
+### 8.1 Thay đổi so với v1 (đóng băng tại `test-results/g2/v1/`)
+
+- `scripts/build-house-g2.py` đọc cấu hình khai báo `cities/laphu/house-poc/g2.json` và dựng lại `house.json` schema 2 (vẫn 35 mảnh nền ảnh) thêm **17 khối có độ sâu** (`parts`): trụ trái/phải + mũ đỏ (4), cánh cổng xếp + thanh giằng (3), tấm + diềm mái hiên tôn (2), khối mặt vòm + diềm + gờ (3), bản ban công (1), cột hiên (3 khối), và tán cây thể tích (1 cụm nhiều khối).
+- Cây hoa giấy tách khỏi tường: v1 chiếu cây dính vào mặt ban công (thẻ phẳng); v2 cắt lỗ trên mặt tường, vá trung tính và thêm tán thể tích dùng ô atlas `leaf` (crop từ ảnh build-set `1041426900431907`).
+- 4 mảnh ghép nhiều góc (mặt trát + khung đỏ, lưới sắt trước, lưới hông tây, vòm đôi + cửa + diềm) và bề mặt trung tính `plaster-neutral` (basis `procedural-neutral`) cho vùng mất quan sát, không bịa cửa.
+- Vòng va chạm, spawn, anchor và atlas giữ nguyên bố cục 4096×4096; vòng va chạm so khớp từng byte với v1.
+
+### 8.2 Vai trò ảnh
+
+- Tập dựng 10 ảnh (7 donor thật trong `sources`), tập điều chỉnh 0, tập kiểm chứng 14 ảnh. Hai góc kiểm chứng chính `361895486201905`, `249848458097020` **không bao giờ** là donor texture, không dùng cho pose/tỉ lệ hay sửa hình học; chúng chỉ chấm điểm và kiểm tra tỉ lệ pixel cổng.
+
+### 8.3 Kiểm thử M1 · M2 · M4 (chạy offline, Vite `http://127.0.0.1:5188`)
+
+| Hạng mục | Lệnh | Kết quả | Nguồn |
+| --- | --- | --- | --- |
+| Âm bản gốc | `test-results/g2/v1/` | schema 1, 35 mảnh, 0 khối; sha256 `bf69883e…` / `f2a54abe…` | `SHA256SUMS` |
+| M2 tập dựng | `~/.cache/laphu-venv/bin/python scripts/g2-qa-metrics.py` | 17/19 track đạt: trung vị **3,13 px**, max **7,31 px** (≤4 / ≤10); 2 track nối hông 26,44 / 19,53 px giữ `needs-review`, không phải điểm chủ chốt | `test-results/g2/qa/metrics.json` |
+| M2 góc `361895486201905` | nt | 12 mốc (9 dưới, 3 trên), trung vị **4,05 px**, p90 **5,83**, max **8,66**; IoU **0,8873**; sai tỉ lệ pixel cổng **3,9%** | `iou-…jpg`, `landmarks-…jpg` |
+| M2 góc `249848458097020` | nt | 15 mốc (9 dưới, 6 trên), trung vị **5,61 px**, p90 **8,96**, max **11,0** (mép mái trái); IoU **0,8829**; sai tỉ lệ pixel cổng **0,45%** | nt |
+| M1 đường/cổng | `node scripts/g2-m1-road.mjs` | trụ trái/phải/giữa cách tim đường 3,338 / 2,770 / 3,685 m; mép gần suy ra từ lane 1,625 m = **2,06 m**; góc cổng–đường 36,44°; khứ hồi toạ độ max **0,0001 m** | `test-results/g2/qa/m1-road.json` |
+| M4 đi bộ | `node scripts/g2-walk-qa.mjs` | 9 ca × 3 vòng giống hệt nhau, **đạt 9/9**: chặn ở 2 trụ + hốc cổng có mái (tốc độ 0, ngoài collider), đi ngang 2 chiều 5,67 / 5,88 m, ngõ bên 2 chiều 6,02 / 5,57 m, đi 2,0 m/s, chạy 4,8 m/s; spawn trên đường; đi thật bằng phím `W` dừng ở (50,351, 72,763) cách 6,74 m, `inside=false`; LOD đổi không đổi collider; đối chứng v1 (schema 1) cho cùng điểm dừng | `test-results/g2/qa/walk.json` |
+| So cũ–mới | `node scripts/g2-compare.mjs` | 9 camera (4 dựng + 5 kiểm chứng), v1 vs v2 đặt cạnh nhau, 0 lỗi trang | `test-results/g2/compare/*-v1-vs-v2.jpg` |
+| Báo cáo tổng | `node scripts/g2-report.mjs` | M2 đạt, M4 đạt, M1 **đạt một phần** (tương đối đạt; tỉ lệ mét tuyệt đối và vị trí so với mép đường đo đạc chưa xác minh) | `test-results/g2/report.json` |
+| Gói xuất | `node scripts/g2-export.mjs` | 12 tệp (gồm `manifest.json` sha256): mô hình, atlas, vật liệu, mặt, va chạm (local + WGS84 + GeoJSON), vỏ nhẹ/chi tiết gần, nguồn, camera, QA; không có GLB | `cities/laphu/house-poc/export/` |
+
+- **Không có lỗ trời qua tường, cột nhân đôi, mặt đảo** trong 9 camera so sánh và 3 ảnh đi bộ; tán cây v2 là cụm thể tích, không phải thẻ luôn quay về camera (khác v1). Hạn chế thẩm mỹ: tán v2 tròn/khối hơn ảnh thật; đường mái lệch ~10–25 px ở 2 góc kiểm chứng; tường phải/đế lộ phần ngoài quan sát do đất phẳng và người đỗ xe che.
+- **Chưa xác minh:** tuyệt đối mét (chỉ có ảnh), vị trí cổng so với mép đường khảo sát (≤0,5 m) — ghi `unverified`, không ghi đạt; chiều cao trụ (không có số đo độc lập); lượt duyệt B của người; thời gian sửa tay theo bộ phận do người bấm giờ (G2 dựng bằng pipeline tự động: số tham số khai báo theo nhóm + thời gian dựng lại 3,7 s, xem `report.json`).
+- **Chưa sản xuất:** quét đa ảnh (không có pipeline MVS/GPU offline) → giữ bản tham số v2 là phương án chi phí thấp nhất đạt ngưỡng tương đối; GLB (chương 11 ghi tuỳ chọn).
+- **Chờ chụp bù:** tuyến S1–S8 trong `cities/laphu/house-poc/reshoot.json` (đặc biệt S2/S3 ngõ bên, S4/S5 góc trên) để có góc kiểm chứng mới và đo thực địa.
+
+### 8.4 Tái lập
+
+```bash
+npm run dev -- --port 5188 --host 127.0.0.1      # cửa sổ 1
+~/.cache/laphu-venv/bin/python scripts/build-house-g2.py   # dựng lại house.json + atlas từ reference.json + g2.json
+~/.cache/laphu-venv/bin/python scripts/g2-qa-metrics.py
+node scripts/g2-walk-qa.mjs
+node scripts/g2-compare.mjs
+node scripts/g2-m1-road.mjs
+node scripts/g2-export.mjs && node scripts/g2-report.mjs
+```
+
+Thư mục tạm/ảnh cắt phóng to trong `test-results/g2/qa/_*.jpg` và `test-results/g2/qa/ref-*.jpg` chỉ là bản nháp tra cứu, không nằm trong báo cáo.

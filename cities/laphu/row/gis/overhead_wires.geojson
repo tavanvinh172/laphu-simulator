@@ -1,0 +1,69 @@
+{
+ "type": "FeatureCollection",
+ "name": "overhead_wires.geojson",
+ "metadata": {
+  "crs": "EPSG:4326"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "overhead-wires (street frontage bundle)",
+    "positionBasis": "visual estimate from views, not triangulated",
+    "severity": "high",
+    "blocks": [
+     "upper front",
+     "gable",
+     "roof edge"
+    ],
+    "captures": "all red-house street views (see images.json occluders)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319135,
+      20.9825261
+     ],
+     [
+      105.7319809,
+      20.9825198
+     ],
+     [
+      105.7320578,
+      20.9825352
+     ],
+     [
+      105.7320914,
+      20.9825487
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "overhead-wires (west alley span)",
+    "positionBasis": "visual estimate from views, not triangulated",
+    "severity": "medium",
+    "blocks": [
+     "west upper wall"
+    ],
+    "captures": "1063484284806251,6878686365543355"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319251,
+      20.9825171
+     ],
+     [
+      105.7319501,
+      20.9825894
+     ]
+    ]
+   }
+  }
+ ]
+}

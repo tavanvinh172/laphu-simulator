@@ -27,7 +27,7 @@ if (!samples.length) throw Error('No photo observations available. Build this ci
 fs.mkdirSync(out, {recursive: true});
 
 const argsGPU = ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'];
-const browser = await chromium.launch({channel: process.env.PW_CHANNEL || 'chrome', headless: true, args: argsGPU});
+const browser = await chromium.launch({channel: process.env.PW_CHANNEL || undefined, headless: true, args: argsGPU});
 const errors = [], shots = [];
 const frame = {width: samples[0].width, height: samples[0].height};
 const page = await browser.newPage({viewport: frame, deviceScaleFactor: 1});
@@ -39,9 +39,14 @@ page.on('response', r => {
 });
 
 try {
-  await page.goto(base + '/?city=' + id + (quality==='default'?'':'&quality='+encodeURIComponent(quality)));
+  const url = new URL('/', base);
+  url.searchParams.set('city', id);
+  url.searchParams.set('village', '1');
+  if (quality !== 'default') url.searchParams.set('quality', quality);
+  await page.goto(url.href);
   await page.waitForFunction(() => window.openCityDrive?.getState().ready || window.helsinkiBootError, null, {timeout: 240000});
   const startup = await page.evaluate(() => window.helsinkiBootError || window.openCityDrive.getState());
+  assert.ok(!startup.housePoc, 'Expected the whole city, not the isolated house');
   const boot = startup.reconstruction;
   assert.equal(boot?.schemaVersion, 1, JSON.stringify(startup));
   await page.addStyleTag({content: '#world{visibility:visible!important} body *:not(#world){visibility:hidden!important}'});

@@ -141,7 +141,12 @@ import {createRoadblock} from './roadblock.js';
 import {createMappedFurniture} from './mapped-furniture.js';
 import {buildReconstructionDetails} from './reconstruction-detail.js';
 import {decodeReconstructionTile} from './reconstruction-tile.js';
+import './laphu-civic.css';
+import {createCivic,civicLayout} from './laphu-civic.js';
+import {createStreet} from './laphu-street.js';
+import {prepareFrontages} from './laphu-frontage.js';
 import {loadHousePoc} from './house-poc.js';
+import {housePocActive} from './house-mode.js';
 import {createCycleMarks} from './cycle-marks.js';
 import {createRadio,storedStation,storeStation} from './copenhagen/radio.js';
 import {createPlace,loadPlaceModels} from './place-scene.js';
@@ -209,7 +214,7 @@ function layoutFrame(){
 }
 layoutFrame();
 const camera=new THREE.PerspectiveCamera(58,captureFrame.w/captureFrame.h,.25,1500);camera.layers.enable(1); // layer 1: mission beams and route ribbons (hidden in ?cinematic)
-let housePoc=null,inspectionCamera=null,cinematic=null,peopleLoading=false; // peopleLoading: the character models on their way (the trailer waits for them and their bakes)
+let civic=null,laphuStreet=null,housePoc=null,inspectionCamera=null,cinematic=null,peopleLoading=false; // peopleLoading: the character models on their way (the trailer waits for them and their bakes)
 const CINEMATIC=/[?&]cinematic\b/.test(location.search);
 const HOUSE_CAPTURE=import.meta.env.DEV&&new URLSearchParams(location.search).has('houseFilm')?24:0;
 const FIXED=HOUSE_CAPTURE||(CINEMATIC?+(new URLSearchParams(location.search).get('fixed'))||0:0);let fixedNow=0,fixedCall=false,frameNow=0,skipRender=false; /* ?cinematic&fixed=30: a capture script steps each shot frame by frame (1/30 s a frame) at full quality */if(CINEMATIC)try{for(const e of ['h','m'])sessionStorage.setItem('cph-paper-'+e,'1');}catch{} // no newspaper over the trailer
@@ -501,7 +506,20 @@ async function createTrees(trees=data.trees){
  // Every drawn tree gets a solid trunk (src/tree-trunks.js); register points on a traffic lane's carriageway are dropped.
  if(treeTrunks){const t=treeTrunks.build(trees,world);trees=t.draw;world.objects.add(t.obstacles);}
  // Cities other than Helsinki: every registered tree gets its species' shape (src/tree-species.js).
- if(city.scenery!=='helsinki'&&!copenhagenStyle()){speciesTrees=createSpeciesTrees(trees.filter(t=>!world.buildings.at(...t.p)));cityModel.add(speciesTrees.group);speciesTrees.update(focus);return;}
+ if(city.scenery!=='helsinki'&&!copenhagenStyle()){
+  const visible=trees.filter(t=>!world.buildings.at(...t.p));
+  const localTrees=new Set(civic?.trees);
+  speciesTrees=createSpeciesTrees(visible.filter(t=>!localTrees.has(t)));
+  cityModel.add(speciesTrees.group);
+  if(civic){
+   const ez=await import('./ez-trees.js');
+   const avenue=createSpeciesTrees(visible.filter(t=>localTrees.has(t)),{detailed:true,ez});
+   cityModel.add(avenue.group);
+   const ordinary=speciesTrees.update;
+   speciesTrees.update=(p,opts)=>{ordinary(p,opts);avenue.update(p,opts);};
+  }
+  speciesTrees.update(focus);return;
+ }
  if(city.scenery!=='helsinki'){const before=trees.length;trees=trees.filter(t=>{const [x,z]=t.p;if(world.buildings.at(x,z))return false;if(world.pavement?.at(x,z))return true;return ![[0,0],[1.5,0],[-1.5,0],[0,1.5],[0,-1.5]].every(([a,b])=>world.roads.at(x+a,z+b));}); /* none standing in a carriageway or a house */if(before-trees.length)console.info(`Trees: ${before-trees.length} in carriageways or houses dropped`);speciesTrees=createSpeciesTrees(trees,{detailed:true,models:blenderLoads?.trees?await blenderLoads.trees:null,ez:await import('./ez-trees.js')});cityModel.add(speciesTrees.group);speciesTrees.update(focus);return;}
  const {createRouteTrees,detailedTreeArea,detailedTreeCell}=await import('./route-trees.js');
  const detailed=createRouteTrees(trees.filter(t=>detailedTreeArea(t)&&!world.buildings.at(...t.p)));cityModel.add(detailed);harbour.group.userData.detailedTrees=detailed.userData;
@@ -661,6 +679,7 @@ async function buildRoof(t,at){
   for(const p of tileParts)if(p.inset){const [x0,z0,x1,z1]=p.bbox,cx=(x0+x1)/2,cz=(z0+z1)/2,sx=Math.max(0,1-.24/Math.max(1,x1-x0)),sz=Math.max(0,1-.24/Math.max(1,z1-z0));
    for(let i=p.start;i<p.start+p.count;i++){a[i*5]=cx+(a[i*5]-cx)*sx;a[i*5+2]=cz+(a[i*5+2]-cz)*sz;}}
   if(city.era===1760)for(const p of tileParts)if(!p.embankment&&/^volden$|bastion|skanse/i.test(p.name||''))slopeRampart(a,p); // older terrace data; built earthworks (p.embankment) already slope // earthworks slope (period-roofs.js)
+  if(laphuStreet&&t.reconstruction)prepareFrontages(t,tileParts,laphuStreet);
   applyFacadeHeights(a,tileParts);liftBuildings(a,tileParts); // terrain cities: each part stands on its lowest ground
   // Flat model roofs lying within a metre of the street are plinths and paved decks the city model folds into
   // a block (the Knippelsbro approach): drawn, they sat on the street as a dark slab with a kerb. Collapsed away.
@@ -732,6 +751,7 @@ async function detailTile(group){
    if(!valid())return;
    if(group.userData.level!=='near'){group.userData.reconstructionParts=reconstructionParts;return;}
    const detail=buildReconstructionDetails(reconstructionParts);
+   if(laphuStreet)group.userData.streetFronts=reconstructionParts.filter(p=>p.streetDepth).map(p=>p.id);
    for(const [key,texture] of detail.textures)textures.set(key,texture);
    for(const mesh of detail.meshes){freezeMesh(mesh);applyMeshLod(mesh,group.userData.level,focus);}
    group.userData.windows=detail.instances;
@@ -1035,11 +1055,16 @@ function showEraCard(era,hold=false){
  el.innerHTML=era==='1760'?'<p>Travelling back to</p><h2>Copenhagen, 1760</h2><p>Frederik V is king. The city ends at the ramparts. Mind the horses.</p>':'<p>Back to</p><h2>Copenhagen, today</h2><p>Bikes, harbour baths and rød pølse.</p>';
  el.className='show';if(!hold)return;setTimeout(()=>{el.className='';},3200);
 }
-function setStart(l){mobileControls?.release();peopleInteraction?.reset(world);marketShop?.reset();gullEncounter.reset();birds?.clearEncounter();cameraTransition=null;impacts.reset();crowd?.reset();finale.reset();startPoint=l;car=makeCar(l.x,l.z,l.heading??(l.name==='Senate Square'?0:-Math.PI/2+.17));car.distance=distance;if(travel)travel.reset(car,world,{walk:!!housePoc});else {
- travel=new PlayerTravel(car,world,{cars:()=>[...staticCars,...trafficCars],rides:()=>[...(knockables?.rideSources||[]),...(cyclists?.rideSources||[]),...(npcScooters?.rideSources||[])],obstacles:travelObstacles});
- if(housePoc)travel.reset(car,world,{walk:true});
+function setStart(l){const walking=!!housePoc||!!l.civic||l===laphuStreet?.start;mobileControls?.release();peopleInteraction?.reset(world);marketShop?.reset();gullEncounter.reset();birds?.clearEncounter();cameraTransition=null;impacts.reset();crowd?.reset();finale.reset();startPoint=l;
+ if(civic){
+  const tour=document.querySelector('.civic-tour');
+  if(tour)Array.from(tour.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(civic.starts[i].id===l.id)));
  }
- if(housePoc)car=travel.actor;peopleInteraction??=new PeopleInteraction(world,{context:()=>({cityName:city.name,landmarks:data?.landmarks||[]}),voiceEnabled:sound});playerCars.sync(travel);focus.set(car.x,0,car.z);cameraHeading=car.heading;tramSim?.reset(car);buses?.reset(car,tramSim?.obstacles);if(mobility){mobility.externalBodies=transitBodies();mobility.reset(car);}npcScooters?.reset(car);roadblock?.reset();police?.reset();marketLife?.reset();universityLife?.reset();terminalLife?.reset();$('district-label').textContent=districtLabel(l,city?.name);carGroup.position.set(car.x,.1+groundAt(car.x,car.z),car.z);carGroup.rotation.y=car.heading;if(ready)updateTiles().catch(handleTileError);drawMinimap();}
+ car=makeCar(l.x,l.z,l.heading??(l.name==='Senate Square'?0:-Math.PI/2+.17));car.distance=distance;if(travel)travel.reset(car,world,{walk:walking});else {
+ travel=new PlayerTravel(car,world,{cars:()=>[...staticCars,...trafficCars],rides:()=>[...(knockables?.rideSources||[]),...(cyclists?.rideSources||[]),...(npcScooters?.rideSources||[])],obstacles:travelObstacles});
+ if(walking)travel.reset(car,world,{walk:true});
+ }
+ if(walking)car=travel.actor;peopleInteraction??=new PeopleInteraction(world,{context:()=>({cityName:city.name,landmarks:data?.landmarks||[]}),voiceEnabled:sound});playerCars.sync(travel);focus.set(car.x,0,car.z);cameraHeading=car.heading;tramSim?.reset(car);buses?.reset(car,tramSim?.obstacles);if(mobility){mobility.externalBodies=transitBodies();mobility.reset(car);}npcScooters?.reset(car);roadblock?.reset();police?.reset();marketLife?.reset();universityLife?.reset();terminalLife?.reset();$('district-label').textContent=districtLabel(l,city?.name);carGroup.position.set(car.x,.1+groundAt(car.x,car.z),car.z);carGroup.rotation.y=car.heading;if(ready)updateTiles().catch(handleTileError);drawMinimap();}
 function handleTileError(e){console.error(e);if(!document.body.classList.contains('booting'))toast('Some scenery could not load. Nearby streets will retry.');} // not over the welcome card
 const touchScreen=matchMedia('(pointer:coarse)').matches; // phones and tablets: no keyboard, so the HUD and touch buttons stay on
 if(touchScreen){document.body.classList.remove('clean-capture');document.body.classList.add('touch');}
@@ -1310,17 +1335,19 @@ function frame(now){
   shadowTick=(shadowTick+1)%2;
   renderer.shadowMap.needsUpdate=!copenhagenStyle()||!started||captureMode||resolution.smoothed<40||shadowTick===0;
  }
- if(housePoc&&car&&travel.mode==='walk'&&!CINEMATIC){
-  const eye=groundAt(car.x,car.z)+1.66,h=car.heading,pitch=housePoc.start.pitch;
+ if(ready){laphuStreet?.update(focus);civic?.update(focus);}
+ const walkingView=housePoc?.start||(travel?.mode==='walk'&&(startPoint?.civic||startPoint===laphuStreet?.start)?startPoint:null);
+ if(walkingView&&car&&travel.mode==='walk'&&!CINEMATIC){
+  const eye=groundAt(car.x,car.z)+1.66,h=car.heading,pitch=walkingView.pitch;
   camera.position.set(car.x,eye,car.z);
   camera.lookAt(car.x-Math.sin(h)*20,eye+Math.tan(pitch)*20,car.z-Math.cos(h)*20);
  }
  if(inspectionCamera){camera.position.set(...inspectionCamera.eye);camera.lookAt(...inspectionCamera.target);}
  {const pose=roadblock?.cameraPose()||finale.cameraPose(car);if(pose){camera.position.set(...pose.position);camera.lookAt(...pose.target);}} // arrest cinematic orbit
- const wantFov=inspectionCamera?.fov??(housePoc?69:chaseCamera&&started&&!inspectionCamera?cameraFov:DRIVE_FOV.min);if(camera.fov!==wantFov){camera.fov=wantFov;camera.updateProjectionMatrix();}
- playerCars.setVisible((!housePoc&&!inspectionCamera)||!!cinematic?.driving);
+ const wantFov=inspectionCamera?.fov??(walkingView?69:chaseCamera&&started&&!inspectionCamera?cameraFov:DRIVE_FOV.min);if(camera.fov!==wantFov){camera.fov=wantFov;camera.updateProjectionMatrix();}
+ playerCars.setVisible((!walkingView&&!inspectionCamera)||!!cinematic?.driving);
  marker.visible=!CINEMATIC&&!inspectionCamera&&ready&&!started;
-  travelRenderer.update(travel,started&&!paused&&!mapOpen?dt:0,{visible:inspectionCamera?!!inspectionCamera.showActor:!housePoc,actorVisible:!police?.busted,hold:marketShop?.holdPose()??null});
+  travelRenderer.update(travel,started&&!paused&&!mapOpen?dt:0,{visible:inspectionCamera?!!inspectionCamera.showActor:!walkingView,actorVisible:!police?.busted,hold:marketShop?.holdPose()??null});
   if(ready&&(!inspectionCamera||inspectionCamera.showActor)&&!paused&&!mapOpen&&!police?.busted){
    const birdStep=Math.min(.1,dt); // keep encounter pressure and bird motion on the same clock at low frame rates
    if(started){
@@ -1440,7 +1467,10 @@ async function boot(){
    const cycleMarkData=city.id==='copenhagen'?json(dataUrl('cycle-marks.json')).catch(()=>null):null; // bicycles painted on the cycle tracks (scripts/surface-dissolve.mjs)
    const radioData=city.id==='copenhagen'?json(dataUrl('radio-stations.json')).catch(()=>null):null; // car radio playlists (public domain / CC recordings, streamed)
    const parkedData=city.id==='copenhagen'?json(dataUrl('parked.json')).catch(()=>null):null; // kerbside parked cars (scripts/parked-cars.py)
-   const pocActive=city.housePoc&&new URLSearchParams(location.search).get('village')!=='1';
+   const pocActive=housePocActive(city,location.search);
+   const civicData=city.id==='laphu'&&!pocActive&&new URLSearchParams(location.search).get('civic')!=='0'
+    ?Promise.all([json(dataUrl('civic/scene.json')),new THREE.TextureLoader().loadAsync(dataUrl('civic/facades.jpg')).catch(()=>null)])
+     .catch(error=>{console.warn('La Phù civic survey unavailable',error);return null;}):null;
    const reconstructionData=city.reconstruction&&!pocActive?json(dataUrl(city.reconstruction)).catch(()=>null):null;
    const furnitureData=city.furniture&&!pocActive?json(dataUrl(city.furniture)).catch(()=>null):null; // street furniture detected in street-level photos (optional, any city)
    let mobilityData,landcoverData,tramData;[data,roofIndex,surfaceIndex,mobilityData,landcoverData,tramData,extensions]=await Promise.all([d,json(dataUrl('buildings3d-index.json')),json(dataUrl('surface-index.json')),json(dataUrl('mobility.json')).then(expandMobility),json(dataUrl('landcover.json')),json(dataUrl('trams.json')),loadExtensionIndex(json)]);
@@ -1449,6 +1479,13 @@ async function boot(){
     roofIndex={tiles:[],buildings:1};
     data.buildings=[housePoc.building];data.collision=null;
     data.landmarks=[housePoc.start];extensions=[];
+   }else if(city.id==='laphu'&&city.housePoc&&new URLSearchParams(location.search).get('row')!=='0'){
+    try{
+     const [manifest,model]=await Promise.all([json(dataUrl('house-poc/street.json')),json(dataUrl(city.housePoc))]);
+     const expand=new URLSearchParams(location.search).get('facades')==='all';
+     laphuStreet=createStreet(data,model,manifest,{expand,loadTexture:()=>new THREE.TextureLoader().loadAsync(dataUrl('house-poc/'+model.atlas))});
+     placeHidden.add(manifest.modelId);
+    }catch(error){console.warn('Using the base village without Ngõ 311 details',error);}
    }
    if(city.id.startsWith('copenhagen'))tramData={...tramData,paths:[],stops:[]}; // no street trams: its trams.json holds S-train route relations (Boulevard tunnel); drawn as tram track they crossed Nørreport at street level
    if(city.id.startsWith('copenhagen')){const dup=new Set(await json(dataUrl('duplicates.json')).catch(()=>[]));const ins=new Set(await json(dataUrl('insets.json')).catch(()=>[]));const late=new Set((eraData&&(await eraData)?.anachronisms)||[]);let n=0;for(const t of roofIndex.tiles)for(const p of t.parts){const k=t.file+':'+p.start;if(dup.has(k)||late.has(p.id)){p.duplicate=true;n++;}else if(ins.has(k))p.inset=true;} /* anachronisms (era.json): models from today left in 1760, Knippelsbro's 1937 tower */
@@ -1486,6 +1523,8 @@ async function boot(){
    for(const e of extensions)data.landmarks.push(...(e.starts||[]));
    areaLabel=areaCaption(helsinki?[...HELSINKI_AREAS,...extensions.flatMap(e=>e.starts||[])]:data.landmarks,city.name);
    let eraArrival=null;try{eraArrival=JSON.parse(sessionStorage.getItem('era-jump')||'null');sessionStorage.removeItem('era-jump');}catch{} // Y in Copenhagen: same spot, other century
+   const civicAssets=await civicData;
+   if(civicAssets)data.landmarks.push(...civicLayout(civicAssets[0]).starts);
    const requestedStart=new URLSearchParams(location.search).get('start'),firstStart=(eraArrival?.to===city.id&&Number.isFinite(eraArrival.x)?{name:city.era===1760?'1760':'Today',district:city.name,x:eraArrival.x,z:eraArrival.z,heading:eraArrival.heading}:null)||pickStart(data.landmarks,requestedStart)||pickStart(data.landmarks,city.defaultStart)||(helsinki?HARBOUR_START:data.landmarks[0]);
    treeTrunks=createTreeTrunks({lanes:mobilityData.roads.edges});
    const regionStages=new Map(),transitQueue=[],addTransit=e=>{if(!tramSim||!buses)transitQueue.push(e);else installTransit(e.transitLines,{trams:tramSim,tramRenderer,buses:buses.simulation});};
@@ -1518,6 +1557,12 @@ async function boot(){
     const [x,z]=housePoc.model.anchor;
     housePoc.group.position.y=groundAt(x,z);
     cityModel.add(housePoc.group);
+   }else if(laphuStreet){
+    laphuStreet.group.position.y=groundAt(...laphuStreet.model.anchor);
+    cityModel.add(laphuStreet.group);
+   }
+   if(civicAssets){
+    civic=createCivic(...civicAssets);civic.install(data,placeHidden);cityModel.add(civic.group);
    }
    if((landcoverData.polygons||landcoverData.runs||[]).length)cityModel.add(settleObject(createLandcover(landcoverData)));
    if(city.id.startsWith('copenhagen')){const lawns=(data.parks||[]).filter(p=>/Nurmikko|Kenttä/.test(p.kind)&&p.rings?.[0]?.length>3).map(p=>p.rings);if(lawns.length){const g=settleObject(createLandcover({polygons:lawns,chunk:city.era===1760?900:1800}),{maxEdge:6,tolerance:.18}); /* lawns lie under the surfaces: a coarser drape (1760's fields and ramparts made ~5M triangles) */g.name='Mapped lawns (under the surfaces)';g.position.y-=.22;g.updateMatrixWorld(true);cityModel.add(g);/* the coarse drape strays up to 18 cm: sunk below it, lawns no longer poke through paved squares (1760 blotches); terrain ground sits 50 cm down */}} // lawns the surface data leaves bare (Krinsen on Kongens Nytorv, park lawns)
@@ -1623,6 +1668,8 @@ async function boot(){
    {const pd=parkedData&&await parkedData;if(pd){if(vehicleBodies)await vehicleBodies;parkedCars=createParkedCars(pd,{bodies:['hatchback','sedan','estate','crossover'].map(t=>({parts:vehicleBodyParts(t),spec:VEHICLE_SPECS[t]})).filter(b=>b.parts)});cityModel.add(parkedCars.group);streetObstacles.push(...parkedCars.obstacles);}}
    const reconstructionReport=reconstructionData&&await reconstructionData;
    const mapped=furnitureData&&await furnitureData;let mappedFurniture=null;
+   if(civic&&mapped?.items)mapped.items=mapped.items.filter(civic.keepFurniture);
+   if(laphuStreet&&mapped?.items)mapped.items=mapped.items.filter(laphuStreet.keepFurniture);
    if(mapped?.items)for(const pl of places)mapped.items=mapped.items.filter(i=>!(pl.dropFurniture||[]).some(([x,z,r])=>Math.hypot(i.x-x,i.z-z)<r)); // replaced by the place's own lamps and masts
    if(mapped?.items&&city.id==='copenhagen')mapped.items.push(...hotdogItems()); // hot-dog stands on the squares (street-food.js)
    if(mapped?.items?.length&&city.id.startsWith('copenhagen')){ /* furniture placed from photos can land on the carriageway: drop what stands in a traffic lane, off the pavement */
@@ -1726,7 +1773,7 @@ async function boot(){
    progress(98,'Warming up shaders');{const shown=[];scene.traverse(o=>{if(!o.visible){o.visible=true;shown.push(o);}}); /* hidden things too (night lamps, rain, far versions): compiled now, not mid-drive */await Promise.race([compileShaders(scene).catch(()=>{}),new Promise(r=>setTimeout(r,6000))]);for(const o of shown)o.visible=false;}
    progress(100,'Ready');
    ready=true;carGroup.visible=true;marker.visible=true;loadingScreen.ready(startPoint.name);
-   if(housePoc)start();
+   if(housePoc||firstStart.civic||firstStart===laphuStreet?.start)start();
    if(CINEMATIC)setTimeout(()=>{start();camera.layers.disable(1);let steerFrom=null;cinematic=createCinematic({ground:(x,z)=>{const g=groundAt(x,z);if(!inWaterPolygons(data.water,x,z))return g;const w=waterAt(x,z)??seaLevel();return w!==null&&w>g?w:g;}, /* over water: heights from the surface, not the bed */setCamera:p=>{inspectionCamera=p;},loaded:()=>!loadingTiles.size&&!uploads.size&&!peopleLoading&&!bakesPending(), /* the people baked before a shot plays: a bake mid-shot is a hitch */era:city.era,shots:pickShots(city.era,location.search),roads:()=>mobility?.roads,cars:()=>cineObstacles(car),clear:(x,z)=>!world?.buildings?.at(x,z),
     solid:(x,z,y)=>{const b=world?.cameraBuildings?.at(x,z);return !!b&&y<groundAt(x,z)+(b.height>2?Math.min(60,b.height):12)+.6;}, /* the lens stays out of houses (cinematic.js clearEye) */
     near:(()=>{let n=-1,index=null;const LENS=.9,round=it=>it.radius>0&&!it.rings; /* street objects within a metre of the lens: posts, signs, trunks, bins, stalls, parked cars */
@@ -1746,6 +1793,30 @@ async function boot(){
    startPicker=createStartPicker({starts:data.landmarks,current:startPoint,onChange:previewStart});
    if(city.id.startsWith('copenhagen'))bigMap=createBigMap({base:()=>mapCache,view:()=>mapView,landmarks:()=>data.landmarks,player:()=>car,targets:()=>cph?.minimapTargets()||[],route:()=>cph?.route?.(),onTravel:travelTo,radius:()=>RADIUS});
    const menu=$('landmark-buttons');data.landmarks.forEach((l,i)=>{const b=document.createElement('button');b.textContent=`${i+1}  ${l.name}`;b.addEventListener('click',()=>visitStart(l,b));menu.append(b);});
+   if(civic&&firstStart.civic){
+    const nav=document.createElement('nav');
+    nav.className='civic-tour';nav.setAttribute('aria-label','Các điểm xem tại La Phù');
+    const labels=['Ủy ban','Tiểu học','Dọc đường'];
+    const stops=data.landmarks.filter(l=>l.civic);
+    stops.forEach((l,i)=>{
+     const btn=document.createElement('button');
+     btn.textContent=labels[i];btn.title=l.name;
+     btn.setAttribute('aria-pressed',String(l===firstStart));
+     btn.onclick=()=>{
+      if(!ready||paused||mapOpen||switchingStart)return;
+      keys.clear();setStart(l);startPicker.set(l);
+      history.replaceState(null,'',startUrl(location,city,l));btn.blur();
+     };
+     nav.append(btn);
+    });
+    document.body.append(nav);
+   }
+   if(housePoc||laphuStreet){
+    const link=document.createElement('button');
+    link.textContent=housePoc?'Đi bộ trong làng · Ngõ 311 ↗':'Xem riêng nhà trụ đỏ ↗';
+    link.addEventListener('click',()=>location.assign(housePoc?'?city=laphu&village=1&start=ngo-311':'?city=laphu'));
+    menu.append(link);
+   }
    updateDataCounts();
    if(!helsinki){
     document.querySelector('#map-dialog h2').textContent=`${city.name}.`;
@@ -1762,10 +1833,15 @@ async function boot(){
     }
     const links=[['OpenStreetMap','https://www.openstreetmap.org/copyright']];
     if(city.counts?.overtureBuildings)links.push(['Overture Maps','https://docs.overturemaps.org/attribution/']);
-    if(housePoc){
-     document.querySelector('#sources-dialog .help-note').textContent='One house reconstructed from calibrated Mapillary imagery. The hidden rear and interior stay unmodelled.';
-     for(const photo of housePoc.model.sources)links.push(['Mapillary '+photo.id+' / '+photo.author,'https://www.mapillary.com/app/?pKey='+photo.id]);
-     links.push(['Photo textures ? CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/']);
+    if(housePoc||laphuStreet){
+     document.querySelector('#sources-dialog .help-note').textContent=laphuStreet?'Ngõ 311 có một nhà dựng từ ảnh. Vị trí ghép với bản đồ còn tạm tính. Các chi tiết tạo theo mẫu là ước lượng.':'One house reconstructed from calibrated Mapillary imagery. The hidden rear and interior stay unmodelled.';
+     for(const photo of (housePoc||laphuStreet).model.sources)links.push(['Mapillary '+photo.id+' / '+photo.author,'https://www.mapillary.com/app/?pKey='+photo.id]);
+     links.push(['Photo textures · CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/']);
+    }
+    if(civic){
+     document.querySelector('#sources-dialog .help-note').textContent='UBND và Trường Tiểu học La Phù theo ảnh Mapillary ngày 15/11/2023. Mặt đứng được nắn phối cảnh, một số biển được viết lại. Bề rộng đường, sân và khối nhà bị che là ước lượng.';
+     for(const {id,author} of civicAssets[0].images)links.push(['Mapillary '+id+' / '+author,'https://www.mapillary.com/app/?pKey='+id]);
+     links.push(['UBND & trường · CC BY-SA 4.0',civicAssets[0].license]);
     }
     if(reconstructionReport)links.push(['Reconstruction coverage',dataUrl(city.reconstruction)]);
     if(city.furniture||reconstructionReport?.buildings?.photoSupported)links.push(['Mapillary','https://www.mapillary.com/']);
@@ -1807,7 +1883,7 @@ async function boot(){
     standAt(i=0,{distance=1.2}={}){const s=marketShop.stalls[i];if(!s||travel?.mode!=='walk')return null;const {nx,nz}=stallFrame(s),p={x:s.x+nx*(s.d/2+distance),z:s.z+nz*(s.d/2+distance),heading:Math.atan2(nx,nz)};
      Object.assign(travel.actor,p,{speed:0,steer:0});car=travel.actor;cameraHeading=driveCamera.heading=p.heading;return p;}};
    const baseState=window.openCityDrive.getState;
-   window.openCityDrive.getState=()=>({...baseState(),housePoc:housePoc?{name:housePoc.model.name,overture:housePoc.model.overture.id,patches:housePoc.model.patches.length,base:housePoc.group.position.y}:null,reconstruction:reconstructionReport,buses:buses.snapshot(),police:police.snapshot(),finale:finale.snapshot(),roadblock:roadblock.snapshot(),knockables:knockables?.snapshot(),impacts:impacts.snapshot(),crossingSigns:crossingSigns.userData,routeCrossingSigns:routeCrossingSigns.userData,places:places.map(p=>p.place),speciesTrees:speciesTrees?{...speciesTrees.stats,shown:speciesTrees.levels()}:null,details:helsinki?{terminal:terminalLife.snapshot(),market:marketLife.group.userData,university:universityLife.group.userData,senate:senateProps.group.userData,roadworks:roadworks.group.userData,furniture:furniture.group.userData,micromobility:{...micromobility.group.userData,...micromobility.knockables.snapshot()},amanda:market.group.userData.amanda,kaivokatu:kaivokatuDetails.group.userData,station:{...stationStreetLife.group.userData,extraTrafficSlots:16,activeExtraCars:mobility.cars.filter(c=>c.stationOnly&&c.edge).length}}:{}});
+   window.openCityDrive.getState=()=>({...baseState(),civic:civic?.snapshot()??null,street:laphuStreet?.snapshot()??null,housePoc:housePoc?{name:housePoc.model.name,overture:housePoc.model.overture.id,schema:housePoc.model.schemaVersion,patches:housePoc.model.patches.length,parts:housePoc.model.parts?.length||0,base:housePoc.group.position.y}:null,reconstruction:reconstructionReport,buses:buses.snapshot(),police:police.snapshot(),finale:finale.snapshot(),roadblock:roadblock.snapshot(),knockables:knockables?.snapshot(),impacts:impacts.snapshot(),crossingSigns:crossingSigns.userData,routeCrossingSigns:routeCrossingSigns.userData,places:places.map(p=>p.place),speciesTrees:speciesTrees?{...speciesTrees.stats,shown:speciesTrees.levels()}:null,details:helsinki?{terminal:terminalLife.snapshot(),market:marketLife.group.userData,university:universityLife.group.userData,senate:senateProps.group.userData,roadworks:roadworks.group.userData,furniture:furniture.group.userData,micromobility:{...micromobility.group.userData,...micromobility.knockables.snapshot()},amanda:market.group.userData.amanda,kaivokatu:kaivokatuDetails.group.userData,station:{...stationStreetLife.group.userData,extraTrafficSlots:16,activeExtraCars:mobility.cars.filter(c=>c.stationOnly&&c.edge).length}}:{}});
    if(import.meta.env.DEV)window.openCityDrive.testPoliceIncident=(kind='vehicle',id='test')=>police.report(kind,id);
    if(import.meta.env.DEV){window.openCityDrive.post=post;window.openCityDrive.camera=camera;} // perf/visual inspection of the post pipeline
    if(import.meta.env.DEV){window.openCityDrive.mobility=mobility;window.openCityDrive.travel=travel;window.openCityDrive.objects=world.objects;window.openCityDrive.npcScooters=npcScooters;} // tests: stage NPC cars for crash checks
@@ -1832,6 +1908,7 @@ async function boot(){
     await Promise.all([updateTiles(),surfaceStreamer?.ensure(car,{radius:420})]);await waitForUploads(uploads,{stopped:gameIsStopped});
     mappedFurniture?.update();
     return {loaded:loadedTiles.size, loading:loadingTiles.size, uploads:uploads.size,
+     streetFronts:[...loadedTiles.values()].flatMap(g=>g.userData.streetFronts||[]),
      near:[...loadedTiles.values()].filter(group=>group.visible&&group.userData.level==='near').length,
      far:[...loadedTiles.values()].filter(group=>group.visible&&group.userData.level==='far').length,
      detail:[...loadedTiles.values()].flatMap(group=>group.visible?group.children:[])

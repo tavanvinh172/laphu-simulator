@@ -4,6 +4,14 @@ Mở `http://127.0.0.1:5173/?city=laphu` sau khi chạy `npm run dev`. Khu vực
 
 Kinh nghiệm mặc định của La Phù hiện là PoC tái tạo một ngôi nhà thực từ ảnh Mapillary: [Nhà góc ngõ có trụ viền đỏ](house-poc/README.md). Hồ sơ ghi rõ phần dựng từ ảnh, phần ước lượng, độ lệch so với Overture và kết quả kiểm thử.
 
+## UBND và Trường Tiểu học La Phù
+
+[Mở cảnh giữa hai cổng](http://127.0.0.1:5173/?city=laphu&village=1&start=uy-ban&row=0). Chọn **Ủy ban**, **Tiểu học** hoặc **Dọc đường** ở đầu màn hình. [Hồ sơ ảnh, phương pháp, giới hạn và kiểm thử](civic/README.md).
+
+## Đi bộ ở Ngõ 311
+
+Mở [nhà trụ đỏ trong làng](http://127.0.0.1:5173/?city=laphu&village=1&start=ngo-311) để xem nhà mẫu trong cảnh có giao thông. Tám mặt tiền lân cận được dựng theo quy tắc ước lượng. Xem [hướng dẫn dựng lại, kiểm thử và xuất GLB bằng Lemo](../../docs/implementation_plan/12-ban-thu-ngo-311.md).
+
 ## Dựng và cập nhật
 
 Cài Node theo `.node-version`, FFmpeg trên `PATH` và Python 3.11 trở lên có Overture CLI. Bản thử dùng Python 3.12. Nếu máy có nhiều bản Python, đặt `OVERTURE_PYTHON` thành đường dẫn tới bản đã cài CLI.

@@ -70,7 +70,7 @@ test('the player wears its own colours: a recoloured copy, the walkers keep thei
 // A `//` comment written into a one-line statement swallows the rest of the line (it hid the Absalon rider and the
 // rigged walkers' distance test). Every module must at least parse.
 test('every source module parses',()=>{
- const files=[];const walk=d=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory())walk(p);else if(/\.m?js$/.test(e.name))files.push(p);}};walk('src');
+ const files=[];const walk=d=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.name.startsWith('.'))continue;if(e.isDirectory())walk(p);else if(/\.m?js$/.test(e.name))files.push(p);}};walk('src');
  const bad=files.filter(f=>spawnSync(process.execPath,['--check',f],{encoding:'utf8'}).status!==0);
  assert.deepEqual(bad,[]);
 });

@@ -1,0 +1,42 @@
+{
+ "schemaVersion": 1,
+ "passA": {
+  "name": "automated+visual single-operator audit",
+  "reviewer": "agent (Qoder) — not independent",
+  "completedAt": "2026-12-29T13:08:53.305Z",
+  "status": "complete",
+  "scope": [
+   "parsed OSM/Overture/Mapillary/reconstruction caches and house model evidence",
+   "audited all 24 rectified views (visual inspection of JPEG views)",
+   "cross-checked build vs verification sets for zero overlap",
+   "computed gate width/height and Overture offset numerically",
+   "built GIS layers and round-trip checks"
+  ],
+  "checks": {
+   "imageOverlap": true,
+   "roundTripMaxErrorM": 0.006205,
+   "buildImages": 10,
+   "verificationImages": 14,
+   "rowHouses": 14,
+   "gateWidthM": 3.0833,
+   "overtureOffsetM": 10,
+   "unresolvedCount": 11
+  }
+ },
+ "passB": {
+  "name": "independent human review",
+  "reviewer": null,
+  "scheduledFor": null,
+  "status": "pending",
+  "reason": "No second independent reviewer available in this environment; G1 requirement of two independent review passes is NOT yet satisfied.",
+  "checklist": [
+   "re-inspect 24 views and occluder flags",
+   "recompute gate measurements from tracks/pixels",
+   "confirm Overture offset finding",
+   "validate GIS layers in QGIS",
+   "sign off unresolved items or add new ones"
+  ]
+ },
+ "independentReviewComplete": false,
+ "note": "Honest pending state: only pass A has been performed; do not publish or accept surfaces until pass B completes."
+}

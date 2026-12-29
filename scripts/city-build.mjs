@@ -31,7 +31,7 @@ import {reconstructFurniture, reconstructStreet} from './reconstruct-street.mjs'
 import {env} from './env.mjs';
 import {atomicWrite,loadJson,writeJson} from './reconstruction-io.mjs';
 import {encodeReconstructionTile} from '../src/reconstruction-tile.js';
-import {buildArgs,overpass as overpassQuery,overpassSettings,fetchTransit,beginStage,carryOver,keepRegistered,parseStarts,placeStart,defaultStartName} from './city-build-tools.mjs';
+import {buildArgs,overpass as overpassQuery,overpassSettings,fetchTransit,beginStage,carryOver,keepRegistered,validateEntryPaths,parseStarts,placeStart,defaultStartName} from './city-build-tools.mjs';
 
 const {id,refresh}=buildArgs(process.argv.slice(2));
 const def=JSON.parse(fs.readFileSync(path.join('cities',id,'city.json'))),settings=overpassSettings(def);
@@ -476,11 +476,21 @@ if(def.terrain!==false){const terrain=await import('./city-terrain.mjs');
   terrain.registerTerrain(entry,summary);
  }
  catch(error){throw Error(`terrain failed (${error.message}); the previous version stays. Retry, or set "terrain": false in city.json to build the city flat`);}}
-// Complete: swap the new city in, then register it.
-stage.commit();
-const regFile='public/cities/index.json',registryFile=fs.existsSync(regFile)?JSON.parse(fs.readFileSync(regFile)):{schemaVersion:1,cities:[]};
-registryFile.cities=[...registryFile.cities.filter(c=>c.id!==id),keepRegistered(registryFile.cities.find(c=>c.id===id),entry)];
-fs.writeFileSync(regFile,JSON.stringify(registryFile,null,1));
+// Complete: validate what the registry will point at, swap the new city in, then write the registry.
+// A failure while writing the registry rolls the folder back, so index and files never disagree.
+const regFile='public/cities/index.json',oldRegistry=fs.existsSync(regFile)?fs.readFileSync(regFile,'utf8'):null;
+const registryFile=oldRegistry?JSON.parse(oldRegistry):{schemaVersion:1,cities:[]};
+const keptEntry=keepRegistered(registryFile.cities.find(c=>c.id===id),entry,{exists:rel=>fs.existsSync(path.join(OUT,rel))});
+validateEntryPaths(keptEntry,OUT);
+if (id==='laphu' && keptEntry.housePoc && fs.existsSync('cities/laphu/row/row.json')) {
+ const {compileStreet}=await import('./laphu-street.mjs');
+ writeJson(path.join(OUT,'house-poc/street.json'),compileStreet(OUT));
+}
+registryFile.cities=[...registryFile.cities.filter(c=>c.id!==id),keptEntry];
+stage.commit({keepPrevious:true});
+try{const tmp=regFile+'.tmp';fs.writeFileSync(tmp,JSON.stringify(registryFile,null,1));fs.renameSync(tmp,regFile);}
+catch(error){fs.rmSync(regFile+'.tmp',{force:true});stage.rollback();if(oldRegistry!=null)fs.writeFileSync(regFile,oldRegistry);else fs.rmSync(regFile,{force:true});throw error;}
+stage.finalize();
 (await import('./facades.mjs')).shipFacades(id); // façades described from street-level photos, if any (cities/<id>/facades.json)
 // Photo-matched places (cities/<id>/<place>-reference.json): square paving, tram stops, species trees, landmarks.
 {const places=await import('./place-build.mjs');for(const p of places.placesOf(id))console.log(`place ${p}:`,JSON.stringify(places.buildPlace(id,p,{refresh})));}

@@ -1,0 +1,332 @@
+{
+ "type": "FeatureCollection",
+ "name": "row_frontage.geojson",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "note": "Street-facing frontage segments: ${redBid} measured, others provisional Overture edges"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-01",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 9.65,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7316804,
+      20.9825694
+     ],
+     [
+      105.7315878,
+      20.9825644
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-02",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 3.66,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7317155,
+      20.9825713
+     ],
+     [
+      105.7316804,
+      20.9825694
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-03",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 6.53,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7317782,
+      20.9825747
+     ],
+     [
+      105.7317155,
+      20.9825713
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-04",
+    "role": "target",
+    "source": "measured front edge (tracks)",
+    "widthM": 9.6479,
+    "method": "A"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319817,
+      20.9825367
+     ],
+     [
+      105.7320684,
+      20.9825679
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-05",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 8.07,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7318557,
+      20.9825789
+     ],
+     [
+      105.7317782,
+      20.9825747
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-06",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 10.38,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7321753,
+      20.982508
+     ],
+     [
+      105.7320757,
+      20.9825026
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-07",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 7.58,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7322328,
+      20.9826125
+     ],
+     [
+      105.732304,
+      20.9826273
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-08",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 10.39,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7322213,
+      20.9825553
+     ],
+     [
+      105.7323183,
+      20.9825777
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-09",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 8.92,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7323736,
+      20.9825052
+     ],
+     [
+      105.7322878,
+      20.9825052
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-10",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 10.58,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7323264,
+      20.9826156
+     ],
+     [
+      105.732425,
+      20.9826394
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-11",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 7.63,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7323738,
+      20.9825957
+     ],
+     [
+      105.7324471,
+      20.9825932
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-12",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 8.43,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7324813,
+      20.9825093
+     ],
+     [
+      105.7324016,
+      20.9824955
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-13",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 6.35,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7325414,
+      20.9825197
+     ],
+     [
+      105.7324813,
+      20.9825093
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-14",
+    "role": "provisional",
+    "source": "Overture street-facing edge (roofprint, not wall line)",
+    "widthM": 9.8,
+    "method": "C"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7324707,
+      20.9825753
+     ],
+     [
+      105.7325648,
+      20.9825802
+     ]
+    ]
+   }
+  }
+ ]
+}

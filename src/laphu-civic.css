@@ -1,0 +1,15 @@
+.civic-tour {
+  display:none; position:absolute; top:calc(env(safe-area-inset-top, 0px) + 16px);
+  left:50%; transform:translateX(-50%); z-index:23;
+  background:rgba(15,36,35,.9); border:1px solid #ffffff42; border-radius:24px;
+  padding:4px; box-shadow:0 3px 14px #19252126; white-space:nowrap;
+}
+body.driving:not(.booting,.busted,.photo-mode,.map-open,.paused) .civic-tour {display:flex}
+.civic-tour button {background:transparent; border-radius:19px; padding:9px 15px; color:#fff;
+  font:600 13px/1.25 system-ui,sans-serif; pointer-events:auto}
+.civic-tour button:hover {background:#ffffff20}
+.civic-tour button[aria-pressed=true] {background:#f8f4e9; color:#15362e}
+@media(max-width:700px) {
+  .civic-tour {top:calc(env(safe-area-inset-top, 0px) + 62px)}
+  .civic-tour button {font-size:12px;padding:8px 10px}
+}

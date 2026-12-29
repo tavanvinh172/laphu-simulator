@@ -65,6 +65,8 @@ def fit_plane(spec,points):
         normal=vectors[-1]
     if 'toward' in spec and normal@np.array(spec['toward'])<0:
         normal=-normal
+    elif 'toward' not in spec and not spec.get('vertical',True) and normal[np.argmax(np.abs(normal))]<0:
+        normal=-normal  # SVD sign is arbitrary across LAPACK builds; fix it so cache replays match
     return center+normal*spec.get('offset',0),normal
 
 
@@ -142,6 +144,24 @@ def tile_patch(patch,plane,cameras,images):
         image=cv2.remap(images[cam],uv[...,0].astype('float32'),uv[...,1].astype('float32'),cv2.INTER_LINEAR)
         good=(mask>0)&(draw[:,:,3]==0)
         draw[good,:3]=image[good]
+        draw[good,3]=mask[good]
+    if patch.get('fillSwatch') and np.any((mask>0)&(draw[:,:,3]==0)):
+        # Neutral material fill for pixels hidden by a removed object (G2); sampled from a build-set view.
+        fs=patch['fillSwatch']; src=images[fs['photo']]
+        x0,y0,x1,y1=fs['swatch']; crop=src[y0:y1,x0:x1]
+        if fs.get('repeat'):
+            scale=fs.get('scale',1.0)
+            tw=max(4,int(round(crop.shape[1]*scale))); th=max(4,int(round(crop.shape[0]*scale)))
+            base=cv2.resize(crop,(tw,th),interpolation=cv2.INTER_CUBIC)
+            block=np.concatenate([base[:,::-1],base],axis=1)
+            block=np.concatenate([block[::-1],block],axis=0)
+            tex=block[np.arange(h)[:,None]%block.shape[0],np.arange(w)[None,:]%block.shape[1]]
+        else:
+            tex=cv2.resize(crop,(w,h),interpolation=cv2.INTER_CUBIC)
+        if 'tint' in fs:
+            tex=np.clip(tex.astype(np.float32)*np.array(fs['tint'],np.float32),0,255).astype(np.uint8)
+        good=(mask>0)&(draw[:,:,3]==0)
+        draw[good,:3]=tex[good]
         draw[good,3]=mask[good]
     return xyz,tex_coords,draw
 

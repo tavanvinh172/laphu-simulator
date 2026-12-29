@@ -1,0 +1,698 @@
+{
+  "note": "Hand-traced QA marks in the 1200x900 rectified verification views (src x right, y down). Traced from the verification photos only; the model is never used to place marks. Verification captures are never donors.",
+  "verification": {
+    "361895486201905": {
+      "description": "Right-side street view of the front and east fence line; neighbour house in right foreground.",
+      "landmarks": {
+        "left_pier_ground": {
+          "obs": [
+            444,
+            685
+          ],
+          "part": "lower"
+        },
+        "right_pier_ground": {
+          "obs": [
+            570,
+            699
+          ],
+          "part": "lower"
+        },
+        "gate_pier_left_cap": {
+          "obs": [
+            463,
+            545
+          ],
+          "part": "lower"
+        },
+        "right_pier_cap": {
+          "obs": [
+            570,
+            532
+          ],
+          "part": "lower"
+        },
+        "plinth_top_left": {
+          "obs": [
+            594,
+            623
+          ],
+          "part": "lower"
+        },
+        "board_tl": {
+          "obs": [
+            779,
+            581
+          ],
+          "part": "lower"
+        },
+        "board_tr": {
+          "obs": [
+            837,
+            580
+          ],
+          "part": "lower"
+        },
+        "board_bl": {
+          "obs": [
+            786,
+            628
+          ],
+          "part": "lower"
+        },
+        "board_br": {
+          "obs": [
+            841,
+            627
+          ],
+          "part": "lower"
+        },
+        "awning_tip_left": {
+          "obs": [
+            431,
+            458
+          ],
+          "part": "upper"
+        },
+        "roof_left": {
+          "obs": [
+            481,
+            305
+          ],
+          "part": "upper"
+        },
+        "upper_roof_right": {
+          "obs": [
+            689,
+            303
+          ],
+          "part": "upper"
+        }
+      },
+      "occludedLandmarks": {
+        "gable_ridge": "covered by bougainvillea canopy and neighbour roof edge",
+        "gable_emblem": "covered by bougainvillea canopy",
+        "gable_left_cap": "covered by bougainvillea canopy",
+        "front_grille_upper_left": "crossed by overhead wires, flag and pole; not scored"
+      },
+      "observedOutline": [
+        [
+          482,
+          303
+        ],
+        [
+          690,
+          302
+        ],
+        [
+          838,
+          210
+        ],
+        [
+          884,
+          300
+        ],
+        [
+          870,
+          655
+        ],
+        [
+          843,
+          663
+        ],
+        [
+          586,
+          700
+        ],
+        [
+          566,
+          699
+        ],
+        [
+          553,
+          663
+        ],
+        [
+          470,
+          663
+        ],
+        [
+          447,
+          684
+        ],
+        [
+          443,
+          682
+        ],
+        [
+          444,
+          557
+        ],
+        [
+          438,
+          554
+        ],
+        [
+          438,
+          546
+        ],
+        [
+          457,
+          545
+        ],
+        [
+          457,
+          481
+        ],
+        [
+          440,
+          466
+        ],
+        [
+          431,
+          457
+        ],
+        [
+          477,
+          451
+        ],
+        [
+          477,
+          335
+        ]
+      ],
+      "occluders": [
+        {
+          "name": "neighbour house wall and fence (right foreground)",
+          "polygon": [
+            [
+              878,
+              120
+            ],
+            [
+              1200,
+              40
+            ],
+            [
+              1200,
+              900
+            ],
+            [
+              875,
+              900
+            ]
+          ]
+        },
+        {
+          "name": "bougainvillea canopy",
+          "polygon": [
+            [
+              640,
+              470
+            ],
+            [
+              680,
+              360
+            ],
+            [
+              760,
+              265
+            ],
+            [
+              850,
+              225
+            ],
+            [
+              950,
+              210
+            ],
+            [
+              1015,
+              270
+            ],
+            [
+              1015,
+              590
+            ],
+            [
+              900,
+              585
+            ],
+            [
+              820,
+              570
+            ],
+            [
+              720,
+              562
+            ],
+            [
+              660,
+              540
+            ],
+            [
+              640,
+              505
+            ]
+          ]
+        }
+      ],
+      "ignoredThin": "overhead wires, flag poles/banners and the small blue street sign pole (each < 0.5% of projected area)"
+    },
+    "249848458097020": {
+      "description": "Street view from the south-south-west facing the gate, front fence and upper gable; tree on the right and a parked person/motorbike in the right foreground.",
+      "landmarks": {
+        "left_pier_ground": {
+          "obs": [
+            370,
+            748
+          ],
+          "part": "lower"
+        },
+        "right_pier_ground": {
+          "obs": [
+            620,
+            779
+          ],
+          "part": "lower"
+        },
+        "gate_pier_left_cap": {
+          "obs": [
+            413,
+            508
+          ],
+          "part": "lower"
+        },
+        "right_pier_cap": {
+          "obs": [
+            600,
+            489
+          ],
+          "part": "lower"
+        },
+        "plinth_top_left": {
+          "obs": [
+            656,
+            633
+          ],
+          "part": "lower"
+        },
+        "front_grille_floor": {
+          "obs": [
+            908,
+            619
+          ],
+          "part": "lower"
+        },
+        "board_tl": {
+          "obs": [
+            924,
+            563
+          ],
+          "part": "lower"
+        },
+        "board_tr": {
+          "obs": [
+            990,
+            563
+          ],
+          "part": "lower"
+        },
+        "board_bl": {
+          "obs": [
+            935,
+            636
+          ],
+          "part": "lower"
+        },
+        "roof_left": {
+          "obs": [
+            424,
+            193
+          ],
+          "part": "upper"
+        },
+        "upper_roof_right": {
+          "obs": [
+            690,
+            238
+          ],
+          "part": "upper"
+        },
+        "awning_tip_left": {
+          "obs": [
+            370,
+            336
+          ],
+          "part": "upper"
+        },
+        "gable_ridge": {
+          "obs": [
+            960,
+            47
+          ],
+          "part": "upper"
+        },
+        "gable_emblem": {
+          "obs": [
+            969,
+            121
+          ],
+          "part": "upper"
+        },
+        "gable_left_cap": {
+          "obs": [
+            862,
+            164
+          ],
+          "part": "upper"
+        }
+      },
+      "occludedLandmarks": {
+        "board_br": "covered by the parked person/motorbike",
+        "front_grille_upper_left": "crossed by overhead wires and flag; not scored"
+      },
+      "observedOutline": [
+        [
+          426,
+          187
+        ],
+        [
+          600,
+          205
+        ],
+        [
+          750,
+          193
+        ],
+        [
+          768,
+          190
+        ],
+        [
+          955,
+          48
+        ],
+        [
+          1130,
+          100
+        ],
+        [
+          1125,
+          200
+        ],
+        [
+          1105,
+          470
+        ],
+        [
+          1100,
+          700
+        ],
+        [
+          975,
+          708
+        ],
+        [
+          870,
+          716
+        ],
+        [
+          760,
+          730
+        ],
+        [
+          627,
+          756
+        ],
+        [
+          578,
+          760
+        ],
+        [
+          450,
+          744
+        ],
+        [
+          382,
+          755
+        ],
+        [
+          395,
+          520
+        ],
+        [
+          438,
+          497
+        ],
+        [
+          438,
+          400
+        ],
+        [
+          380,
+          352
+        ],
+        [
+          374,
+          335
+        ],
+        [
+          438,
+          303
+        ],
+        [
+          438,
+          200
+        ]
+      ],
+      "occluders": [
+        {
+          "name": "tree canopy (right)",
+          "polygon": [
+            [
+              1120,
+              105
+            ],
+            [
+              1200,
+              95
+            ],
+            [
+              1200,
+              480
+            ],
+            [
+              1055,
+              480
+            ],
+            [
+              1030,
+              470
+            ],
+            [
+              985,
+              475
+            ],
+            [
+              900,
+              472
+            ],
+            [
+              890,
+              440
+            ],
+            [
+              915,
+              420
+            ],
+            [
+              940,
+              385
+            ],
+            [
+              955,
+              350
+            ],
+            [
+              985,
+              335
+            ],
+            [
+              1000,
+              300
+            ],
+            [
+              1020,
+              270
+            ],
+            [
+              1040,
+              230
+            ],
+            [
+              1060,
+              195
+            ],
+            [
+              1085,
+              165
+            ],
+            [
+              1105,
+              135
+            ]
+          ]
+        },
+        {
+          "name": "parked person and motorbike (right foreground)",
+          "polygon": [
+            [
+              1000,
+              555
+            ],
+            [
+              1050,
+              555
+            ],
+            [
+              1070,
+              600
+            ],
+            [
+              1125,
+              630
+            ],
+            [
+              1140,
+              680
+            ],
+            [
+              1120,
+              730
+            ],
+            [
+              1100,
+              790
+            ],
+            [
+              1060,
+              805
+            ],
+            [
+              990,
+              805
+            ],
+            [
+              970,
+              750
+            ],
+            [
+              945,
+              725
+            ],
+            [
+              945,
+              690
+            ],
+            [
+              970,
+              640
+            ],
+            [
+              985,
+              600
+            ]
+          ]
+        },
+        {
+          "name": "hanging lantern",
+          "polygon": [
+            [
+              510,
+              300
+            ],
+            [
+              530,
+              270
+            ],
+            [
+              560,
+              255
+            ],
+            [
+              590,
+              262
+            ],
+            [
+              607,
+              290
+            ],
+            [
+              605,
+              330
+            ],
+            [
+              590,
+              355
+            ],
+            [
+              560,
+              365
+            ],
+            [
+              530,
+              350
+            ],
+            [
+              512,
+              330
+            ]
+          ]
+        },
+        {
+          "name": "blue street sign and pole",
+          "polygons": [
+            [
+              [
+                716,
+                486
+              ],
+              [
+                772,
+                486
+              ],
+              [
+                772,
+                521
+              ],
+              [
+                716,
+                521
+              ]
+            ],
+            [
+              [
+                696,
+                545
+              ],
+              [
+                706,
+                545
+              ],
+              [
+                718,
+                755
+              ],
+              [
+                708,
+                755
+              ]
+            ]
+          ]
+        }
+      ],
+      "ignoredThin": "overhead wires, white flag banners at the roof, dark banner poles and the second thin white pole near x=760 (each < 0.5% of projected area)"
+    }
+  }
+}

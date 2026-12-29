@@ -159,7 +159,7 @@ export function buildPlace(cityId,place,{refresh=false,registry='public/cities/i
  return {paving:paving.length,heights:Object.keys(heights).length,trees:trees.length,platforms:platforms.length,shelters:shelters.length,masts:masts.length,landmarks:landmarks.length};
 }
 // Every place a city describes: cities/<id>/<place>-reference.json.
-export const placesOf=id=>fs.existsSync(path.join('cities',id))?fs.readdirSync(path.join('cities',id)).filter(f=>f.endsWith('-reference.json')&&!JSON.parse(fs.readFileSync(path.join('cities',id,f))).referenceOnly).map(f=>f.replace(/-reference\.json$/,'')):[];
+export const placesOf=id=>fs.existsSync(path.join('cities',id))?fs.readdirSync(path.join('cities',id)).filter(f=>!f.startsWith('.')&&f.endsWith('-reference.json')&&!JSON.parse(fs.readFileSync(path.join('cities',id,f))).referenceOnly).map(f=>f.replace(/-reference\.json$/,'')):[];
 
 if(import.meta.url===pathToFileURL(process.argv[1]).href){
  const [id,place]=process.argv.slice(2).filter(a=>!a.startsWith('--'));if(!id)throw Error('Usage: npm run place:build -- <city> [place]');

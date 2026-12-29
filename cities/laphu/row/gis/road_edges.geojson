@@ -1,0 +1,487 @@
+{
+ "type": "FeatureCollection",
+ "name": "road_edges.geojson",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "count": 10,
+  "note": "Mobility lane-graph edges inside row corridor bbox; these are the road edges used by runtime/placement checks, not kerb lines"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 0,
+    "from": 6092,
+    "to": 6093,
+    "lengthM": 82.54,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319452,
+      20.9825035
+     ],
+     [
+      105.7319874,
+      20.9823399
+     ],
+     [
+      105.7319739,
+      20.9822134
+     ],
+     [
+      105.7319351,
+      20.9820369
+     ],
+     [
+      105.7319337,
+      20.982019
+     ],
+     [
+      105.7319391,
+      20.9820018
+     ],
+     [
+      105.7319914,
+      20.9819492
+     ],
+     [
+      105.732049,
+      20.9817965
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 1,
+    "from": 6093,
+    "to": 6092,
+    "lengthM": 82.54,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.732049,
+      20.9817965
+     ],
+     [
+      105.7319914,
+      20.9819492
+     ],
+     [
+      105.7319391,
+      20.9820018
+     ],
+     [
+      105.7319337,
+      20.982019
+     ],
+     [
+      105.7319351,
+      20.9820369
+     ],
+     [
+      105.7319739,
+      20.9822134
+     ],
+     [
+      105.7319874,
+      20.9823399
+     ],
+     [
+      105.7319452,
+      20.9825035
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 2,
+    "from": 6596,
+    "to": 6619,
+    "lengthM": 196.97,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7324179,
+      20.9841317
+     ],
+     [
+      105.7324058,
+      20.9835858
+     ],
+     [
+      105.7323669,
+      20.9834619
+     ],
+     [
+      105.732269,
+      20.9832302
+     ],
+     [
+      105.7322516,
+      20.9831613
+     ],
+     [
+      105.7322623,
+      20.9831476
+     ],
+     [
+      105.732332,
+      20.983085
+     ],
+     [
+      105.7323427,
+      20.9830311
+     ],
+     [
+      105.7323629,
+      20.9828658
+     ],
+     [
+      105.7323635,
+      20.9827807
+     ],
+     [
+      105.7323585,
+      20.98277
+     ],
+     [
+      105.7323488,
+      20.9827619
+     ],
+     [
+      105.7321946,
+      20.9827225
+     ],
+     [
+      105.7321557,
+      20.9826874
+     ],
+     [
+      105.7321443,
+      20.9826404
+     ],
+     [
+      105.7321389,
+      20.9825766
+     ],
+     [
+      105.7321412,
+      20.9825606
+     ],
+     [
+      105.732151,
+      20.9825465
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 3,
+    "from": 6619,
+    "to": 6596,
+    "lengthM": 196.97,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.732151,
+      20.9825465
+     ],
+     [
+      105.7321412,
+      20.9825606
+     ],
+     [
+      105.7321389,
+      20.9825766
+     ],
+     [
+      105.7321443,
+      20.9826404
+     ],
+     [
+      105.7321557,
+      20.9826874
+     ],
+     [
+      105.7321946,
+      20.9827225
+     ],
+     [
+      105.7323488,
+      20.9827619
+     ],
+     [
+      105.7323585,
+      20.98277
+     ],
+     [
+      105.7323635,
+      20.9827807
+     ],
+     [
+      105.7323629,
+      20.9828658
+     ],
+     [
+      105.7323427,
+      20.9830311
+     ],
+     [
+      105.732332,
+      20.983085
+     ],
+     [
+      105.7322623,
+      20.9831476
+     ],
+     [
+      105.7322516,
+      20.9831613
+     ],
+     [
+      105.732269,
+      20.9832302
+     ],
+     [
+      105.7323669,
+      20.9834619
+     ],
+     [
+      105.7324058,
+      20.9835858
+     ],
+     [
+      105.7324179,
+      20.9841317
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 4,
+    "from": 297,
+    "to": 6092,
+    "lengthM": 99.34,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7310657,
+      20.9825866
+     ],
+     [
+      105.7318117,
+      20.9826354
+     ],
+     [
+      105.7318425,
+      20.9826323
+     ],
+     [
+      105.731872,
+      20.9826204
+     ],
+     [
+      105.7319452,
+      20.9825035
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 5,
+    "from": 6092,
+    "to": 297,
+    "lengthM": 99.34,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319452,
+      20.9825035
+     ],
+     [
+      105.731872,
+      20.9826204
+     ],
+     [
+      105.7318425,
+      20.9826323
+     ],
+     [
+      105.7318117,
+      20.9826354
+     ],
+     [
+      105.7310657,
+      20.9825866
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 6,
+    "from": 6092,
+    "to": 6619,
+    "lengthM": 21.92,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319452,
+      20.9825035
+     ],
+     [
+      105.732151,
+      20.9825465
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 7,
+    "from": 6619,
+    "to": 6092,
+    "lengthM": 21.92,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.732151,
+      20.9825465
+     ],
+     [
+      105.7319452,
+      20.9825035
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 8,
+    "from": 6619,
+    "to": 6624,
+    "lengthM": 74.6,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.732151,
+      20.9825465
+     ],
+     [
+      105.732279,
+      20.9825381
+     ],
+     [
+      105.7326592,
+      20.9825728
+     ],
+     [
+      105.7328655,
+      20.9825899
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "edgeId": 9,
+    "from": 6624,
+    "to": 6619,
+    "lengthM": 74.6,
+    "lane": 1.625,
+    "crossing": false,
+    "signal": -1,
+    "source": "mobility.json roads.edges (lane graph, not surveyed kerb)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7328655,
+      20.9825899
+     ],
+     [
+      105.7326592,
+      20.9825728
+     ],
+     [
+      105.732279,
+      20.9825381
+     ],
+     [
+      105.732151,
+      20.9825465
+     ]
+    ]
+   }
+  }
+ ]
+}

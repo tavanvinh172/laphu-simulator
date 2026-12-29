@@ -1,0 +1,73 @@
+{
+ "type": "FeatureCollection",
+ "name": "footprints_measured.geojson",
+ "metadata": {
+  "crs": "EPSG:4326"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-04",
+    "overtureId": "442ccd1e-ec93-44c2-b100-90792dd9c6e2",
+    "source": "house.json collision ring (Mapillary SfM tracks + planar photo projection)",
+    "status": "measured-parametric",
+    "areaM2": 46.905,
+    "bboxLocal": {
+     "minX": 46.4,
+     "maxX": 59.1,
+     "minZ": 65.62,
+     "maxZ": 72.5
+    },
+    "note": "measured shell for ${redBid} only; other row houses remain Overture roofprints"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       105.7319462,
+       20.9825731
+      ],
+      [
+       105.7319544,
+       20.9825476
+      ],
+      [
+       105.7319588,
+       20.9825455
+      ],
+      [
+       105.7319628,
+       20.9825578
+      ],
+      [
+       105.7319772,
+       20.9825519
+      ],
+      [
+       105.7319758,
+       20.9825383
+      ],
+      [
+       105.7319822,
+       20.9825352
+      ],
+      [
+       105.7320684,
+       20.9825679
+      ],
+      [
+       105.7320583,
+       20.9825973
+      ],
+      [
+       105.7319462,
+       20.9825731
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

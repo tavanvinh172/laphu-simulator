@@ -1,0 +1,1970 @@
+{
+ "schemaVersion": 1,
+ "generatedBy": "scripts/row-survey.mjs",
+ "targetDate": "2023-11-15",
+ "license": {
+  "name": "CC BY-SA 4.0",
+  "source": "Mapillary",
+  "author": "bemaps2_hn",
+  "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+  "requirements": [
+   "credit author + Mapillary + licence link",
+   "indicate changes (derived extracts/atlas)",
+   "share-alike for adaptations"
+  ],
+  "rawRedistribution": "not cleared for public build; raw JPGs remain local under data/raw/laphu-house"
+ },
+ "split": {
+  "build": {
+   "count": 10,
+   "captureIds": [
+    "881304290241660",
+    "1063484284806251",
+    "6878686365543355",
+    "308046602061256",
+    "7026511420742354",
+    "347087154635886",
+    "1041426900431907",
+    "1410822449858628",
+    "1032166334733908",
+    "3634175706844496"
+   ],
+   "rule": "member of house.json sources and/or reference patches"
+  },
+  "adjust": {
+   "count": 0,
+   "captureIds": [],
+   "rule": "reserved for detector/threshold calibration; none used because geometry is track-derived and thresholds are uncallibrated in G1"
+  },
+  "verification": {
+   "count": 14,
+   "captureIds": [
+    "337419198931532",
+    "358673096644114",
+    "372664001878393",
+    "1008501783782887",
+    "1578290136275277",
+    "375805434890582",
+    "925689798974587",
+    "362177889560712",
+    "773610431448793",
+    "1096607824673692",
+    "200344136454032",
+    "899341835241466",
+    "249848458097020",
+    "361895486201905"
+   ],
+   "rule": "never referenced by house.json sources, reference patches or atlas",
+   "primaryRedHouseVerification": [
+    "361895486201905",
+    "249848458097020"
+   ],
+   "detailRedHouseVerification": [
+    "899341835241466",
+    "337419198931532",
+    "358673096644114"
+   ],
+   "rowContextVerification": [
+    "773610431448793",
+    "362177889560712",
+    "925689798974587",
+    "375805434890582",
+    "1578290136275277",
+    "1008501783782887",
+    "372664001878393",
+    "1096607824673692",
+    "200344136454032"
+   ]
+  }
+ },
+ "overlapCheck": {
+  "buildVsVerification": [],
+  "adjustVsAny": [],
+  "pass": true
+ },
+ "captures": [
+  {
+   "captureId": "337419198931532",
+   "viewId": "337419198931532",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73196333781,
+     20.982524314614
+    ],
+    "positionLocal": [
+     48.18,
+     73.7
+    ],
+    "headingCamDeg": 15.7011,
+    "viewHeadingDeg": 17.7082,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     1.6429337226325,
+     -0.11488246029578,
+     0.31235746761826
+    ]
+   },
+   "captured": "2023-11-15T11:22:14.646Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 2.04,
+    "toGateM": 2.06
+   },
+   "scene": "red-house gate close-up, piers, awning underside, interior",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 14.48
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.7
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "interior-motorbike",
+    "gate-bars",
+    "person-foreground",
+    "bougainvillea-tree"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": true,
+   "rawFile": "data/raw/laphu-house/337419198931532.jpg",
+   "viewFile": "data/raw/laphu-house/337419198931532-view.jpg",
+   "sha256": {
+    "raw": "314f0f196dedea04d2b93c6890527fb57a80b721b434fea207fef208346ef699",
+    "view": "28d970664bf370cab692d14acec6fd8cd68d2da8aea907e8a06843ca08a7e61f"
+   }
+  },
+  {
+   "captureId": "358673096644114",
+   "viewId": "358673096644114",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73194594897,
+     20.98255054914
+    ],
+    "positionLocal": [
+     46.37,
+     70.8
+    ],
+    "headingCamDeg": 28.938,
+    "viewHeadingDeg": 52.3552,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     1.6472181251054,
+     -0.37190760173938,
+     0.42657614345597
+    ]
+   },
+   "captured": "2023-11-15T11:22:15.397Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 2.53,
+    "toGateM": 2.48
+   },
+   "scene": "red-house front grille close-up above framed panel",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 12.08
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 13.6
+    }
+   ],
+   "occluders": [
+    "grille-bars",
+    "awning-shadow"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/358673096644114.jpg",
+   "viewFile": "data/raw/laphu-house/358673096644114-view.jpg",
+   "sha256": {
+    "raw": "0afdd99934cf1061db399316abb93493caf313a6d44ed3ad9a17bdd4f8afe11a",
+    "view": "93459bd39736349ff89e00cae64f16c1169375d506914b957e9c4f219247df23"
+   }
+  },
+  {
+   "captureId": "881304290241660",
+   "viewId": "881304290241660",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.7319345536,
+     20.982579549191
+    ],
+    "positionLocal": [
+     45.19,
+     67.59
+    ],
+    "headingCamDeg": 26.5709,
+    "viewHeadingDeg": 94.8721,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     1.5657676715894,
+     -0.31217135488934,
+     0.41683857255906
+    ]
+   },
+   "captured": "2023-11-15T11:22:16.106Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 5.44,
+    "toGateM": 5.39
+   },
+   "scene": "red-house west end of grille + framed panel close-up",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 9.67
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.02
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "bougainvillea-tree"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/881304290241660.jpg",
+   "viewFile": "data/raw/laphu-house/881304290241660-view.jpg",
+   "sha256": {
+    "raw": "fcf7fbeddcc50c37f9029c8568cc1d6605b19151eadaf1f837b96ad3b61a8fe8",
+    "view": "d3add674b2492464a5d903e6a1d80bd2dff1293fcc77858d1be76742114250d2"
+   }
+  },
+  {
+   "captureId": "1063484284806251",
+   "viewId": "1063484284806251",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73192443707,
+     20.982606181191
+    ],
+    "positionLocal": [
+     44.13,
+     64.64
+    ],
+    "headingCamDeg": 17.4942,
+    "viewHeadingDeg": 119.7869,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     1.5672632146181,
+     -0.14148998455254,
+     0.33859089500851
+    ]
+   },
+   "captured": "2023-11-15T11:22:16.773Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 8.45,
+    "toGateM": 8.4
+   },
+   "scene": "red-house west side wall + lattice from alley",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 8.11
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 15.11
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "bougainvillea-tree",
+    "flags"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/1063484284806251.jpg",
+   "viewFile": "data/raw/laphu-house/1063484284806251-view.jpg",
+   "sha256": {
+    "raw": "88f6096be98aa48804af0e9d6d31b903585a6e1ef9593a72f5da89f1a463ed00",
+    "view": "fa8438a1c841f04a8b9cde5b153f6c72ca5e37b8ab102961492b95dfccf9b225"
+   }
+  },
+  {
+   "captureId": "372664001878393",
+   "viewId": "372664001878393",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73190598332,
+     20.982629983321
+    ],
+    "positionLocal": [
+     42.22,
+     62
+    ],
+    "headingCamDeg": 341.9546,
+    "viewHeadingDeg": 242.7038,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     1.5509193489106,
+     0.37601464407587,
+     -0.12002207992095
+    ]
+   },
+   "captured": "2023-11-15T11:22:17.649Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 11.7,
+    "toGateM": 11.65
+   },
+   "scene": "west-row shutter house + street perspective",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 8.49
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 15.99
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "parked-bicycle",
+    "parked-car",
+    "flags",
+    "wall-mural",
+    "temple-roof"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/372664001878393.jpg",
+   "viewFile": "data/raw/laphu-house/372664001878393-view.jpg",
+   "sha256": {
+    "raw": "5934608de202051e15dc3449fb4228616e3fe82752b36ccc1f556299d2d2d2d9",
+    "view": "2b4a1ab142c23a82d4ce7c4b814b26e6ae2d7935fdae6aa396332544741ac330"
+   }
+  },
+  {
+   "captureId": "1008501783782887",
+   "viewId": "1008501783782887",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73187956357,
+     20.982641249866
+    ],
+    "positionLocal": [
+     39.47,
+     60.76
+    ],
+    "headingCamDeg": 327.4454,
+    "viewHeadingDeg": 226.1252,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     1.4737646384454,
+     0.58460236839659,
+     -0.29823957701487
+    ]
+   },
+   "captured": "2023-11-15T11:22:18.483Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 14.35,
+    "toGateM": 14.3
+   },
+   "scene": "west-row front perspective along street",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 10.91
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 15.83
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "parked-bicycle"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/1008501783782887.jpg",
+   "viewFile": "data/raw/laphu-house/1008501783782887-view.jpg",
+   "sha256": {
+    "raw": "d548a552382a59839d1517975483d4331a03c6aa43ea9deafecbaf78162b55b7",
+    "view": "96ff4f6d7635830ccaee9870e48002fc0e286eb887e1ed6b473a862fd7af51c0"
+   }
+  },
+  {
+   "captureId": "1578290136275277",
+   "viewId": "1578290136275277",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73184829118,
+     20.982643353741
+    ],
+    "positionLocal": [
+     36.22,
+     60.52
+    ],
+    "headingCamDeg": 319.809,
+    "viewHeadingDeg": 204.4584,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     1.4733858626153,
+     0.87183421021347,
+     -0.24877440311853
+    ]
+   },
+   "captured": "2023-11-15T11:22:19.276Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 16.79,
+    "toGateM": 16.74
+   },
+   "scene": "west-row grey shutters + ornate white house",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 14.12
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 15.17
+    }
+   ],
+   "occluders": [
+    "parked-bicycle",
+    "interior-motorbike"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/1578290136275277.jpg",
+   "viewFile": "data/raw/laphu-house/1578290136275277-view.jpg",
+   "sha256": {
+    "raw": "71e744633351557d8e0f65a57b38b22e7f1efe03b2e4c219a492794ba4215a74",
+    "view": "887a5ca9fd0793ae46ccd68df2b5df6305cb38b8e3c0137f94fdcdc531ca3c1c"
+   }
+  },
+  {
+   "captureId": "375805434890582",
+   "viewId": "375805434890582",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73181849456,
+     20.982641244312
+    ],
+    "positionLocal": [
+     33.12,
+     60.76
+    ],
+    "headingCamDeg": 317.4369,
+    "viewHeadingDeg": 176.2124,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     1.5063854134734,
+     0.7344630512938,
+     -0.43828236704079
+    ]
+   },
+   "captured": "2023-11-15T11:22:20.026Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 19.07,
+    "toGateM": 19.02
+   },
+   "scene": "west-row ornate white house close-up (medallion + window)",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.71
+    },
+    {
+     "buildingId": "lp-row-03",
+     "centroidM": 16.49
+    }
+   ],
+   "occluders": [
+    "window-reflection"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/375805434890582.jpg",
+   "viewFile": "data/raw/laphu-house/375805434890582-view.jpg",
+   "sha256": {
+    "raw": "beb48bff2fa449749ce8f0f649ce78a7b10b7cc5f441c6b829c222d9b6a0539e",
+    "view": "2bd8a74275bec5ff387a3fbaaa41052efa4299c04d6cc7a5864768130cf0ea45"
+   }
+  },
+  {
+   "captureId": "925689798974587",
+   "viewId": "925689798974587",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73177109784,
+     20.982636221956
+    ],
+    "positionLocal": [
+     28.19,
+     61.31
+    ],
+    "headingCamDeg": 140.9031,
+    "viewHeadingDeg": 134.3452,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     0.74069538020877,
+     -1.8671470859705,
+     1.8386003365872
+    ]
+   },
+   "captured": "2023-11-15T11:22:50.807Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 23.02,
+    "toGateM": 22.97
+   },
+   "scene": "west-row white house + grey roller-shutter neighbour with motorbikes",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-02",
+     "centroidM": 13.88
+    },
+    {
+     "buildingId": "lp-row-03",
+     "centroidM": 14.52
+    }
+   ],
+   "occluders": [
+    "interior-motorbike",
+    "parked-bicycle",
+    "parked-car"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": true,
+   "rawFile": "data/raw/laphu-house/925689798974587.jpg",
+   "viewFile": "data/raw/laphu-house/925689798974587-view.jpg",
+   "sha256": {
+    "raw": "e3cdfed663a3ff9f12ecd586f1ae69ff096e703b54600611b848f42a62a368b0",
+    "view": "66baf972036e0f3c3c29e7cd6688af7d4f7ded602e16ada0322fe26f55449436"
+   }
+  },
+  {
+   "captureId": "362177889560712",
+   "viewId": "362177889560712",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73180081111,
+     20.982638530354
+    ],
+    "positionLocal": [
+     31.28,
+     61.06
+    ],
+    "headingCamDeg": 144.3696,
+    "viewHeadingDeg": 157.8002,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     0.71184332673078,
+     -1.9216758997865,
+     1.8732534583727
+    ]
+   },
+   "captured": "2023-11-15T11:22:51.391Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 20.45,
+    "toGateM": 20.39
+   },
+   "scene": "west-row ornate white house close with dark-marble neighbour",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.58
+    },
+    {
+     "buildingId": "lp-row-03",
+     "centroidM": 15.51
+    }
+   ],
+   "occluders": [
+    "window-reflection"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/362177889560712.jpg",
+   "viewFile": "data/raw/laphu-house/362177889560712-view.jpg",
+   "sha256": {
+    "raw": "b0480bc376c7338991df4319185c1ea2685ed7fbc1021995ec007fbba5a48da0",
+    "view": "f871338dec59b96d612e8c6c9fcbbb9c7d2f98850fea6fc481f0c06ba319d7ff"
+   }
+  },
+  {
+   "captureId": "773610431448793",
+   "viewId": "773610431448793",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73182878638,
+     20.982639310422
+    ],
+    "positionLocal": [
+     34.19,
+     60.97
+    ],
+    "headingCamDeg": 149.3443,
+    "viewHeadingDeg": 187.1123,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     0.64497223134267,
+     -1.9682964923818,
+     1.9433328327363
+    ]
+   },
+   "captured": "2023-11-15T11:22:52.017Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 18.08,
+    "toGateM": 18.03
+   },
+   "scene": "west-row ornate white house close (row neighbour context)",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.5
+    },
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 16.18
+    }
+   ],
+   "occluders": [
+    "window-reflection",
+    "shutter"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/773610431448793.jpg",
+   "viewFile": "data/raw/laphu-house/773610431448793-view.jpg",
+   "sha256": {
+    "raw": "1aa9ebccde06c0e89166b3daa5a5a63fe7e7dc27e9cc94f0059df9d2c096e877",
+    "view": "08d1512599eb6a44241291e65a1c8f8d8f75d469d5f7b99e226ecc5b83652bd8"
+   }
+  },
+  {
+   "captureId": "1096607824673692",
+   "viewId": "1096607824673692",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73185810671,
+     20.982638971281
+    ],
+    "positionLocal": [
+     37.24,
+     61.01
+    ],
+    "headingCamDeg": 155.6051,
+    "viewHeadingDeg": 214.2642,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     0.61179921908416,
+     -2.0156102421487,
+     2.0753915693684
+    ]
+   },
+   "captured": "2023-11-15T11:22:52.809Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 15.71,
+    "toGateM": 15.65
+   },
+   "scene": "west-row white house close + street perspective",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 13.15
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.9
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "parked-bicycle",
+    "parked-car",
+    "flags",
+    "wall-mural"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/1096607824673692.jpg",
+   "viewFile": "data/raw/laphu-house/1096607824673692-view.jpg",
+   "sha256": {
+    "raw": "4e866fe7927c08398baef35e6c54fc7806c2d691fb776ca25037e686a14f5f72",
+    "view": "c0303e27e0166d58ee1263fcca19f1b4a62616eb280b49bc4c1c18ce816882a2"
+   }
+  },
+  {
+   "captureId": "200344136454032",
+   "viewId": "200344136454032",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73188733715,
+     20.982631752074
+    ],
+    "positionLocal": [
+     40.28,
+     61.81
+    ],
+    "headingCamDeg": 179.7151,
+    "viewHeadingDeg": 235.3268,
+    "targetLocal": [
+     33.5,
+     66.5
+    ],
+    "rotation": [
+     -0.22563422489239,
+     2.2060139784699,
+     -2.0357096050689
+    ]
+   },
+   "captured": "2023-11-15T11:22:53.810Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 13.02,
+    "toGateM": 12.97
+   },
+   "scene": "west-row white house oblique + street perspective",
+   "target": "row-neighbour-west",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 10.3
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 15.2
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "parked-bicycle",
+    "parked-car",
+    "flags",
+    "wall-mural"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/200344136454032.jpg",
+   "viewFile": "data/raw/laphu-house/200344136454032-view.jpg",
+   "sha256": {
+    "raw": "b4dbc0cde67f283bc941d40e1ab11fc2f294a1258fedc2effcb0f771d470b1b7",
+    "view": "798e79116f98ae5915e5de5497e7b133a4f0c0a4365b665dc7a37cf11bef5408"
+   }
+  },
+  {
+   "captureId": "6878686365543355",
+   "viewId": "6878686365543355",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 16,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73190961722,
+     20.982607560335
+    ],
+    "positionLocal": [
+     42.59,
+     64.49
+    ],
+    "headingCamDeg": 208.246,
+    "viewHeadingDeg": 115.3462,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.37392214108165,
+     2.0722091098987,
+     -1.7418564858519
+    ]
+   },
+   "captured": "2023-11-15T11:22:54.853Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 9.49,
+    "toGateM": 9.44
+   },
+   "scene": "red-house west side wall from alley, oblique",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 9.25
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.19
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "bougainvillea-tree"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/6878686365543355.jpg",
+   "viewFile": "data/raw/laphu-house/6878686365543355-view.jpg",
+   "sha256": {
+    "raw": "d9109759d41fbb41d363b62e87d4711e82b5bfe6e345598263af1128bf232a02",
+    "view": "d8d216d74eb1bf8e1a0c31338463bccf09b9ac258b42b4f6ec36ae21d08e268c"
+   }
+  },
+  {
+   "captureId": "308046602061256",
+   "viewId": "308046602061256",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 1,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73192138953,
+     20.982578204705
+    ],
+    "positionLocal": [
+     43.82,
+     67.74
+    ],
+    "headingCamDeg": 211.1192,
+    "viewHeadingDeg": 92.4091,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.47054576341339,
+     1.9703782067541,
+     -1.8179077240607
+    ]
+   },
+   "captured": "2023-11-15T11:22:55.687Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 6.32,
+    "toGateM": 6.27
+   },
+   "scene": "red-house front-right upper grille + framed panels",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 10.58
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 12.82
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "bougainvillea-tree",
+    "hanging-lantern"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/308046602061256.jpg",
+   "viewFile": "data/raw/laphu-house/308046602061256-view.jpg",
+   "sha256": {
+    "raw": "911d51ccfad1717c774c9318720e91f1621c51af01f217d547dc88fad4dce3ef",
+    "view": "4a6a087303940fbea071777f9295f94fb67b03ce1a8626cb6c14179b3f68d1cc"
+   }
+  },
+  {
+   "captureId": "7026511420742354",
+   "viewId": "7026511420742354",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73193217985,
+     20.98255296602
+    ],
+    "positionLocal": [
+     44.94,
+     70.53
+    ],
+    "headingCamDeg": 201.8196,
+    "viewHeadingDeg": 63.4349,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.22757804270044,
+     1.9574978047402,
+     -1.9398115422498
+    ]
+   },
+   "captured": "2023-11-15T11:22:56.354Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 3.97,
+    "toGateM": 3.91
+   },
+   "scene": "red-house gate + piers + awning underside close-up",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 12.37
+    },
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 12.38
+    }
+   ],
+   "occluders": [
+    "gate-bars",
+    "awning-shadow",
+    "interior-motorbike",
+    "overhead-wires"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": true,
+   "rawFile": "data/raw/laphu-house/7026511420742354.jpg",
+   "viewFile": "data/raw/laphu-house/7026511420742354-view.jpg",
+   "sha256": {
+    "raw": "c38dfbcd16f30b4441d66325367522d2e48d32b120004d705896964cc5930f01",
+    "view": "d05b777b3bbae00139b51f8aaea2ed187beedbc630cc5f5798bac5792770874f"
+   }
+  },
+  {
+   "captureId": "899341835241466",
+   "viewId": "899341835241466",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.7319485582,
+     20.982529120948
+    ],
+    "positionLocal": [
+     46.64,
+     73.17
+    ],
+    "headingCamDeg": 194.0812,
+    "viewHeadingDeg": 33.02,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.053846366651275,
+     2.0197263760296,
+     -1.9844589551066
+    ]
+   },
+   "captured": "2023-11-15T11:22:57.063Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 2.53,
+    "toGateM": 2.51
+   },
+   "scene": "red-house gate, left piers, awning underside and grille",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 13.25
+    },
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 14.27
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "parked-truck",
+    "interior-motorbike",
+    "gate-bars"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": true,
+   "rawFile": "data/raw/laphu-house/899341835241466.jpg",
+   "viewFile": "data/raw/laphu-house/899341835241466-view.jpg",
+   "sha256": {
+    "raw": "a33b12e0e198da166f0e7ab0afd87e93666e951a7534a81ceead8e2a61597dfc",
+    "view": "16cd0f9a376f47dda416bbfb7729fa19bdbcd2ee8e099536ad69fb25c1b48d55"
+   }
+  },
+  {
+   "captureId": "347087154635886",
+   "viewId": "347087154635886",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 8,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73196698293,
+     20.982506200266
+    ],
+    "positionLocal": [
+     48.56,
+     75.71
+    ],
+    "headingCamDeg": 201.6547,
+    "viewHeadingDeg": 10.5793,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.23339336760667,
+     2.0608346182694,
+     -1.8560943053942
+    ]
+   },
+   "captured": "2023-11-15T11:22:57.814Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 3.98,
+    "toGateM": 4.01
+   },
+   "scene": "red-house front-left oblique close, gate + upper grille",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 14.97
+    },
+    {
+     "buildingId": "lp-row-04",
+     "centroidM": 16.43
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "hanging-lantern",
+    "bougainvillea-tree",
+    "street-sign-pole",
+    "bucket"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/347087154635886.jpg",
+   "viewFile": "data/raw/laphu-house/347087154635886-view.jpg",
+   "sha256": {
+    "raw": "de0bacb5a90ea0e9e5b0cb99a541f76f69e6601f573c38e04e936cbc4d02d39b",
+    "view": "8f9bf343fe703b4ea732c0061963d62664e3cddd10a7f2e8b01c2ae0a9b83d22"
+   }
+  },
+  {
+   "captureId": "249848458097020",
+   "viewId": "249848458097020",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.7319795237,
+     20.982481554416
+    ],
+    "positionLocal": [
+     49.86,
+     78.44
+    ],
+    "headingCamDeg": 219.6644,
+    "viewHeadingDeg": 0.7683,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.52007305465159,
+     1.9001554550443,
+     -1.6572809758878
+    ]
+   },
+   "captured": "2023-11-15T11:22:58.523Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 6.81,
+    "toGateM": 6.84
+   },
+   "scene": "red-house front elevation from street",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-06",
+     "centroidM": 15.33
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 16.54
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "bougainvillea-tree"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/249848458097020.jpg",
+   "viewFile": "data/raw/laphu-house/249848458097020-view.jpg",
+   "sha256": {
+    "raw": "d6db47751c68061c35b15868f6c1deb43123f3e594561fdf621e4725b3d3ec7c",
+    "view": "ffbc70cfbb8751fdd72492e6cd987ed6d174f145b6cf634fb3e7c355b22115ab"
+   }
+  },
+  {
+   "captureId": "1041426900431907",
+   "viewId": "1041426900431907",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 3,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73198627376,
+     20.982453481164
+    ],
+    "positionLocal": [
+     50.56,
+     81.54
+    ],
+    "headingCamDeg": 228.6236,
+    "viewHeadingDeg": 357.6317,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.66236036678819,
+     1.7944129696689,
+     -1.5780887697408
+    ]
+   },
+   "captured": "2023-11-15T11:22:59.191Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 9.98,
+    "toGateM": 10.02
+   },
+   "scene": "red-house front from WSW with west neighbour",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-06",
+     "centroidM": 14.98
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 18.03
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "hanging-lantern",
+    "flags",
+    "bougainvillea-tree",
+    "street-sign-pole",
+    "person-foreground"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": true,
+   "rawFile": "data/raw/laphu-house/1041426900431907.jpg",
+   "viewFile": "data/raw/laphu-house/1041426900431907-view.jpg",
+   "sha256": {
+    "raw": "45f06568b4b89b8743216e92ad38d7b6363f8c4340dd07c6f2e6f3096f90c39d",
+    "view": "ad45708766a2a57942e7ccbe0bf5002aa2bd7e9a3330da607920979f1867fe9e"
+   }
+  },
+  {
+   "captureId": "1410822449858628",
+   "viewId": "1410822449858628",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 2,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73198812007,
+     20.982425343027
+    ],
+    "positionLocal": [
+     50.76,
+     84.66
+    ],
+    "headingCamDeg": 235.2284,
+    "viewHeadingDeg": 357.3881,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     0.79469954565657,
+     1.7168843364925,
+     -1.5320808766792
+    ]
+   },
+   "captured": "2023-11-15T11:22:59.775Z",
+   "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+   "sequenceGroup": "seq-01",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 13.09,
+    "toGateM": 13.13
+   },
+   "scene": "red-house front from street with right wall and notice board",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-06",
+     "centroidM": 15.77
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 19.48
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "hanging-lantern",
+    "flags",
+    "bougainvillea-tree",
+    "street-sign-pole"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/1410822449858628.jpg",
+   "viewFile": "data/raw/laphu-house/1410822449858628-view.jpg",
+   "sha256": {
+    "raw": "403c080ae8c8f60205469b20ab413009ec78ca3d95b8e50d3140e8880481bd06",
+    "view": "3c1d2ff21098a8b3138a365cc33fdf6c606e1d2ed5e4f2d384e5de5b897ba610"
+   }
+  },
+  {
+   "captureId": "361895486201905",
+   "viewId": "361895486201905",
+   "role": "verification",
+   "adjustSet": false,
+   "inBuildSources": false,
+   "usedByAtlasPatches": 0,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73199926485,
+     20.982442926064
+    ],
+    "positionLocal": [
+     51.91,
+     82.71
+    ],
+    "headingCamDeg": 40.3732,
+    "viewHeadingDeg": 352.6019,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     1.5557438469837,
+     -0.50620875358236,
+     0.60260362704935
+    ]
+   },
+   "captured": "2023-11-15T11:26:42.163Z",
+   "sequence": "hrOXaL9EF6Wz8f1SwRD2yH",
+   "sequenceGroup": "seq-02",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 11.43,
+    "toGateM": 11.47
+   },
+   "scene": "red-house front elevation wide with east neighbour (pink house) context",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-06",
+     "centroidM": 13.99
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 19.7
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "bougainvillea-tree",
+    "person-foreground"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": true,
+   "rawFile": "data/raw/laphu-house/361895486201905.jpg",
+   "viewFile": "data/raw/laphu-house/361895486201905-view.jpg",
+   "sha256": {
+    "raw": "6db9e8f0b0db4c2eef3664da0dcb84ba0a5d25b9f3c9acf1d0da80d776b9c87e",
+    "view": "70ef360ebd62bd6ccc559b13befb7c4cb3ef15070430c5f63ed12333dee61b9e"
+   }
+  },
+  {
+   "captureId": "1032166334733908",
+   "viewId": "1032166334733908",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 3,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73199913087,
+     20.982471252942
+    ],
+    "positionLocal": [
+     51.9,
+     79.58
+    ],
+    "headingCamDeg": 33.9291,
+    "viewHeadingDeg": 350.6822,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     1.6175297359815,
+     -0.36939453715616,
+     0.56243520222107
+    ]
+   },
+   "captured": "2023-11-15T11:26:43.039Z",
+   "sequence": "hrOXaL9EF6Wz8f1SwRD2yH",
+   "sequenceGroup": "seq-02",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 8.47,
+    "toGateM": 8.51
+   },
+   "scene": "red-house front + west neighbour, street level",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-06",
+     "centroidM": 13.35
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 18.77
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "hanging-lantern",
+    "flags",
+    "bougainvillea-tree",
+    "street-sign-pole",
+    "person-foreground"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": true,
+   "rawFile": "data/raw/laphu-house/1032166334733908.jpg",
+   "viewFile": "data/raw/laphu-house/1032166334733908-view.jpg",
+   "sha256": {
+    "raw": "eee19b115bad8b2399fc6ba186169e2ed5d5058cae65d6a63f22abfb9d834300",
+    "view": "6dee54ee732f099ed784f6378aae8bb53418074f9870fcf97eb57f07eac8ccef"
+   }
+  },
+  {
+   "captureId": "3634175706844496",
+   "viewId": "3634175706844496",
+   "role": "build",
+   "adjustSet": false,
+   "inBuildSources": true,
+   "usedByAtlasPatches": 2,
+   "sensor": {
+    "camera": "spherical",
+    "width": 4096,
+    "height": 2048,
+    "orientation": 1,
+    "viewWidth": 1200,
+    "viewHeight": 900,
+    "hFovDeg": 92
+   },
+   "geometry": {
+    "positionWgs84": [
+     105.73198761169,
+     20.982496395074
+    ],
+    "positionLocal": [
+     50.7,
+     76.79
+    ],
+    "headingCamDeg": 17.7746,
+    "viewHeadingDeg": 355.4468,
+    "targetLocal": [
+     50,
+     68
+    ],
+    "rotation": [
+     1.6980460387649,
+     0.1511340926062,
+     0.60014510526058
+    ]
+   },
+   "captured": "2023-11-15T11:26:43.957Z",
+   "sequence": "hrOXaL9EF6Wz8f1SwRD2yH",
+   "sequenceGroup": "seq-02",
+   "author": "bemaps2_hn",
+   "license": "CC BY-SA 4.0 (Mapillary)",
+   "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0",
+   "positionSource": "mapillary-sfm",
+   "headingSource": "mapillary-sfm",
+   "distances": {
+    "toAnchorM": 5.43,
+    "toGateM": 5.48
+   },
+   "scene": "red-house front elevation from street",
+   "target": "red",
+   "nearestRowHouses": [
+    {
+     "buildingId": "lp-row-06",
+     "centroidM": 14.57
+    },
+    {
+     "buildingId": "lp-row-05",
+     "centroidM": 17.16
+    }
+   ],
+   "occluders": [
+    "overhead-wires",
+    "hanging-lantern",
+    "bougainvillea-tree",
+    "flags"
+   ],
+   "occlusionFlags": [
+    "partially-occluded"
+   ],
+   "occlusionAudit": "visual-image-audit",
+   "privacyBlurObserved": false,
+   "rawFile": "data/raw/laphu-house/3634175706844496.jpg",
+   "viewFile": "data/raw/laphu-house/3634175706844496-view.jpg",
+   "sha256": {
+    "raw": "4ae8ff0f3237b6f5f42d1f9a091b00086b122672bfde593ace88aedc4a52cd10",
+    "view": "f9df0505c59bd5cfca97e8b7ed3ea48b9d768e6a5bca16205282018208ef70bd"
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "type": "FeatureCollection",
+ "name": "occluders.geojson",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "note": "Occluder positions are visual estimates only (not triangulated); wires and flags are overhead/banner elements not point-located"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "bougainvillea-tree",
+    "positionBasis": "visual estimate from views, not triangulated",
+    "severity": "high",
+    "blocks": [
+     "right wall",
+     "east front",
+     "gable east edge"
+    ],
+    "captures": "1032166334733908,1041426900431907,308046602061256,361895486201905,249848458097020"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7320626,
+     20.9825261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "hanging-lantern",
+    "positionBasis": "visual estimate from views (in front of gable)",
+    "severity": "medium",
+    "blocks": [
+     "gable/emblem"
+    ],
+    "captures": "3634175706844496,1032166334733908,1410822449858628"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319732,
+     20.9825289
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "street-sign-pole",
+    "positionBasis": "visual estimate from views",
+    "severity": "medium",
+    "blocks": [
+     "front-right framed panel"
+    ],
+    "captures": "347087154635886,1032166334733908"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319905,
+     20.9825252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "parked-truck",
+    "positionBasis": "seen in 899341835241466 only; temporary",
+    "severity": "medium",
+    "blocks": [
+     "west alley wall base"
+    ],
+    "captures": "899341835241466"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319231,
+     20.9825397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "interior-motorbike",
+    "positionBasis": "seen through gate in several views; static",
+    "severity": "low",
+    "blocks": [
+     "interior recess"
+    ],
+    "captures": "899341835241466,337419198931532,7026511420742354"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319674,
+     20.9825523
+    ]
+   }
+  }
+ ]
+}

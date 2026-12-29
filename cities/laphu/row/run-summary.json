@@ -1,0 +1,29 @@
+{
+ "generatedAt": "2026-12-29T13:08:53.352Z",
+ "rowHouses": 14,
+ "redHouseBuildingId": "lp-row-04",
+ "redHouseOvertureId": "442ccd1e-ec93-44c2-b100-90792dd9c6e2",
+ "buildImages": 10,
+ "verificationImages": 14,
+ "adjustImages": 0,
+ "overlap": [],
+ "unresolved": 11,
+ "surfaces": 19,
+ "streetLengthM": 281.93,
+ "gateWidthM": 3.0833,
+ "overtureOffsetM": 10,
+ "roundTripMaxErrorM": 0.006205,
+ "layers": [
+  "street_centerline",
+  "road_edges",
+  "footprints_overture",
+  "footprints_measured",
+  "surfaces",
+  "entrances",
+  "row_frontage",
+  "checkpoints",
+  "occluders",
+  "overhead_wires",
+  "reshoot_route"
+ ]
+}

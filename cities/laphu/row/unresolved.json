@@ -1,0 +1,111 @@
+{
+ "schemaVersion": 1,
+ "items": [
+  {
+   "id": "U1",
+   "topic": "West side join residuals",
+   "detail": "side_join_grille_base 26.44 px (5 obs), side_join_upper 19.53 px exceed M2 key-point cap 10 px.",
+   "blocks": [
+    "M2",
+    "surface west-wall-base/west-wall-upper accepted"
+   ],
+   "next": "refit with reshoot stops S2/S3 + multi-angle projection in G2",
+   "relatedSurfaces": [
+    "west-wall-base",
+    "west-wall-upper"
+   ]
+  },
+  {
+   "id": "U2",
+   "topic": "Overture roofprint offset and identity",
+   "detail": "Overture centroid offset 10 m (2.46, 9.69) and extent mismatch 16.84×5.22 vs measured 12.7×6.88; no cadastral cross-check.",
+   "blocks": [
+    "row identity mapping"
+   ],
+   "next": "survey reference / cadastral check"
+  },
+  {
+   "id": "U3",
+   "topic": "Row houses beyond red house lack surface evidence",
+   "detail": "lp-row-01..03,05..14 have only Overture footprint edges (method C) and row-context photos (mostly west neighbour white/shutter houses). No per-house entrance/door survey.",
+   "blocks": [
+    "row surface contract completeness"
+   ],
+   "next": "row frontage pass + driveway/door registration"
+  },
+  {
+   "id": "U4",
+   "topic": "Unobserved rear/east/roof",
+   "detail": "No capture faces rear, east wall or main roof slopes; all method C estimates.",
+   "blocks": [
+    "rear/east/roof accuracy"
+   ],
+   "next": "check rear access (stop S5) or accept method C with neutral texture"
+  },
+  {
+   "id": "U5",
+   "topic": "Occluders on all front captures",
+   "detail": "overhead wires, bougainvillea tree, hanging lantern, street sign pole, parked truck/bicycles/motorbikes, foreground people; grille bars self-occlude upper veranda.",
+   "blocks": [
+    "clean texture for upper front/right wall"
+   ],
+   "next": "reshoot route stops S1/S4/S6"
+  },
+  {
+   "id": "U6",
+   "topic": "Gate state and fold angle",
+   "detail": "gate leaves photographed folded open; no photo with leaves closed; leaf setback 0.28 m estimated.",
+   "blocks": [
+    "gate fidelity",
+    "M1 gate placement detail"
+   ],
+   "next": "stop S6 (with owner permission) or accept observed state"
+  },
+  {
+   "id": "U7",
+   "topic": "G2 independent length check pending",
+   "detail": "Gate width 3.076 m comes from SfM triangulation; independent pixel-scale check using unused verification captures 361895486201905 and 249848458097020 is scheduled in G2 QA.",
+   "blocks": [
+    "G2 independent check"
+   ],
+   "next": "scripts/house-poc-g2-qa.mjs"
+  },
+  {
+   "id": "U8",
+   "topic": "GIS project not opened in QGIS",
+   "detail": "No QGIS/GDAL installed on this machine; laphu-row.qgz is generated from GeoJSON + QGIS XML schema and only checked for well-formedness; GeoPackage conversion untested.",
+   "blocks": [
+    "GIS QA in desktop QGIS"
+   ],
+   "next": "open in QGIS 3.28+; optionally convert to GeoPackage"
+  },
+  {
+   "id": "U9",
+   "topic": "OSM coverage of row footprints",
+   "detail": "OSM building ways near row bbox: 0 (OSM city-wide 1671 buildings); all row footprints are single-source Overture/Google Open Buildings.",
+   "blocks": [
+    "independent footprint cross-check"
+   ],
+   "next": "OSM survey or cadastral overlay"
+  },
+  {
+   "id": "U10",
+   "topic": "Independent human review pass pending",
+   "detail": "Pass A (single operator automated + visual audit) complete; Pass B by an independent reviewer has not happened.",
+   "blocks": [
+    "independent review requirement"
+   ],
+   "next": "assign second reviewer to images/measurements/GIS"
+  },
+  {
+   "id": "U11",
+   "topic": "Row imagery split coverage",
+   "detail": "Verification captures (14) mostly show red house front and the west row neighbour houses; the east row (lp-row-06..14) is covered only by build-time oblique/background views, not by dedicated verification captures.",
+   "blocks": [
+    "row verification"
+   ],
+   "next": "stops S7/S8"
+  }
+ ],
+ "count": 11
+}

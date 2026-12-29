@@ -1,0 +1,293 @@
+{
+ "schemaVersion": 1,
+ "goal": "close G1 imagery gaps: west side plane refit, unobstructed upper front/grille, right/east closure, rear access, closed gate state, row frontage pass",
+ "targetDateWindow": "any dry daytime; overcast preferred for even facade light; avoid 11:30-13:00 harsh sun",
+ "route": {
+  "type": "LineString",
+  "coordinates": [
+   [
+    105.7319135,
+    20.9825803
+   ],
+   [
+    105.7319405,
+    20.9825415
+   ],
+   [
+    105.7319453,
+    20.9825036
+   ],
+   [
+    105.7319885,
+    20.9825045
+   ],
+   [
+    105.7320597,
+    20.9825252
+   ],
+   [
+    105.7321107,
+    20.9825397
+   ],
+   [
+    105.7320857,
+    20.982621
+   ]
+  ],
+  "localPolyline": [
+   [
+    43,
+    67.5
+   ],
+   [
+    45.8,
+    71.8
+   ],
+   [
+    46.3,
+    76
+   ],
+   [
+    50.8,
+    75.9
+   ],
+   [
+    58.2,
+    73.6
+   ],
+   [
+    63.5,
+    72
+   ],
+   [
+    60.9,
+    63
+   ]
+  ]
+ },
+ "stops": [
+  {
+   "stopId": "S1",
+   "priority": 1,
+   "whereLocal": [
+    50.8,
+    75.9
+   ],
+   "headingTowardLocal": [
+    50.2,
+    3.8,
+    71.6
+   ],
+   "targets": [
+    "front-wall",
+    "front-grille",
+    "awning",
+    "gable"
+   ],
+   "purpose": "Clean front elevation at camera height 4-5 m (ladder/monopod) above parked-vehicle line, filling overhead-wire occlusion by shooting from a slight offset/height; capture framing between piers and east corner.",
+   "blockers": [
+    "overhead-wires"
+   ],
+   "availability": "public street edge",
+   "whereWgs84": [
+    105.7319885,
+    20.9825045
+   ],
+   "headingTowardWgs84": null
+  },
+  {
+   "stopId": "S2",
+   "priority": 1,
+   "whereLocal": [
+    45.8,
+    71.6
+   ],
+   "headingTowardLocal": [
+    46.9,
+    3.2,
+    67.2
+   ],
+   "targets": [
+    "west-wall-base",
+    "west-wall-upper"
+   ],
+   "purpose": "West alley side plane close, camera 2–3 m from wall at 2 angles (north-looking and south-looking) to refit side-join residuals 19.53/26.44 px.",
+   "blockers": [
+    "parked-truck (observed 2023-11-15)",
+    "narrow alley"
+   ],
+   "availability": "side alley (Ngách) - confirm public access and vehicle clearance",
+   "whereWgs84": [
+    105.7319405,
+    20.9825433
+   ],
+   "headingTowardWgs84": null
+  },
+  {
+   "stopId": "S3",
+   "priority": 2,
+   "whereLocal": [
+    43.4,
+    67.5
+   ],
+   "headingTowardLocal": [
+    46.7,
+    4,
+    65
+   ],
+   "targets": [
+    "west-wall-upper",
+    "main-roof west hip"
+   ],
+   "purpose": "Oblique west-rear from alley to capture upper west flank, cornice return and roof hip line.",
+   "blockers": [
+    "tree canopy",
+    "walls"
+   ],
+   "availability": "side alley - confirm sightline",
+   "whereWgs84": [
+    105.7319174,
+    20.9825803
+   ],
+   "headingTowardWgs84": null
+  },
+  {
+   "stopId": "S4",
+   "priority": 2,
+   "whereLocal": [
+    58.2,
+    73.6
+   ],
+   "headingTowardLocal": [
+    57,
+    4,
+    70.8
+   ],
+   "targets": [
+    "front-right-wall",
+    "awning east end",
+    "upper-arches"
+   ],
+   "purpose": "East-end front-right oblique for right wall/shutter, awning end closure and eaves return; avoids tree shadow if shot closer to facade.",
+   "blockers": [
+    "bougainvillea-tree"
+   ],
+   "availability": "public street edge",
+   "whereWgs84": [
+    105.7320597,
+    20.9825252
+   ],
+   "headingTowardWgs84": null
+  },
+  {
+   "stopId": "S5",
+   "priority": 3,
+   "whereLocal": [
+    60.9,
+    61.8
+   ],
+   "headingTowardLocal": [
+    56.5,
+    4.5,
+    66
+   ],
+   "targets": [
+    "east-wall",
+    "main-roof east hip"
+   ],
+   "purpose": "East side/rear oblique if a public path exists behind row; otherwise mark unreachable and keep method C.",
+   "blockers": [
+    "unknown access behind row",
+    "neighbour fence"
+   ],
+   "availability": "unknown - survey access before scheduling",
+   "whereWgs84": [
+    105.7320857,
+    20.9826318
+   ],
+   "headingTowardWgs84": null
+  },
+  {
+   "stopId": "S6",
+   "priority": 3,
+   "whereLocal": [
+    48.9,
+    73.7
+   ],
+   "headingTowardLocal": [
+    48.7,
+    2.6,
+    71.9
+   ],
+   "targets": [
+    "entrance-gate",
+    "threshold",
+    "interior-recess"
+   ],
+   "purpose": "Close low shot of gate leaves and threshold with leaves in same state as 2023-11-15, plus one frame with gate fully closed if owner permits.",
+   "blockers": [
+    "gate-bars",
+    "owner permission"
+   ],
+   "availability": "house frontage - ask owner",
+   "whereWgs84": [
+    105.7319703,
+    20.9825243
+   ],
+   "headingTowardWgs84": null
+  },
+  {
+   "stopId": "S7",
+   "priority": 3,
+   "whereLocal": [
+    84,
+    70.6
+   ],
+   "headingTowardLocal": [
+    66,
+    4,
+    66
+   ],
+   "targets": [
+    "row fronts east of red house"
+   ],
+   "purpose": "Row context elevation chain east of ${redBid} to verify neighbour frontage/entrances.",
+   "blockers": [],
+   "availability": "public street",
+   "whereWgs84": [
+    105.7323078,
+    20.9825523
+   ],
+   "headingTowardWgs84": null
+  },
+  {
+   "stopId": "S8",
+   "priority": 3,
+   "whereLocal": [
+    35,
+    61.4
+   ],
+   "headingTowardLocal": [
+    52,
+    4,
+    68
+   ],
+   "targets": [
+    "row fronts west of red house"
+   ],
+   "purpose": "Row context elevation chain west of ${redBid} (ornate white house, shutter houses) for lp-row-01..05 surface pass.",
+   "blockers": [],
+   "availability": "public street",
+   "whereWgs84": [
+    105.7318366,
+    20.9826354
+   ],
+   "headingTowardWgs84": null
+  }
+ ],
+ "notes": [
+  "Exact road positions are provisional (street-edge estimates), refine on site.",
+  "Do not enter private property; stop S5/S6 require access confirmation.",
+  "Keep same camera height ~2.3 m for comparison captures plus optional elevated 4-5 m."
+ ]
+}

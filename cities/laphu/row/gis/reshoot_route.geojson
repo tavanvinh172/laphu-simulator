@@ -1,0 +1,194 @@
+{
+ "type": "FeatureCollection",
+ "name": "reshoot_route.geojson",
+ "metadata": {
+  "crs": "EPSG:4326"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "route": "reshoot route",
+    "stops": "S1,S2,S3,S4,S5,S6,S7,S8",
+    "note": "provisional street-edge path"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319135,
+      20.9825803
+     ],
+     [
+      105.7319405,
+      20.9825415
+     ],
+     [
+      105.7319453,
+      20.9825036
+     ],
+     [
+      105.7319885,
+      20.9825045
+     ],
+     [
+      105.7320597,
+      20.9825252
+     ],
+     [
+      105.7321107,
+      20.9825397
+     ],
+     [
+      105.7320857,
+      20.982621
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S1",
+    "priority": 1,
+    "purpose": "Clean front elevation at camera height 4-5 m (ladder/monopod) above parked-vehicle line, filling overhead-wire occlusion by shooting from a slight offset/height; capture framing between piers and east corner.",
+    "blockers": "overhead-wires",
+    "availability": "public street edge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319885,
+     20.9825045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S2",
+    "priority": 1,
+    "purpose": "West alley side plane close, camera 2–3 m from wall at 2 angles (north-looking and south-looking) to refit side-join residuals 19.53/26.44 px.",
+    "blockers": "parked-truck (observed 2023-11-15); narrow alley",
+    "availability": "side alley (Ngách) - confirm public access and vehicle clearance"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319405,
+     20.9825433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S3",
+    "priority": 2,
+    "purpose": "Oblique west-rear from alley to capture upper west flank, cornice return and roof hip line.",
+    "blockers": "tree canopy; walls",
+    "availability": "side alley - confirm sightline"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319174,
+     20.9825803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S4",
+    "priority": 2,
+    "purpose": "East-end front-right oblique for right wall/shutter, awning end closure and eaves return; avoids tree shadow if shot closer to facade.",
+    "blockers": "bougainvillea-tree",
+    "availability": "public street edge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7320597,
+     20.9825252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S5",
+    "priority": 3,
+    "purpose": "East side/rear oblique if a public path exists behind row; otherwise mark unreachable and keep method C.",
+    "blockers": "unknown access behind row; neighbour fence",
+    "availability": "unknown - survey access before scheduling"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7320857,
+     20.9826318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S6",
+    "priority": 3,
+    "purpose": "Close low shot of gate leaves and threshold with leaves in same state as 2023-11-15, plus one frame with gate fully closed if owner permits.",
+    "blockers": "gate-bars; owner permission",
+    "availability": "house frontage - ask owner"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319703,
+     20.9825243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S7",
+    "priority": 3,
+    "purpose": "Row context elevation chain east of ${redBid} to verify neighbour frontage/entrances.",
+    "blockers": "",
+    "availability": "public street"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7323078,
+     20.9825523
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "type": "reshoot stop",
+    "stopId": "S8",
+    "priority": 3,
+    "purpose": "Row context elevation chain west of ${redBid} (ornate white house, shutter houses) for lp-row-01..05 surface pass.",
+    "blockers": "",
+    "availability": "public street"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7318366,
+     20.9826354
+    ]
+   }
+  }
+ ]
+}

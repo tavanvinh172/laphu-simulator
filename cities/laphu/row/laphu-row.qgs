@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<qgis projectname="La Phu row survey" version="3.34.0-Prizren" saveUser="laphu-row-survey" saveUserFull="laphu-row-survey">
+  <homePath path=""/>
+  <title>La Phù row survey (Ngõ 311) — G1</title>
+  <projectCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>GEOGCRS["WGS 84",DATUM["World Geodetic System 1984",ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["latitude",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["longitude",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]]]</wkt>
+      <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+      <srsid>3452</srsid>
+      <srid>4326</srid>
+      <authid>EPSG:4326</authid>
+      <description>WGS 84</description>
+      <projectionacronym>longlat</projectionacronym>
+      <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+      <geographic>1</geographic>
+      <geographicflag>true</geographicflag>
+    </spatialrefsys>
+  </projectCrs>
+  <layer-tree-group>
+    <customproperties/>
+    <layer-tree-layer id="laphu_row_street_centerline" name="Ngõ 311 centreline + branches (OSM)" source="./gis/street_centerline.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_road_edges" name="Mobility road edges (lane graph)" source="./gis/road_edges.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_footprints_overture" name="Row footprints - Overture (original)" source="./gis/footprints_overture.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_footprints_measured" name="Red house measured shell (target house)" source="./gis/footprints_measured.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_surfaces" name="Red house surface ground projections" source="./gis/surfaces.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_entrances" name="Red house entrance gate" source="./gis/entrances.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_row_frontage" name="Row frontage segments" source="./gis/row_frontage.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_checkpoints" name="Mapillary capture positions (build/verification)" source="./gis/checkpoints.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_occluders" name="Occluders (estimated positions)" source="./gis/occluders.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_overhead_wires" name="Overhead wires (estimated spans)" source="./gis/overhead_wires.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+    <layer-tree-layer id="laphu_row_reshoot_route" name="Reshoot stops + route" source="./gis/reshoot_route.geojson" providerKey="ogr" providerEncoding="UTF-8" checked="Qt::Checked" expanded="0">
+      <customproperties/>
+    </layer-tree-layer>
+  </layer-tree-group>
+  <mapcanvas name="theMapCanvas" annotationsVisible="1">
+    <units>meters</units>
+    <extent>
+      <xmin>105.7315</xmin>
+      <ymin>20.9815</ymin>
+      <xmax>105.7335</xmax>
+      <ymax>20.9830</ymax>
+    </extent>
+    <rotation>0</rotation>
+    <projections>0</projections>
+    <destinationsrs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>GEOGCRS["WGS 84",DATUM["World Geodetic System 1984",ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["latitude",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["longitude",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]]]</wkt>
+        <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+        <srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag>
+      </spatialrefsys>
+    </destinationsrs>
+    <rendermaptile>0</rendermaptile>
+  </mapcanvas>
+  <legend updateDrawingOrder="true">
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Ngõ 311 centreline + branches (OSM)">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_street_centerline" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Mobility road edges (lane graph)">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_road_edges" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Row footprints - Overture (original)">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_footprints_overture" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Red house measured shell (target house)">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_footprints_measured" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Red house surface ground projections">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_surfaces" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Red house entrance gate">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_entrances" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Row frontage segments">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_row_frontage" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Mapillary capture positions (build/verification)">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_checkpoints" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Occluders (estimated positions)">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_occluders" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Overhead wires (estimated spans)">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_overhead_wires" visible="1"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer drawingOrder="-1" open="true" checked="Qt::Checked" name="Reshoot stops + route">
+      <filegroup open="true" hidden="false">
+        <legendlayerfile isInOverview="0" layerid="laphu_row_reshoot_route" visible="1"/>
+      </filegroup>
+    </legendlayer>
+  </legend>
+  <projectlayers>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_street_centerline</id>
+      <datasource>./gis/street_centerline.geojson</datasource>
+      <layername>Ngõ 311 centreline + branches (OSM)</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_road_edges</id>
+      <datasource>./gis/road_edges.geojson</datasource>
+      <layername>Mobility road edges (lane graph)</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_footprints_overture</id>
+      <datasource>./gis/footprints_overture.geojson</datasource>
+      <layername>Row footprints - Overture (original)</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_footprints_measured</id>
+      <datasource>./gis/footprints_measured.geojson</datasource>
+      <layername>Red house measured shell (target house)</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_surfaces</id>
+      <datasource>./gis/surfaces.geojson</datasource>
+      <layername>Red house surface ground projections</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_entrances</id>
+      <datasource>./gis/entrances.geojson</datasource>
+      <layername>Red house entrance gate</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_row_frontage</id>
+      <datasource>./gis/row_frontage.geojson</datasource>
+      <layername>Row frontage segments</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_checkpoints</id>
+      <datasource>./gis/checkpoints.geojson</datasource>
+      <layername>Mapillary capture positions (build/verification)</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_occluders</id>
+      <datasource>./gis/occluders.geojson</datasource>
+      <layername>Occluders (estimated positions)</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_overhead_wires</id>
+      <datasource>./gis/overhead_wires.geojson</datasource>
+      <layername>Overhead wires (estimated spans)</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+    <maplayer type="vector" geometry="Unknown" wkbType="Unknown" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories" labelsEnabled="0">
+      <id>laphu_row_reshoot_route</id>
+      <datasource>./gis/reshoot_route.geojson</datasource>
+      <layername>Reshoot stops + route</layername>
+      <srs><spatialrefsys nativeFormat="Wkt"><proj4>+proj=longlat +datum=WGS84 +no_defs</proj4><srsid>3452</srsid><srid>4326</srid><authid>EPSG:4326</authid><description>WGS 84</description><projectionacronym>longlat</projectionacronym><ellipsoidacronym>EPSG:7030</ellipsoidacronym><geographic>1</geographic><geographicflag>true</geographicflag></spatialrefsys></srs>
+      <provider encoding="UTF-8">ogr</provider>
+      <customproperties/>
+    </maplayer>
+  </projectlayers>
+  <properties>
+    <Paths><Absolute type="bool">false</Absolute></Paths>
+  </properties>
+  <qgis version="3.34.0-Prizren"/>
+</qgis>

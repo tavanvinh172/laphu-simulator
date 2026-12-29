@@ -21,6 +21,17 @@ __pycache__/
 # Local source imagery, downloads and intermediate geodata
 /data/raw/
 
+# City rebuilds use these temporary directories before swapping the live data.
+/public/cities/.*.staging/
+/public/cities/.*.previous/
+/public/cities/index.json.tmp
+
+# Reproducible delivery copies. Keep the runtime model, atlas and editable QGIS project.
+/cities/laphu/house-poc/export/
+/cities/laphu/row/laphu-row.qgz
+/cities/laphu/row/*.qgs~
+/cities/laphu/row/*.qgz~
+
 # Mapillary feature exports awaiting redistribution clearance (NOTICE.md)
 /public/cities/*/furniture.json
 !/public/cities/copenhagen-1760/furniture.json

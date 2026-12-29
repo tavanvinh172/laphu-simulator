@@ -1,0 +1,552 @@
+{
+ "schema": "laphu-house-g2/1",
+ "note": "G2 additions on top of reference.json (v1 frozen). All textures come from build-set captures only; verification captures 361895486201905 and 249848458097020 are never donors.",
+ "materials": {
+  "cream": {
+   "color": "#d9d0bc",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "pier plaster, representative sRGB sampled from build-set pier views"
+  },
+  "red-trim": {
+   "color": "#a3483f",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "pier trim paint, representative sRGB from build-set pier views"
+  },
+  "gate-metal": {
+   "color": "#777b79",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "folded gate steel, representative sRGB from build view 347087154635886"
+  },
+  "awning-metal": {
+   "color": "#585c5e",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "sheet-metal awning top, representative sRGB from build view 347087154635886"
+  },
+  "awning-fascia": {
+   "color": "#3d4143",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "awning edge, representative sRGB from build view 347087154635886"
+  },
+  "column-grey": {
+   "color": "#a7adac",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "veranda column stone, representative sRGB from build view 1041426900431907"
+  },
+  "concrete": {
+   "color": "#c8c0ae",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "balcony slab concrete, representative sRGB from build view 1041426900431907"
+  },
+  "plaster-neutral": {
+   "color": "#cfc5b0",
+   "basis": "procedural-neutral",
+   "neutral": true,
+   "note": "neutral plaster fill behind removed tree and on unobserved side/back faces; no invented openings"
+  },
+  "leaf": {
+   "atlasTile": "leaf",
+   "basis": "observed-material-sample",
+   "neutral": false,
+   "note": "foliage crop from build view 1041426900431907, repeated over estimated canopy volume clusters"
+  }
+ },
+ "tiles": {
+  "leaf": {
+   "photo": "1041426900431907",
+   "swatch": [
+    820,
+    380,
+    980,
+    500
+   ],
+   "size": [
+    320,
+    300
+   ],
+   "repeat": false,
+   "tint": [
+    2.0,
+    1.95,
+    1.8
+   ]
+  }
+ },
+ "patchOverrides": {
+  "Recessed upper veranda wall": {
+   "holes": [
+    [
+     [
+      810,
+      320
+     ],
+     [
+      880,
+      330
+     ],
+     [
+      960,
+      350
+     ],
+     [
+      1010,
+      410
+     ],
+     [
+      1000,
+      500
+     ],
+     [
+      950,
+      560
+     ],
+     [
+      860,
+      565
+     ],
+     [
+      800,
+      560
+     ],
+     [
+      730,
+      540
+     ],
+     [
+      705,
+      500
+     ],
+     [
+      730,
+      450
+     ],
+     [
+      770,
+      410
+     ],
+     [
+      790,
+      370
+     ]
+    ]
+   ],
+   "fillSwatch": {
+    "photo": "6878686365543355",
+    "swatch": [
+     230,
+     280,
+     600,
+     760
+    ],
+    "repeat": true,
+    "tint": [
+     1.02,
+     1.0,
+     0.96
+    ]
+   },
+   "neutralFill": true,
+   "neutral": true,
+   "evidenceNote": "tree silhouette masked out in build view 1410822449858628 and replaced by neutral plaster swatch; separate volumetric canopy added as part tree-canopy"
+  }
+ },
+ "extraFillFrom": {
+  "Front plaster and red-framed infill": [
+   {
+    "photo": "1032166334733908"
+   }
+  ],
+  "Front metal grille": [
+   {
+    "photo": "1032166334733908"
+   }
+  ]
+ },
+ "patchGroups": {
+  "Left red-trim pier": "gate",
+  "Right red-trim pier": "gate",
+  "Grille transom above entrance": "gate",
+  "Left folded metal gate leaf": "gate",
+  "Right folded metal gate leaf": "gate",
+  "Recess visible through the gate": "gate",
+  "Terracotta tiled threshold": "gate",
+  "Sheet-metal awning underside": "awning",
+  "Upper arches, twin windows and decorated eaves": "arches",
+  "Recessed upper veranda wall": "balcony",
+  "Veranda junction and balcony sill": "balcony",
+  "Upper veranda column": "columns",
+  "Concrete at the street threshold": "context"
+ },
+ "parts": [
+  {
+   "name": "pier-left-block",
+   "group": "gate",
+   "op": "extrude-patch",
+   "sourcePatch": "Left red-trim pier",
+   "depth": 0.42,
+   "material": "cream",
+   "topMaterial": "cream",
+   "basis": "observed front face (tracked piers) + estimated 0.42 m depth",
+   "neutral": false
+  },
+  {
+   "name": "pier-left-cap",
+   "group": "gate",
+   "op": "top-cap",
+   "sourcePatch": "Left red-trim pier",
+   "depth": 0.5,
+   "thickness": 0.12,
+   "overhang": 0.05,
+   "material": "red-trim",
+   "basis": "observed red cap band extended over estimated depth",
+   "neutral": false
+  },
+  {
+   "name": "pier-right-block",
+   "group": "gate",
+   "op": "extrude-patch",
+   "sourcePatch": "Right red-trim pier",
+   "depth": 0.42,
+   "material": "cream",
+   "topMaterial": "cream",
+   "basis": "observed front face (tracked piers) + estimated 0.42 m depth",
+   "neutral": false
+  },
+  {
+   "name": "pier-right-cap",
+   "group": "gate",
+   "op": "top-cap",
+   "sourcePatch": "Right red-trim pier",
+   "depth": 0.5,
+   "thickness": 0.12,
+   "overhang": 0.05,
+   "material": "red-trim",
+   "basis": "observed red cap band extended over estimated depth",
+   "neutral": false
+  },
+  {
+   "name": "gate-leaf-left-block",
+   "group": "gate",
+   "op": "extrude-patch",
+   "sourcePatch": "Left folded metal gate leaf",
+   "depth": 0.05,
+   "material": "gate-metal",
+   "topMaterial": "gate-metal",
+   "basis": "photographed folded leaf plane + estimated 5 cm sheet/box depth",
+   "neutral": false
+  },
+  {
+   "name": "gate-leaf-right-block",
+   "group": "gate",
+   "op": "extrude-patch",
+   "sourcePatch": "Right folded metal gate leaf",
+   "depth": 0.05,
+   "material": "gate-metal",
+   "topMaterial": "gate-metal",
+   "basis": "photographed folded leaf plane + estimated 5 cm sheet/box depth",
+   "neutral": false
+  },
+  {
+   "name": "gate-transom-block",
+   "group": "gate",
+   "op": "extrude-patch",
+   "sourcePatch": "Grille transom above entrance",
+   "depth": 0.06,
+   "material": "gate-metal",
+   "topMaterial": "gate-metal",
+   "basis": "photographed transom grille plane + estimated 6 cm frame depth",
+   "neutral": false
+  },
+  {
+   "name": "awning-slab",
+   "group": "awning",
+   "op": "awning-slab",
+   "sourcePatch": "Sheet-metal awning underside",
+   "thickness": 0.12,
+   "material": "awning-metal",
+   "basis": "traced photographed underside polygon, top closed 12 cm above along plane normal",
+   "neutral": false
+  },
+  {
+   "name": "awning-fascia",
+   "group": "awning",
+   "op": "edge-strip",
+   "sourcePatch": "Sheet-metal awning underside",
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "height": 0.14,
+   "material": "awning-fascia",
+   "basis": "front and right free edges of traced awning outline, estimated 14 cm fascia",
+   "neutral": false
+  },
+  {
+   "name": "arch-facade-block",
+   "group": "arches",
+   "op": "extrude-patch",
+   "sourcePatch": "Upper arches, twin windows and decorated eaves",
+   "depth": 0.18,
+   "material": "plaster-neutral",
+   "topMaterial": "plaster-neutral",
+   "basis": "photographed upper facade polygon extruded 18 cm behind the plane for depth",
+   "neutral": false
+  },
+  {
+   "name": "arch-eaves-cornice",
+   "group": "arches",
+   "op": "edge-strip",
+   "sourcePatch": "Upper arches, twin windows and decorated eaves",
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "height": 0.16,
+   "project": 0.14,
+   "material": "cream",
+   "basis": "top edge of photographed upper facade projected 14 cm outward as cornice depth",
+   "neutral": false
+  },
+  {
+   "name": "arch-floor-ledge",
+   "group": "arches",
+   "op": "edge-strip",
+   "sourcePatch": "Upper arches, twin windows and decorated eaves",
+   "edges": [
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "height": 0.14,
+   "project": 0.12,
+   "material": "cream",
+   "basis": "bottom edge of photographed upper facade projected 12 cm outward as floor ledge",
+   "neutral": false
+  },
+  {
+   "name": "balcony-slab",
+   "group": "balcony",
+   "op": "slab-polygon",
+   "footprint": [
+    [
+     51.95,
+     70.24
+    ],
+    [
+     53.99,
+     70.17
+    ],
+    [
+     57.2,
+     70.1
+    ],
+    [
+     57.2,
+     71.12
+    ],
+    [
+     53.95,
+     71.16
+    ],
+    [
+     51.95,
+     71.09
+    ]
+   ],
+   "y0": 4.46,
+   "y1": 4.64,
+   "material": "concrete",
+   "basis": "estimated slab under the photographed veranda sill and recessed wall, 18 cm thick",
+   "neutral": false
+  },
+  {
+   "name": "veranda-column-block",
+   "group": "columns",
+   "op": "extrude-patch",
+   "sourcePatch": "Upper veranda column",
+   "depth": 0.34,
+   "material": "column-grey",
+   "topMaterial": "column-grey",
+   "basis": "photographed column face + estimated 34 cm return",
+   "neutral": false
+  },
+  {
+   "name": "veranda-column-capital",
+   "group": "columns",
+   "op": "box",
+   "min": [
+    53.62,
+    7.96,
+    70.86
+   ],
+   "max": [
+    54.15,
+    8.16,
+    71.3
+   ],
+   "material": "cream",
+   "basis": "estimated square capital around top of photographed column",
+   "neutral": false
+  },
+  {
+   "name": "veranda-column-base",
+   "group": "columns",
+   "op": "box",
+   "min": [
+    53.64,
+    5.2,
+    70.88
+   ],
+   "max": [
+    54.13,
+    5.36,
+    71.3
+   ],
+   "material": "cream",
+   "basis": "estimated base block of photographed column",
+   "neutral": false
+  },
+  {
+   "name": "tree-canopy",
+   "group": "tree",
+   "op": "canopy-clusters",
+   "tile": "leaf",
+   "material": "leaf",
+   "clusters": [
+    {
+     "center": [
+      56.7,
+      6.6,
+      71.9
+     ],
+     "radii": [
+      1.7,
+      1.5,
+      1.0
+     ],
+     "seed": 1
+    },
+    {
+     "center": [
+      55.7,
+      5.9,
+      71.7
+     ],
+     "radii": [
+      1.1,
+      1.0,
+      0.8
+     ],
+     "seed": 2
+    },
+    {
+     "center": [
+      58.0,
+      6.2,
+      72.2
+     ],
+     "radii": [
+      1.2,
+      1.4,
+      0.9
+     ],
+     "seed": 3
+    },
+    {
+     "center": [
+      56.0,
+      7.7,
+      71.6
+     ],
+     "radii": [
+      1.1,
+      0.9,
+      0.7
+     ],
+     "seed": 4
+    },
+    {
+     "center": [
+      58.3,
+      5.2,
+      72.0
+     ],
+     "radii": [
+      0.9,
+      1.0,
+      0.7
+     ],
+     "seed": 5
+    },
+    {
+     "center": [
+      55.3,
+      5.0,
+      71.5
+     ],
+     "radii": [
+      0.8,
+      0.7,
+      0.6
+     ],
+     "seed": 6
+    },
+    {
+     "center": [
+      57.2,
+      4.7,
+      71.8
+     ],
+     "radii": [
+      0.9,
+      0.7,
+      0.6
+     ],
+     "seed": 7
+    },
+    {
+     "center": [
+      56.3,
+      3.9,
+      71.5
+     ],
+     "radii": [
+      0.7,
+      0.6,
+      0.5
+     ],
+     "seed": 8
+    }
+   ],
+   "basis": "observed bougainvillea canopy silhouette in build views; separated from the recessed wall and rebuilt as volumetric clusters in front of the veranda",
+   "neutral": false
+  }
+ ]
+}

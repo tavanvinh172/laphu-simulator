@@ -1,1 +1,14 @@
 public/THIRD_PARTY_LICENSES.txt text eol=lf
+
+# Keep generated asset bytes intact. Review generator changes instead of vertex dumps.
+# Use git diff --text -- <path> to inspect the full JSON when needed.
+public/cities/laphu/house-poc/house.json -text -diff linguist-generated=true
+public/cities/laphu/house-poc/street.json -text -diff linguist-generated=true
+
+# Keep the survey available in a fresh checkout without the private imagery cache.
+cities/laphu/row/row.json -diff linguist-generated=true
+cities/laphu/row/images.json -diff linguist-generated=true
+cities/laphu/row/measurements.json -diff linguist-generated=true
+cities/laphu/row/surface-matrix.json -diff linguist-generated=true
+cities/laphu/row/gis/*.geojson -diff linguist-generated=true
+cities/laphu/row/laphu-row.qgs -diff linguist-generated=true

@@ -1,3 +1,4 @@
+import {streetBoxes} from './laphu-frontage.js';
 import * as THREE from 'three';
 
 const defaults = {window: '#52646a', door: '#565a56', balcony: '#8b8980', sign: '#424c4d'};
@@ -67,9 +68,16 @@ function estimatedOpenings(frontage) {
 
 export function buildReconstructionDetails(parts) {
   const painted = [], glazed = [], signs = [];
-  for (const part of parts) for (const feature of part.features || estimatedOpenings(part.frontage)) {
-    for (const box of boxesFor(part, feature)) (box.glazed ? glazed : painted).push(box);
-    if (feature.type === 'sign' && feature.text && signs.length < 96) signs.push({part, f: feature});
+  for (const part of parts) {
+    const street = part.streetDepth && !part.features?.length ? streetBoxes(part) : [];
+    if (street.length) {
+      for (const box of street) (box.glazed ? glazed : painted).push(box);
+      continue;
+    }
+    for (const feature of part.features || estimatedOpenings(part.frontage)) {
+      for (const box of boxesFor(part, feature)) (box.glazed ? glazed : painted).push(box);
+      if (feature.type === 'sign' && feature.text && signs.length < 96) signs.push({part, f: feature});
+    }
   }
   const matrix = new THREE.Object3D();
   const meshes = [painted, glazed].flatMap((boxes, i) => {
@@ -78,7 +86,7 @@ export function buildReconstructionDetails(parts) {
     const mesh = new THREE.InstancedMesh(geometry, new THREE.MeshStandardMaterial({roughness: i ? .32 : .82, metalness: i ? .15 : .03}), boxes.length);
     mesh.name = i ? 'Instanced facade glazing' : 'Instanced facade details';
     for (const [j, b] of boxes.entries()) {
-      matrix.position.set(b.x, b.y, b.z); matrix.rotation.y = b.yaw; matrix.scale.set(b.w, b.h, b.depth);
+      matrix.position.set(b.x, b.y, b.z); matrix.rotation.set(b.pitch || 0, b.yaw, 0, 'YXZ'); matrix.scale.set(b.w, b.h, b.depth);
       matrix.updateMatrix(); mesh.setMatrixAt(j, matrix.matrix); mesh.setColorAt(j, new THREE.Color(b.color));
     }
     mesh.computeBoundingBox(); mesh.computeBoundingSphere(); mesh.receiveShadow = true;

@@ -1,0 +1,150 @@
+{
+ "schemaVersion": 1,
+ "capturedAt": "2026-12-29T13:08:53.265Z",
+ "targetDate": "2023-11-15",
+ "coordinateFrame": {
+  "localProj4": "+proj=tmerc +lat_0=20.98319 +lon_0=105.7315 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs",
+  "originWgs84": [
+   105.7315,
+   20.98319
+  ],
+  "axis": "x east, y up, z south, metres",
+  "epsgWgs84": 4326
+ },
+ "sources": {
+  "osm": {
+   "files": {
+    "data/raw/cities/laphu/highways.json": {
+     "bytes": 2693149,
+     "sha256": "d62862c415232fc0512ae870b59df6cd81c72c2dd7725aa905822fbe2408b150"
+    },
+    "data/raw/cities/laphu/areas.json": {
+     "bytes": 1331601,
+     "sha256": "9217aa9a52053f364ea3d44d78338e5af0c0be3d96b9f9dd2d0bef40bc8238c1"
+    },
+    "data/raw/cities/laphu/nodes.json": {
+     "bytes": 58000,
+     "sha256": "ba86364a36ce04b0f851f32851144dd34b1ef0fca8cbe0352974d5aa4db52328"
+    }
+   },
+   "osmBaseTimestamp": "2026-12-28T07:32:59Z",
+   "license": "ODbL 1.0",
+   "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "overture": {
+   "release": "2026-12-16.0",
+   "bbox": [
+    105.712263,
+    20.965124,
+    105.750737,
+    21.001253
+   ],
+   "fetchedAt": "2026-12-28T08:39:43.134Z",
+   "files": {
+    "data/raw/cities/laphu/laphu-buildings.geojson": {
+     "bytes": 12251495,
+     "sha256": "cb4f1707d1de8351f66c72a451185c49b4d72359089a5e6a5baf40201616c022"
+    },
+    "data/raw/cities/laphu/laphu-buildings.geojson.source.json": {
+     "bytes": 116,
+     "sha256": "a8aee1afe492ef5518e4dd4c5ea2f60eb57dc87f3ca0685949125fcb5b679133"
+    }
+   },
+   "featureCount": 22221,
+   "upstreamSource": "Google Open Buildings via Overture Maps",
+   "license": "ODbL-1.0 (per feature sources[].license)"
+  },
+  "mapillaryHouseViews": {
+   "files": {
+    "data/raw/laphu-house/candidates.json": {
+     "bytes": 16080,
+     "sha256": "e57b18bc7716916fb6c77b5cbc2d5beb7ead29823cdd814dc619b5f1dd9109c9"
+    },
+    "data/raw/laphu-house/views.json": {
+     "bytes": 23964,
+     "sha256": "1d66c15d65f967de64af76c959a7ee375d1aa585c3eeed7b3bfd2d8ef45c72f2"
+    }
+   },
+   "captureCount": 24,
+   "author": "bemaps2_hn",
+   "dateRange": {
+    "from": "2023-11-15T11:22:14.646Z",
+    "to": "2023-11-15T11:26:43.957Z"
+   },
+   "license": "CC BY-SA 4.0"
+  },
+  "reconstructionImageryIndex": {
+   "file": "data/raw/cities/laphu/reconstruction/images-105.712263_20.965124_105.750737_21.001253.json",
+   "bytes": 11963470,
+   "sha256": "740fd9d266e28e93c6586cd841093dd9bab432b4ac2523ad52cafad54e914ddb",
+   "fetchedAt": "2026-12-28T08:43:09.151Z",
+   "bbox": [
+    105.712263,
+    20.965124,
+    105.750737,
+    21.001253
+   ],
+   "images": 27571,
+   "eligibleViews": 8630,
+   "analyzedViews": 11,
+   "reviewedViews": 11,
+   "detections": 17,
+   "matchedBuildings": 8
+  },
+  "reconstructionCache": {
+   "files": {
+    "cities/laphu/reconstruction-observations.json": {
+     "bytes": 17760,
+     "sha256": "1aa0cc73b028ea5f1087989bf0db276c8bd7ba41f237d09d53319e64d94cbc95"
+    },
+    "data/raw/cities/laphu/reconstruction/observations.json": {
+     "bytes": 192,
+     "sha256": "c578545401cd9c344b16f6db89e5d46e49d8855d82797dc4d75a6f7eb2e9d0f4"
+    },
+    "data/raw/cities/laphu/reconstruction/reviewed-observations.json": {
+     "bytes": 10983,
+     "sha256": "d38c2d6d84047a4bce17052ba62a4a411f77e7347208c88cd6c61723bbf17430"
+    },
+    "data/raw/cities/laphu/reconstruction/matching.json": {
+     "bytes": 8111,
+     "sha256": "1f03c9979a3b71d1a0f09c85c181887b66087ca0fbe56dfbc77a7be0f872b9fc"
+    },
+    "public/cities/laphu/reconstruction.json": {
+     "bytes": 2111,
+     "sha256": "e59711beb4c8bad52a66cd5f6b340e3bc2d27ab77ee7b2f28a92c8901e74a8de"
+    }
+   },
+   "observations": null,
+   "note": "G1 uses cached reviewed observations only; no network calls (no Mapillary/OpenAI tokens in .env.local)"
+  },
+  "terrain": {
+   "file": "public/cities/laphu/terrain.pack",
+   "zoom": 12,
+   "sha256": "4e1f1f3f5d956f327ccedb8f665e3efc03e0fc0ed856d242146c15388aceec4a",
+   "source": "Elevation: Mapterhorn terrain tiles (mapterhorn.com); see mapterhorn.com/attribution for the sources and licences of your area."
+  },
+  "buildingModel": {
+   "version": "v1 (frozen before G2)",
+   "files": {
+    "public/cities/laphu/house-poc/house.json": {
+     "bytes": 39728,
+     "sha256": "bf69883ea0695ceacf3450399d453088440cb74f235851d8686f0ca4b8281bad"
+    },
+    "cities/laphu/house-poc/reference.json": {
+     "bytes": 31980,
+     "sha256": "b7e7ee616a8a0998b05e213e2e3cd07f442d8bf9c46cb51d080d8d732e12e32c"
+    },
+    "public/cities/laphu/house-poc/photo-atlas.png": {
+     "bytes": 4619737,
+     "sha256": "f2a54ebe2c1f491f01b51e6e9c92ef27393c1767b49d6e0c396215f7dac5db63"
+    }
+   }
+  },
+  "registryEntrySha256": "fe41a36fe4d65ff1228d8ebdbeabe6ca091f43c0a69e58e109d411912ac42d0a"
+ },
+ "tooling": {
+  "script": "scripts/row-survey.mjs",
+  "node": "v26.13.1",
+  "proj4": "2.22.0"
+ }
+}

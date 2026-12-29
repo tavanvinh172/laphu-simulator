@@ -1,0 +1,962 @@
+{
+ "type": "FeatureCollection",
+ "name": "surfaces.geojson",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "note": "Ground-projected footprints of each red-house surface plane (vertical faces collapse to facade lines); heights and methods in properties"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/entrance-gate",
+    "buildingId": "lp-row-04",
+    "role": "entrance-gate",
+    "label": "Folding metal entrance gate",
+    "kind": "vertical",
+    "method": "A",
+    "status": "needs-review",
+    "statusReason": "gate leaf fold angle and 0.28 m leaf setback are estimates (folded leaves, not closed state)",
+    "minY": 0,
+    "maxY": 2.78,
+    "heightM": 2.78,
+    "normal": [
+     -0.4051,
+     0,
+     0.9143
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,347087154635886",
+    "occluders": "gate-bars,awning-shadow,interior-motorbike"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319546,
+      20.982548
+     ],
+     [
+      105.7319817,
+      20.9825367
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/pier-left",
+    "buildingId": "lp-row-04",
+    "role": "pier-left",
+    "label": "Left red-trim gate pier",
+    "kind": "solid",
+    "method": "A",
+    "status": "accepted",
+    "statusReason": "triangulated tracks; max key-point residual 4.11 px (<=10 px); build-set median 3.44 px",
+    "minY": 0.03,
+    "maxY": 2.78,
+    "heightM": 2.75,
+    "normal": [
+     -0.405,
+     0,
+     0.9143
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,347087154635886",
+    "occluders": ""
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319541,
+      20.9825482
+     ],
+     [
+      105.7319597,
+      20.9825459
+     ],
+     [
+      105.7319557,
+      20.9825476
+     ],
+     [
+      105.7319541,
+      20.9825482
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/pier-right",
+    "buildingId": "lp-row-04",
+    "role": "pier-right",
+    "label": "Right red-trim gate pier",
+    "kind": "solid",
+    "method": "A",
+    "status": "accepted",
+    "statusReason": "triangulated tracks; max key-point residual 2.85 px (<=10 px); build-set median 3.44 px",
+    "minY": 0.12,
+    "maxY": 2.84,
+    "heightM": 2.72,
+    "normal": [
+     -0.405,
+     0,
+     0.9143
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,347087154635886",
+    "occluders": ""
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319776,
+      20.9825385
+     ],
+     [
+      105.7319823,
+      20.9825365
+     ],
+     [
+      105.7319827,
+      20.9825363
+     ],
+     [
+      105.7319786,
+      20.982538
+     ],
+     [
+      105.7319776,
+      20.9825385
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/front-wall",
+    "buildingId": "lp-row-04",
+    "role": "front-wall",
+    "label": "Front plaster wall with red-framed infill and notice board",
+    "kind": "vertical",
+    "method": "A",
+    "status": "accepted",
+    "statusReason": "triangulated tracks; max key-point residual 4.47 px (<=10 px); build-set median 3.44 px",
+    "minY": 0.08,
+    "maxY": 1.54,
+    "heightM": 1.45,
+    "normal": [
+     0.3095,
+     0,
+     0.9509
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907",
+    "occluders": "bougainvillea-tree"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319822,
+      20.9825357
+     ],
+     [
+      105.7320158,
+      20.9825459
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/front-grille",
+    "buildingId": "lp-row-04",
+    "role": "front-grille",
+    "label": "Upper front steel grille and transom",
+    "kind": "vertical",
+    "method": "A",
+    "status": "accepted",
+    "statusReason": "triangulated tracks; max key-point residual 7.31 px (<=10 px); build-set median 3.44 px",
+    "minY": 1.44,
+    "maxY": 4.5,
+    "heightM": 3.06,
+    "normal": [
+     0.3095,
+     0,
+     0.9509
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,347087154635886",
+    "occluders": "grille-bars,bougainvillea-tree,hanging-lantern"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319793,
+      20.9825348
+     ],
+     [
+      105.7320143,
+      20.9825455
+     ],
+     [
+      105.732015,
+      20.9825457
+     ],
+     [
+      105.7319831,
+      20.9825359
+     ],
+     [
+      105.7319833,
+      20.982536
+     ],
+     [
+      105.7319804,
+      20.9825351
+     ],
+     [
+      105.7319793,
+      20.9825348
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/front-right-wall",
+    "buildingId": "lp-row-04",
+    "role": "front-right-wall",
+    "label": "Right plaster wall with side shutter",
+    "kind": "vertical",
+    "method": "B",
+    "status": "needs-review",
+    "statusReason": "observed pixel plane locked; right-hand shutter edge outside build coverage",
+    "minY": 0.07,
+    "maxY": 3.56,
+    "heightM": 3.49,
+    "normal": [
+     0.3094,
+     0.0001,
+     0.9509
+    ],
+    "evidenceCaptures": "1032166334733908",
+    "occluders": "bougainvillea-tree"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7320159,
+      20.982546
+     ],
+     [
+      105.7320171,
+      20.9825463
+     ],
+     [
+      105.7320218,
+      20.9825478
+     ],
+     [
+      105.7320279,
+      20.9825496
+     ],
+     [
+      105.7320423,
+      20.982554
+     ],
+     [
+      105.73206,
+      20.9825594
+     ],
+     [
+      105.7320555,
+      20.9825581
+     ],
+     [
+      105.7320146,
+      20.9825456
+     ],
+     [
+      105.7320159,
+      20.982546
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/awning",
+    "buildingId": "lp-row-04",
+    "role": "awning",
+    "label": "Sheet-metal awning and fascia above gate",
+    "kind": "horizontal",
+    "method": "B",
+    "status": "needs-review",
+    "statusReason": "soffit observed; outer fascia corners estimated from single triangulated tip",
+    "minY": 3.67,
+    "maxY": 4.33,
+    "heightM": 0.66,
+    "normal": [
+     -0.0926,
+     -0.9935,
+     -0.0659
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,347087154635886",
+    "occluders": "overhead-wires"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319597,
+      20.9825275
+     ],
+     [
+      105.7319831,
+      20.9825284
+     ],
+     [
+      105.7320049,
+      20.9825305
+     ],
+     [
+      105.7320063,
+      20.9825367
+     ],
+     [
+      105.7319786,
+      20.9825359
+     ],
+     [
+      105.7319554,
+      20.9825552
+     ],
+     [
+      105.7319597,
+      20.9825275
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/threshold",
+    "buildingId": "lp-row-04",
+    "role": "threshold",
+    "label": "Terracotta tiled threshold / recess",
+    "kind": "horizontal",
+    "method": "A",
+    "status": "accepted",
+    "statusReason": "triangulated tracks; max key-point residual 2.85 px (<=10 px); build-set median 3.44 px",
+    "minY": 0.06,
+    "maxY": 0.06,
+    "heightM": 0,
+    "normal": [
+     0,
+     -1,
+     0
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,347087154635886",
+    "occluders": "gate-bars"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.731961,
+      20.9825548
+     ],
+     [
+      105.7319813,
+      20.9825458
+     ],
+     [
+      105.7319835,
+      20.9825375
+     ],
+     [
+      105.7319568,
+      20.9825423
+     ],
+     [
+      105.731961,
+      20.9825548
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/interior-recess",
+    "buildingId": "lp-row-04",
+    "role": "interior-recess",
+    "label": "Recessed entry interior visible through gate",
+    "kind": "vertical",
+    "method": "B",
+    "status": "needs-review",
+    "statusReason": "visible depth only; plane offset estimated 1.2 m",
+    "minY": 0.82,
+    "maxY": 3.05,
+    "heightM": 2.24,
+    "normal": [
+     -0.4051,
+     0,
+     0.9143
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,347087154635886",
+    "occluders": "gate-bars,interior-motorbike"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319669,
+      20.9825548
+     ],
+     [
+      105.7319771,
+      20.9825505
+     ],
+     [
+      105.7319684,
+      20.9825541
+     ],
+     [
+      105.7319669,
+      20.9825548
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/west-wall-base",
+    "buildingId": "lp-row-04",
+    "role": "west-wall-base",
+    "label": "West alley wall base, painted panels and metal lattice",
+    "kind": "vertical",
+    "method": "A",
+    "status": "needs-review",
+    "statusReason": "key-point residual 26.44 px > 10 px M2 cap",
+    "minY": 0.05,
+    "maxY": 1.56,
+    "heightM": 1.5,
+    "normal": [
+     -0.9966,
+     0.0001,
+     0.0829
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,7026511420742354,308046602061256,881304290241660,6878686365543355,1063484284806251",
+    "occluders": "overhead-wires,bougainvillea-tree"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319513,
+      20.982585
+     ],
+     [
+      105.7319538,
+      20.9825563
+     ],
+     [
+      105.7319542,
+      20.9825516
+     ],
+     [
+      105.7319512,
+      20.9825854
+     ],
+     [
+      105.7319513,
+      20.982585
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/west-wall-upper",
+    "buildingId": "lp-row-04",
+    "role": "west-wall-upper",
+    "label": "West wall plaster, louver and upper flank",
+    "kind": "vertical",
+    "method": "A",
+    "status": "needs-review",
+    "statusReason": "key-point residual 19.53 px > 10 px M2 cap",
+    "minY": -0.06,
+    "maxY": 5.42,
+    "heightM": 5.47,
+    "normal": [
+     -0.9966,
+     0.0001,
+     0.0829
+    ],
+    "evidenceCaptures": "308046602061256,6878686365543355,1063484284806251",
+    "occluders": "overhead-wires"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319478,
+      20.9826246
+     ],
+     [
+      105.7319483,
+      20.9826182
+     ],
+     [
+      105.7319513,
+      20.9825844
+     ],
+     [
+      105.7319513,
+      20.9825853
+     ],
+     [
+      105.7319497,
+      20.9826028
+     ],
+     [
+      105.7319478,
+      20.9826246
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/upper-arches",
+    "buildingId": "lp-row-04",
+    "role": "upper-arches",
+    "label": "Upper loggia: twin arches, twin windows, decorated eaves",
+    "kind": "vertical",
+    "method": "B",
+    "status": "needs-review",
+    "statusReason": "plane arch-wall is a translate offset of the front plane; upper recess depth estimated",
+    "minY": 5.43,
+    "maxY": 11.71,
+    "heightM": 6.28,
+    "normal": [
+     -0.3095,
+     -0.0001,
+     -0.9509
+    ],
+    "evidenceCaptures": "1041426900431907,1410822449858628",
+    "occluders": "bougainvillea-tree,overhead-wires,flags"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319435,
+      20.9825846
+     ],
+     [
+      105.7320042,
+      20.9826031
+     ],
+     [
+      105.7320115,
+      20.9826054
+     ],
+     [
+      105.7320098,
+      20.9826048
+     ],
+     [
+      105.7319512,
+      20.9825869
+     ],
+     [
+      105.7319469,
+      20.9825856
+     ],
+     [
+      105.7319435,
+      20.9825846
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/upper-veranda-recess",
+    "buildingId": "lp-row-04",
+    "role": "upper-veranda-recess",
+    "label": "Recessed upper veranda wall",
+    "kind": "vertical",
+    "method": "B",
+    "status": "needs-review",
+    "statusReason": "recess plane offset estimated 0.95 m",
+    "minY": 2.95,
+    "maxY": 8.48,
+    "heightM": 5.53,
+    "normal": [
+     -0.0357,
+     -0.0001,
+     0.9994
+    ],
+    "evidenceCaptures": "3634175706844496,1032166334733908,1041426900431907,1410822449858628",
+    "occluders": "bougainvillea-tree"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7320034,
+      20.9825557
+     ],
+     [
+      105.7320148,
+      20.9825553
+     ],
+     [
+      105.7320305,
+      20.9825547
+     ],
+     [
+      105.732048,
+      20.9825542
+     ],
+     [
+      105.7320563,
+      20.9825539
+     ],
+     [
+      105.7320632,
+      20.9825537
+     ],
+     [
+      105.7320648,
+      20.9825536
+     ],
+     [
+      105.7320582,
+      20.9825538
+     ],
+     [
+      105.7320464,
+      20.9825542
+     ],
+     [
+      105.7320329,
+      20.9825547
+     ],
+     [
+      105.7320217,
+      20.982555
+     ],
+     [
+      105.7320141,
+      20.9825553
+     ],
+     [
+      105.7320074,
+      20.9825555
+     ],
+     [
+      105.7320034,
+      20.9825557
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/veranda-column",
+    "buildingId": "lp-row-04",
+    "role": "veranda-column",
+    "label": "Upper veranda column",
+    "kind": "solid",
+    "method": "B",
+    "status": "needs-review",
+    "statusReason": "layout inferred from the single view through the grille",
+    "minY": 5.3,
+    "maxY": 8.02,
+    "heightM": 2.72,
+    "normal": [
+     -0.0356,
+     0,
+     0.9994
+    ],
+    "evidenceCaptures": "1041426900431907",
+    "occluders": "grille-bars"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.732017,
+      20.9825466
+     ],
+     [
+      105.7320194,
+      20.9825465
+     ],
+     [
+      105.7320199,
+      20.9825465
+     ],
+     [
+      105.7320165,
+      20.9825466
+     ],
+     [
+      105.732017,
+      20.9825466
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/gable",
+    "buildingId": "lp-row-04",
+    "role": "gable",
+    "label": "Tiled gable with floral medallion and moulded cornice",
+    "kind": "vertical",
+    "method": "A",
+    "status": "accepted",
+    "statusReason": "triangulated tracks; max key-point residual 1.27 px (<=10 px); build-set median 3.44 px",
+    "minY": 7.76,
+    "maxY": 9.92,
+    "heightM": 2.16,
+    "normal": [
+     -0.0357,
+     0,
+     0.9994
+    ],
+    "evidenceCaptures": "1041426900431907,1410822449858628",
+    "occluders": "hanging-lantern,overhead-wires"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7320127,
+      20.9825468
+     ],
+     [
+      105.7320358,
+      20.982546
+     ],
+     [
+      105.7320441,
+      20.9825457
+     ],
+     [
+      105.7320557,
+      20.9825453
+     ],
+     [
+      105.7320506,
+      20.9825455
+     ],
+     [
+      105.7320407,
+      20.9825458
+     ],
+     [
+      105.732021,
+      20.9825465
+     ],
+     [
+      105.7320167,
+      20.9825466
+     ],
+     [
+      105.7320127,
+      20.9825468
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/main-roof",
+    "buildingId": "lp-row-04",
+    "role": "main-roof",
+    "label": "Main roof (front/back slopes, hips)",
+    "kind": "sloped",
+    "method": "C",
+    "status": "draft",
+    "statusReason": "method C: unobserved / footprint+module estimate; scheduled for reshoot",
+    "minY": 11.72,
+    "maxY": 12.6,
+    "heightM": 0.88,
+    "normal": [
+     -0.0896,
+     -0.9496,
+     -0.3004
+    ],
+    "evidenceCaptures": "6878686365543355",
+    "occluders": ""
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319486,
+      20.9825839
+     ],
+     [
+      105.7320183,
+      20.9826035
+     ],
+     [
+      105.7320085,
+      20.9826259
+     ],
+     [
+      105.7319551,
+      20.982611
+     ],
+     [
+      105.7319486,
+      20.9825839
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/rear-wall",
+    "buildingId": "lp-row-04",
+    "role": "rear-wall",
+    "label": "Main rear wall",
+    "kind": "vertical",
+    "method": "C",
+    "status": "draft",
+    "statusReason": "method C: unobserved / footprint+module estimate; scheduled for reshoot",
+    "minY": 0,
+    "maxY": 11.72,
+    "heightM": 11.72,
+    "normal": [
+     -0.3097,
+     0,
+     -0.9508
+    ],
+    "evidenceCaptures": "6878686365543355",
+    "occluders": ""
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319472,
+      20.9826304
+     ],
+     [
+      105.7320145,
+      20.982651
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/east-wall",
+    "buildingId": "lp-row-04",
+    "role": "east-wall",
+    "label": "Main east wall (toward neighbour)",
+    "kind": "vertical",
+    "method": "C",
+    "status": "draft",
+    "statusReason": "method C: unobserved / footprint+module estimate; scheduled for reshoot",
+    "minY": 0,
+    "maxY": 11.72,
+    "heightM": 11.72,
+    "normal": [
+     1,
+     0,
+     0
+    ],
+    "evidenceCaptures": "6878686365543355",
+    "occluders": ""
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7320145,
+      20.982651
+     ],
+     [
+      105.7320145,
+      20.9826067
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "surfaceId": "lp-row-04/veranda-wing",
+    "buildingId": "lp-row-04",
+    "role": "veranda-wing",
+    "label": "Veranda wing roof and walls",
+    "kind": "sloped",
+    "method": "C",
+    "status": "draft",
+    "statusReason": "method C: unobserved / footprint+module estimate; scheduled for reshoot",
+    "minY": 7.78,
+    "maxY": 9.78,
+    "heightM": 2,
+    "normal": [
+     0.6983,
+     -0.7158,
+     0
+    ],
+    "evidenceCaptures": "6878686365543355",
+    "occluders": "bougainvillea-tree,grille-bars"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7320299,
+      20.9825455
+     ],
+     [
+      105.7320299,
+      20.9826011
+     ],
+     [
+      105.7320102,
+      20.9826011
+     ],
+     [
+      105.7320102,
+      20.9825455
+     ],
+     [
+      105.7320299,
+      20.9825455
+     ]
+    ]
+   }
+  }
+ ]
+}

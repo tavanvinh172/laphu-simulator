@@ -1,0 +1,562 @@
+{
+ "type": "FeatureCollection",
+ "name": "checkpoints.geojson",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "note": "24 Mapillary capture positions (SfM); build role=10, verification role=14"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "337419198931532",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:14.646Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house gate close-up, piers, awning underside, interior",
+    "target": "red",
+    "occluders": "overhead-wires,interior-motorbike,gate-bars,person-foreground,bougainvillea-tree",
+    "privacyBlurObserved": true,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73196333781,
+     20.982524314614
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "358673096644114",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:15.397Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house front grille close-up above framed panel",
+    "target": "red",
+    "occluders": "grille-bars,awning-shadow",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73194594897,
+     20.98255054914
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "881304290241660",
+    "role": "build",
+    "captured": "2023-11-15T11:22:16.106Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house west end of grille + framed panel close-up",
+    "target": "red",
+    "occluders": "overhead-wires,bougainvillea-tree",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319345536,
+     20.982579549191
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "1063484284806251",
+    "role": "build",
+    "captured": "2023-11-15T11:22:16.773Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house west side wall + lattice from alley",
+    "target": "red",
+    "occluders": "overhead-wires,bougainvillea-tree,flags",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73192443707,
+     20.982606181191
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "372664001878393",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:17.649Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row shutter house + street perspective",
+    "target": "row-neighbour-west",
+    "occluders": "overhead-wires,parked-bicycle,parked-car,flags,wall-mural,temple-roof",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73190598332,
+     20.982629983321
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "1008501783782887",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:18.483Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row front perspective along street",
+    "target": "row-neighbour-west",
+    "occluders": "overhead-wires,parked-bicycle",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73187956357,
+     20.982641249866
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "1578290136275277",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:19.276Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row grey shutters + ornate white house",
+    "target": "row-neighbour-west",
+    "occluders": "parked-bicycle,interior-motorbike",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73184829118,
+     20.982643353741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "375805434890582",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:20.026Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row ornate white house close-up (medallion + window)",
+    "target": "row-neighbour-west",
+    "occluders": "window-reflection",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73181849456,
+     20.982641244312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "925689798974587",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:50.807Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row white house + grey roller-shutter neighbour with motorbikes",
+    "target": "row-neighbour-west",
+    "occluders": "interior-motorbike,parked-bicycle,parked-car",
+    "privacyBlurObserved": true,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73177109784,
+     20.982636221956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "362177889560712",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:51.391Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row ornate white house close with dark-marble neighbour",
+    "target": "row-neighbour-west",
+    "occluders": "window-reflection",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73180081111,
+     20.982638530354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "773610431448793",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:52.017Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row ornate white house close (row neighbour context)",
+    "target": "row-neighbour-west",
+    "occluders": "window-reflection,shutter",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73182878638,
+     20.982639310422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "1096607824673692",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:52.809Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row white house close + street perspective",
+    "target": "row-neighbour-west",
+    "occluders": "overhead-wires,parked-bicycle,parked-car,flags,wall-mural",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73185810671,
+     20.982638971281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "200344136454032",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:53.810Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "west-row white house oblique + street perspective",
+    "target": "row-neighbour-west",
+    "occluders": "overhead-wires,parked-bicycle,parked-car,flags,wall-mural",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73188733715,
+     20.982631752074
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "6878686365543355",
+    "role": "build",
+    "captured": "2023-11-15T11:22:54.853Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house west side wall from alley, oblique",
+    "target": "red",
+    "occluders": "overhead-wires,bougainvillea-tree",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73190961722,
+     20.982607560335
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "308046602061256",
+    "role": "build",
+    "captured": "2023-11-15T11:22:55.687Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house front-right upper grille + framed panels",
+    "target": "red",
+    "occluders": "overhead-wires,bougainvillea-tree,hanging-lantern",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73192138953,
+     20.982578204705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "7026511420742354",
+    "role": "build",
+    "captured": "2023-11-15T11:22:56.354Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house gate + piers + awning underside close-up",
+    "target": "red",
+    "occluders": "gate-bars,awning-shadow,interior-motorbike,overhead-wires",
+    "privacyBlurObserved": true,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73193217985,
+     20.98255296602
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "899341835241466",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:57.063Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house gate, left piers, awning underside and grille",
+    "target": "red",
+    "occluders": "overhead-wires,parked-truck,interior-motorbike,gate-bars",
+    "privacyBlurObserved": true,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319485582,
+     20.982529120948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "347087154635886",
+    "role": "build",
+    "captured": "2023-11-15T11:22:57.814Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house front-left oblique close, gate + upper grille",
+    "target": "red",
+    "occluders": "overhead-wires,hanging-lantern,bougainvillea-tree,street-sign-pole,bucket",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73196698293,
+     20.982506200266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "249848458097020",
+    "role": "verification",
+    "captured": "2023-11-15T11:22:58.523Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house front elevation from street",
+    "target": "red",
+    "occluders": "overhead-wires,bougainvillea-tree",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.7319795237,
+     20.982481554416
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "1041426900431907",
+    "role": "build",
+    "captured": "2023-11-15T11:22:59.191Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house front from WSW with west neighbour",
+    "target": "red",
+    "occluders": "overhead-wires,hanging-lantern,flags,bougainvillea-tree,street-sign-pole,person-foreground",
+    "privacyBlurObserved": true,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73198627376,
+     20.982453481164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "1410822449858628",
+    "role": "build",
+    "captured": "2023-11-15T11:22:59.775Z",
+    "sequence": "JKfyb2IUjg1lun4RCW6i0o",
+    "sequenceGroup": "seq-01",
+    "scene": "red-house front from street with right wall and notice board",
+    "target": "red",
+    "occluders": "overhead-wires,hanging-lantern,flags,bougainvillea-tree,street-sign-pole",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73198812007,
+     20.982425343027
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "361895486201905",
+    "role": "verification",
+    "captured": "2023-11-15T11:26:42.163Z",
+    "sequence": "hrOXaL9EF6Wz8f1SwRD2yH",
+    "sequenceGroup": "seq-02",
+    "scene": "red-house front elevation wide with east neighbour (pink house) context",
+    "target": "red",
+    "occluders": "overhead-wires,bougainvillea-tree,person-foreground",
+    "privacyBlurObserved": true,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73199926485,
+     20.982442926064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "1032166334733908",
+    "role": "build",
+    "captured": "2023-11-15T11:26:43.039Z",
+    "sequence": "hrOXaL9EF6Wz8f1SwRD2yH",
+    "sequenceGroup": "seq-02",
+    "scene": "red-house front + west neighbour, street level",
+    "target": "red",
+    "occluders": "overhead-wires,hanging-lantern,flags,bougainvillea-tree,street-sign-pole,person-foreground",
+    "privacyBlurObserved": true,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73199913087,
+     20.982471252942
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "captureId": "3634175706844496",
+    "role": "build",
+    "captured": "2023-11-15T11:26:43.957Z",
+    "sequence": "hrOXaL9EF6Wz8f1SwRD2yH",
+    "sequenceGroup": "seq-02",
+    "scene": "red-house front elevation from street",
+    "target": "red",
+    "occluders": "overhead-wires,hanging-lantern,bougainvillea-tree,flags",
+    "privacyBlurObserved": false,
+    "license": "CC BY-SA 4.0 (Mapillary)",
+    "attribution": "© bemaps2_hn / Mapillary, CC BY-SA 4.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.73198761169,
+     20.982496395074
+    ]
+   }
+  }
+ ]
+}

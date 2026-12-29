@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "name": "entrances.geojson",
+ "metadata": {
+  "crs": "EPSG:4326"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "buildingId": "lp-row-04",
+    "surfaceId": "lp-row-04/entrance-gate",
+    "type": "pedestrian gate",
+    "widthM": 3.0833,
+    "heightM": 2.759,
+    "method": "A",
+    "status": "needs-review",
+    "statusReason": "gate width from triangulated pier-ground track; leaf fold/setback estimated",
+    "trackLeft": "left_pier_ground",
+    "trackRight": "right_pier_ground"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.7319546,
+      20.982548
+     ],
+     [
+      105.7319681,
+      20.9825424
+     ],
+     [
+      105.7319817,
+      20.9825367
+     ]
+    ]
+   }
+  }
+ ]
+}

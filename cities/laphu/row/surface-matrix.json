@@ -1,0 +1,8511 @@
+{
+ "schemaVersion": 1,
+ "note": "surface row midpoints/normals in La Phu local metres (x east, z south); camera positions from Mapillary SfM candidates.json; occluder flags come from images.json visual audit",
+ "rows": [
+  {
+   "surfaceId": "lp-row-04/entrance-gate",
+   "buildingId": "lp-row-04",
+   "role": "entrance-gate",
+   "midpointLocal": [
+    48.68,
+    71.7
+   ],
+   "outwardNormal": [
+    -0.4051,
+    0.9143
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 2.06,
+     "angleToNormalDeg": 10,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 2.48,
+     "angleToNormalDeg": 87.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 5.39,
+     "angleToNormalDeg": 115.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 8.4,
+     "angleToNormalDeg": 123.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 11.65,
+     "angleToNormalDeg": 122.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 14.3,
+     "angleToNormalDeg": 116,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 16.74,
+     "angleToNormalDeg": 108,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 19.02,
+     "angleToNormalDeg": 101.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 22.97,
+     "angleToNormalDeg": 93,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 20.39,
+     "angleToNormalDeg": 97.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 18.03,
+     "angleToNormalDeg": 102.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 15.65,
+     "angleToNormalDeg": 109.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 12.97,
+     "angleToNormalDeg": 115.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 9.44,
+     "angleToNormalDeg": 115.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 6.27,
+     "angleToNormalDeg": 105.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 3.91,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 2.51,
+     "angleToNormalDeg": 30.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 4.01,
+     "angleToNormalDeg": 22.2,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 6.84,
+     "angleToNormalDeg": 33.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 10.02,
+     "angleToNormalDeg": 34.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 13.13,
+     "angleToNormalDeg": 33,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 11.47,
+     "angleToNormalDeg": 40.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 8.51,
+     "angleToNormalDeg": 46.2,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 5.48,
+     "angleToNormalDeg": 45.6,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/pier-left",
+   "buildingId": "lp-row-04",
+   "role": "pier-left",
+   "midpointLocal": [
+    47.55,
+    71.2
+   ],
+   "outwardNormal": [
+    -0.405,
+    0.9143
+   ],
+   "status": "accepted",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 2.58,
+     "angleToNormalDeg": 38.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 1.24,
+     "angleToNormalDeg": 84.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 4.31,
+     "angleToNormalDeg": 123,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 7.4,
+     "angleToNormalDeg": 128.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 10.63,
+     "angleToNormalDeg": 126,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 13.2,
+     "angleToNormalDeg": 118.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 15.57,
+     "angleToNormalDeg": 109.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 17.81,
+     "angleToNormalDeg": 102,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 21.74,
+     "angleToNormalDeg": 93.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 19.17,
+     "angleToNormalDeg": 98,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 16.82,
+     "angleToNormalDeg": 103.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 14.49,
+     "angleToNormalDeg": 110.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 11.87,
+     "angleToNormalDeg": 118.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 8.34,
+     "angleToNormalDeg": 119.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 5.09,
+     "angleToNormalDeg": 109,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 2.69,
+     "angleToNormalDeg": 80.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 2.17,
+     "angleToNormalDeg": 0.8,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 4.62,
+     "angleToNormalDeg": 36.6,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 7.6,
+     "angleToNormalDeg": 41.6,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 10.77,
+     "angleToNormalDeg": 40.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 13.84,
+     "angleToNormalDeg": 37.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 12.31,
+     "angleToNormalDeg": 44.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 9.44,
+     "angleToNormalDeg": 51.3,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 6.42,
+     "angleToNormalDeg": 53.3,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/pier-right",
+   "buildingId": "lp-row-04",
+   "role": "pier-right",
+   "midpointLocal": [
+    49.94,
+    72.26
+   ],
+   "outwardNormal": [
+    -0.405,
+    0.9143
+   ],
+   "status": "accepted",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 2.27,
+     "angleToNormalDeg": 26.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 3.86,
+     "angleToNormalDeg": 88.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 6.66,
+     "angleToNormalDeg": 110.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 9.59,
+     "angleToNormalDeg": 118.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 12.84,
+     "angleToNormalDeg": 119.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 15.55,
+     "angleToNormalDeg": 113.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 18.06,
+     "angleToNormalDeg": 106.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 20.38,
+     "angleToNormalDeg": 100.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 24.35,
+     "angleToNormalDeg": 92.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 21.77,
+     "angleToNormalDeg": 97.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 19.38,
+     "angleToNormalDeg": 101.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 16.97,
+     "angleToNormalDeg": 107.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 14.23,
+     "angleToNormalDeg": 113.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 10.7,
+     "angleToNormalDeg": 112.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 7.61,
+     "angleToNormalDeg": 102.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 5.29,
+     "angleToNormalDeg": 85.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 3.42,
+     "angleToNormalDeg": 50.7,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 3.71,
+     "angleToNormalDeg": 2.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 6.18,
+     "angleToNormalDeg": 23.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 9.3,
+     "angleToNormalDeg": 27.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 12.42,
+     "angleToNormalDeg": 27.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 10.63,
+     "angleToNormalDeg": 34.6,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 7.58,
+     "angleToNormalDeg": 38.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 4.59,
+     "angleToNormalDeg": 33.4,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/front-wall",
+   "buildingId": "lp-row-04",
+   "role": "front-wall",
+   "midpointLocal": [
+    51.89,
+    71.88
+   ],
+   "outwardNormal": [
+    0.3095,
+    0.9509
+   ],
+   "status": "accepted",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 4.13,
+     "angleToNormalDeg": 81.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 5.62,
+     "angleToNormalDeg": 119.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 7.95,
+     "angleToNormalDeg": 140.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 10.61,
+     "angleToNormalDeg": 151,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 13.82,
+     "angleToNormalDeg": 153.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 16.67,
+     "angleToNormalDeg": 149.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 19.35,
+     "angleToNormalDeg": 144,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 21.81,
+     "angleToNormalDeg": 138.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 25.95,
+     "angleToNormalDeg": 132.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 23.27,
+     "angleToNormalDeg": 135.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 20.79,
+     "angleToNormalDeg": 139.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 18.24,
+     "angleToNormalDeg": 144.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 15.36,
+     "angleToNormalDeg": 149,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 11.87,
+     "angleToNormalDeg": 146.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 9.07,
+     "angleToNormalDeg": 135.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 7.08,
+     "angleToNormalDeg": 119,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 5.4,
+     "angleToNormalDeg": 94.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 5.07,
+     "angleToNormalDeg": 59,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 6.87,
+     "angleToNormalDeg": 35.2,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 9.75,
+     "angleToNormalDeg": 25.8,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 12.83,
+     "angleToNormalDeg": 23.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 10.83,
+     "angleToNormalDeg": 17.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 7.7,
+     "angleToNormalDeg": 17.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 5.05,
+     "angleToNormalDeg": 31.6,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/front-grille",
+   "buildingId": "lp-row-04",
+   "role": "front-grille",
+   "midpointLocal": [
+    51.22,
+    72.1
+   ],
+   "outwardNormal": [
+    0.3095,
+    0.9509
+   ],
+   "status": "accepted",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 3.44,
+     "angleToNormalDeg": 80.2,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 5.02,
+     "angleToNormalDeg": 123,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 7.53,
+     "angleToNormalDeg": 144.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 10.29,
+     "angleToNormalDeg": 154.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 13.52,
+     "angleToNormalDeg": 156.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 16.33,
+     "angleToNormalDeg": 152,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 18.95,
+     "angleToNormalDeg": 145.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 21.36,
+     "angleToNormalDeg": 140.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 25.43,
+     "angleToNormalDeg": 133.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 22.79,
+     "angleToNormalDeg": 137,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 20.34,
+     "angleToNormalDeg": 141.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 17.84,
+     "angleToNormalDeg": 146.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 15.01,
+     "angleToNormalDeg": 151.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 11.5,
+     "angleToNormalDeg": 149.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 8.59,
+     "angleToNormalDeg": 138.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 6.47,
+     "angleToNormalDeg": 122,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 4.7,
+     "angleToNormalDeg": 94.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 4.49,
+     "angleToNormalDeg": 54.4,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 6.49,
+     "angleToNormalDeg": 30.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 9.47,
+     "angleToNormalDeg": 22,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 12.57,
+     "angleToNormalDeg": 20.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 10.64,
+     "angleToNormalDeg": 14.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 7.52,
+     "angleToNormalDeg": 12.8,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 4.72,
+     "angleToNormalDeg": 24.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/front-right-wall",
+   "buildingId": "lp-row-04",
+   "role": "front-right-wall",
+   "midpointLocal": [
+    55.31,
+    70.77
+   ],
+   "outwardNormal": [
+    0.3094,
+    0.9509
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 7.71,
+     "angleToNormalDeg": 85.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 8.94,
+     "angleToNormalDeg": 107.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 10.6,
+     "angleToNormalDeg": 125.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 12.75,
+     "angleToNormalDeg": 136.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 15.75,
+     "angleToNormalDeg": 141.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 18.73,
+     "angleToNormalDeg": 140.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 21.66,
+     "angleToNormalDeg": 136.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 24.34,
+     "angleToNormalDeg": 132.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 28.72,
+     "angleToNormalDeg": 127.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 25.91,
+     "angleToNormalDeg": 130,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 23.28,
+     "angleToNormalDeg": 132.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 20.53,
+     "angleToNormalDeg": 136.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 17.49,
+     "angleToNormalDeg": 138.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 14.18,
+     "angleToNormalDeg": 134.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 11.88,
+     "angleToNormalDeg": 122.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 10.37,
+     "angleToNormalDeg": 109.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 8.99,
+     "angleToNormalDeg": 92.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 8.36,
+     "angleToNormalDeg": 71.8,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 9.41,
+     "angleToNormalDeg": 53.4,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 11.77,
+     "angleToNormalDeg": 41.8,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 14.62,
+     "angleToNormalDeg": 36.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 12.42,
+     "angleToNormalDeg": 33.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 9.45,
+     "angleToNormalDeg": 39.2,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 7.58,
+     "angleToNormalDeg": 55.4,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/awning",
+   "buildingId": "lp-row-04",
+   "role": "awning",
+   "midpointLocal": [
+    50.05,
+    72.44
+   ],
+   "outwardNormal": [
+    -0.0926,
+    -0.0659
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 2.25,
+     "angleToNormalDeg": 87.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 4.03,
+     "angleToNormalDeg": 83.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 6.87,
+     "angleToNormalDeg": 83.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 9.79,
+     "angleToNormalDeg": 83.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 13.05,
+     "angleToNormalDeg": 83.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 15.76,
+     "angleToNormalDeg": 83.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 18.26,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 20.57,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 24.53,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 21.95,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 19.57,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 17.17,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 14.44,
+     "angleToNormalDeg": 83.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 10.9,
+     "angleToNormalDeg": 83.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 7.81,
+     "angleToNormalDeg": 83.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 5.46,
+     "angleToNormalDeg": 83.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 3.49,
+     "angleToNormalDeg": 85.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 3.59,
+     "angleToNormalDeg": 91.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 6,
+     "angleToNormalDeg": 93.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 9.11,
+     "angleToNormalDeg": 94.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 12.24,
+     "angleToNormalDeg": 94.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 10.44,
+     "angleToNormalDeg": 94.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 7.37,
+     "angleToNormalDeg": 95,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 4.4,
+     "angleToNormalDeg": 94.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/threshold",
+   "buildingId": "lp-row-04",
+   "role": "threshold",
+   "midpointLocal": [
+    48.94,
+    71.4
+   ],
+   "outwardNormal": [
+    0,
+    0
+   ],
+   "status": "accepted",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 2.42,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 2.64,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 5.35,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 8.3,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 11.56,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 14.24,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 16.74,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 19.06,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 23.07,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 20.46,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 18.06,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 15.65,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 12.92,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 9.38,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 6.29,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 4.09,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 2.9,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 4.32,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 7.1,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 10.27,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 13.38,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 11.69,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 8.7,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 5.67,
+     "angleToNormalDeg": 90,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/west-wall-base",
+   "buildingId": "lp-row-04",
+   "role": "west-wall-base",
+   "midpointLocal": [
+    47.07,
+    68.69
+   ],
+   "outwardNormal": [
+    -0.9966,
+    0.0829
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 5.13,
+     "angleToNormalDeg": 97.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 2.22,
+     "angleToNormalDeg": 67,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 2.18,
+     "angleToNormalDeg": 35.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 5,
+     "angleToNormalDeg": 58.8,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 8.26,
+     "angleToNormalDeg": 58.8,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 10.98,
+     "angleToNormalDeg": 51,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 13.58,
+     "angleToNormalDeg": 41.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 16.04,
+     "angleToNormalDeg": 34.4,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 20.27,
+     "angleToNormalDeg": 26.1,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 17.53,
+     "angleToNormalDeg": 30.5,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 15.01,
+     "angleToNormalDeg": 35.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 12.47,
+     "angleToNormalDeg": 42.8,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 9.66,
+     "angleToNormalDeg": 50.1,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 6.14,
+     "angleToNormalDeg": 47.9,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 3.38,
+     "angleToNormalDeg": 21,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 2.81,
+     "angleToNormalDeg": 36.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 4.5,
+     "angleToNormalDeg": 79.8,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 7.18,
+     "angleToNormalDeg": 97.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 10.14,
+     "angleToNormalDeg": 101.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 13.32,
+     "angleToNormalDeg": 100.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 16.39,
+     "angleToNormalDeg": 98.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 14.83,
+     "angleToNormalDeg": 104.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 11.92,
+     "angleToNormalDeg": 109.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 8.88,
+     "angleToNormalDeg": 109.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/west-wall-upper",
+   "buildingId": "lp-row-04",
+   "role": "west-wall-upper",
+   "midpointLocal": [
+    46.74,
+    64.71
+   ],
+   "outwardNormal": [
+    -0.9966,
+    0.0829
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 9.11,
+     "angleToNormalDeg": 94.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 6.11,
+     "angleToNormalDeg": 81.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 3.27,
+     "angleToNormalDeg": 57.1,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 2.61,
+     "angleToNormalDeg": 6.2,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 5.26,
+     "angleToNormalDeg": 35.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 8.27,
+     "angleToNormalDeg": 33.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 11.32,
+     "angleToNormalDeg": 26.5,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 14.18,
+     "angleToNormalDeg": 20.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 18.85,
+     "angleToNormalDeg": 15.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 15.88,
+     "angleToNormalDeg": 18,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 13.09,
+     "angleToNormalDeg": 21.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 10.19,
+     "angleToNormalDeg": 26,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 7.08,
+     "angleToNormalDeg": 28.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 4.15,
+     "angleToNormalDeg": 7.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 4.21,
+     "angleToNormalDeg": 41.4,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 6.1,
+     "angleToNormalDeg": 68.1,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 8.47,
+     "angleToNormalDeg": 84.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 11.15,
+     "angleToNormalDeg": 94.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 14.09,
+     "angleToNormalDeg": 98.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 17.26,
+     "angleToNormalDeg": 98,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 20.36,
+     "angleToNormalDeg": 96.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 18.73,
+     "angleToNormalDeg": 101.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 15.75,
+     "angleToNormalDeg": 104.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 12.72,
+     "angleToNormalDeg": 103.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/upper-arches",
+   "buildingId": "lp-row-04",
+   "role": "upper-arches",
+   "midpointLocal": [
+    49.69,
+    65.87
+   ],
+   "outwardNormal": [
+    -0.3095,
+    -0.9509
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 7.97,
+     "angleToNormalDeg": 151.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 5.94,
+     "angleToNormalDeg": 128,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 4.82,
+     "angleToNormalDeg": 92.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 5.69,
+     "angleToNormalDeg": 59.5,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 8.41,
+     "angleToNormalDeg": 44.6,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 11.43,
+     "angleToNormalDeg": 45.4,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 14.49,
+     "angleToNormalDeg": 50.3,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 17.34,
+     "angleToNormalDeg": 54.8,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 21.98,
+     "angleToNormalDeg": 60,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 19.03,
+     "angleToNormalDeg": 57.3,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 16.26,
+     "angleToNormalDeg": 54.4,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 13.36,
+     "angleToNormalDeg": 50.7,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 10.25,
+     "angleToNormalDeg": 48.6,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 7.23,
+     "angleToNormalDeg": 61,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 6.16,
+     "angleToNormalDeg": 89.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 6.65,
+     "angleToNormalDeg": 116.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 7.91,
+     "angleToNormalDeg": 139.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 9.91,
+     "angleToNormalDeg": 155.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 12.57,
+     "angleToNormalDeg": 162.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 15.69,
+     "angleToNormalDeg": 165.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 18.82,
+     "angleToNormalDeg": 165.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 16.99,
+     "angleToNormalDeg": 169.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 13.89,
+     "angleToNormalDeg": 171.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 10.97,
+     "angleToNormalDeg": 167.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/upper-veranda-recess",
+   "buildingId": "lp-row-04",
+   "role": "upper-veranda-recess",
+   "midpointLocal": [
+    55.68,
+    70.35
+   ],
+   "outwardNormal": [
+    -0.0357,
+    0.9994
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 8.22,
+     "angleToNormalDeg": 63.9,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 9.33,
+     "angleToNormalDeg": 85.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 10.85,
+     "angleToNormalDeg": 102.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 12.89,
+     "angleToNormalDeg": 114.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 15.84,
+     "angleToNormalDeg": 119.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 18.84,
+     "angleToNormalDeg": 118.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 21.81,
+     "angleToNormalDeg": 114.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 24.52,
+     "angleToNormalDeg": 111,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 28.94,
+     "angleToNormalDeg": 106.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 26.11,
+     "angleToNormalDeg": 108.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 23.45,
+     "angleToNormalDeg": 111.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 20.68,
+     "angleToNormalDeg": 114.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 17.61,
+     "angleToNormalDeg": 117,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 14.35,
+     "angleToNormalDeg": 112.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 12.15,
+     "angleToNormalDeg": 100.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 10.75,
+     "angleToNormalDeg": 87,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 9.47,
+     "angleToNormalDeg": 70.6,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 8.91,
+     "angleToNormalDeg": 51,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 9.97,
+     "angleToNormalDeg": 33.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 12.31,
+     "angleToNormalDeg": 22.6,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 15.13,
+     "angleToNormalDeg": 16.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 12.92,
+     "angleToNormalDeg": 14.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 9.97,
+     "angleToNormalDeg": 20.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 8.14,
+     "angleToNormalDeg": 35.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/veranda-column",
+   "buildingId": "lp-row-04",
+   "role": "veranda-column",
+   "midpointLocal": [
+    53.89,
+    71.24
+   ],
+   "outwardNormal": [
+    -0.0356,
+    0.9994
+   ],
+   "status": "needs-review",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 6.22,
+     "angleToNormalDeg": 64.6,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 7.53,
+     "angleToNormalDeg": 91.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 9.43,
+     "angleToNormalDeg": 110.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 11.78,
+     "angleToNormalDeg": 122,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 14.88,
+     "angleToNormalDeg": 126.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 17.82,
+     "angleToNormalDeg": 124,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 20.66,
+     "angleToNormalDeg": 119.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 23.26,
+     "angleToNormalDeg": 114.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 27.55,
+     "angleToNormalDeg": 109.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 24.79,
+     "angleToNormalDeg": 112.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 22.21,
+     "angleToNormalDeg": 115.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 19.54,
+     "angleToNormalDeg": 119.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 16.55,
+     "angleToNormalDeg": 122.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 13.16,
+     "angleToNormalDeg": 118.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 10.66,
+     "angleToNormalDeg": 107.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 8.97,
+     "angleToNormalDeg": 92.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 7.5,
+     "angleToNormalDeg": 73,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 6.96,
+     "angleToNormalDeg": 47.9,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 8.25,
+     "angleToNormalDeg": 27.2,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 10.83,
+     "angleToNormalDeg": 15.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 13.78,
+     "angleToNormalDeg": 11.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 11.64,
+     "angleToNormalDeg": 7.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 8.58,
+     "angleToNormalDeg": 11.4,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 6.4,
+     "angleToNormalDeg": 27.8,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-04/gable",
+   "buildingId": "lp-row-04",
+   "role": "gable",
+   "midpointLocal": [
+    55.6,
+    71.3
+   ],
+   "outwardNormal": [
+    -0.0357,
+    0.9994
+   ],
+   "status": "accepted",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 7.79,
+     "angleToNormalDeg": 70,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 9.24,
+     "angleToNormalDeg": 91.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 11.05,
+     "angleToNormalDeg": 107.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 13.26,
+     "angleToNormalDeg": 118.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 16.29,
+     "angleToNormalDeg": 122.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 19.26,
+     "angleToNormalDeg": 121.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 22.17,
+     "angleToNormalDeg": 117,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 24.82,
+     "angleToNormalDeg": 113.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 29.17,
+     "angleToNormalDeg": 108,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 26.38,
+     "angleToNormalDeg": 110.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 23.77,
+     "angleToNormalDeg": 113.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 21.04,
+     "angleToNormalDeg": 117.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 18.02,
+     "angleToNormalDeg": 119.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 14.68,
+     "angleToNormalDeg": 115.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 12.3,
+     "angleToNormalDeg": 104.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 10.68,
+     "angleToNormalDeg": 92.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 9.15,
+     "angleToNormalDeg": 76.2,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 8.3,
+     "angleToNormalDeg": 55.9,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 9.16,
+     "angleToNormalDeg": 36.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 11.41,
+     "angleToNormalDeg": 24.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 14.21,
+     "angleToNormalDeg": 17.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 11.99,
+     "angleToNormalDeg": 15.9,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 9.07,
+     "angleToNormalDeg": 22,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 7.36,
+     "angleToNormalDeg": 39.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-01/front",
+   "buildingId": "lp-row-01",
+   "role": "street-front",
+   "midpointLocal": [
+    13.95,
+    68.98
+   ],
+   "outwardNormal": [
+    -0.057,
+    -0.9984
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 34.55,
+     "angleToNormalDeg": 101.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 32.47,
+     "angleToNormalDeg": 96.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 31.27,
+     "angleToNormalDeg": 90.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 30.49,
+     "angleToNormalDeg": 85.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 29.12,
+     "angleToNormalDeg": 79.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 26.81,
+     "angleToNormalDeg": 75.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 23.82,
+     "angleToNormalDeg": 72.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 20.86,
+     "angleToNormalDeg": 70.1,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 16.17,
+     "angleToNormalDeg": 65,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 19.05,
+     "angleToNormalDeg": 68.7,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 21.77,
+     "angleToNormalDeg": 71.7,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 24.62,
+     "angleToNormalDeg": 74.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 27.29,
+     "angleToNormalDeg": 78,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 28.99,
+     "angleToNormalDeg": 84.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 29.9,
+     "angleToNormalDeg": 90.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 31.03,
+     "angleToNormalDeg": 96.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 32.96,
+     "angleToNormalDeg": 100.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 35.26,
+     "angleToNormalDeg": 104.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 37.14,
+     "angleToNormalDeg": 108,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 38.7,
+     "angleToNormalDeg": 112.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 40.01,
+     "angleToNormalDeg": 116.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 40.37,
+     "angleToNormalDeg": 113.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 39.4,
+     "angleToNormalDeg": 108.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 37.57,
+     "angleToNormalDeg": 105.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-02/front",
+   "buildingId": "lp-row-02",
+   "role": "street-front",
+   "midpointLocal": [
+    20.59,
+    68.6
+   ],
+   "outwardNormal": [
+    -0.0574,
+    -0.9983
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 28.06,
+     "angleToNormalDeg": 103.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 25.87,
+     "angleToNormalDeg": 98.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 24.62,
+     "angleToNormalDeg": 90.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 23.87,
+     "angleToNormalDeg": 83.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 22.61,
+     "angleToNormalDeg": 76.3,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 20.44,
+     "angleToNormalDeg": 70.7,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 17.59,
+     "angleToNormalDeg": 66,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 14.78,
+     "angleToNormalDeg": 61.3,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 10.53,
+     "angleToNormalDeg": 49.5,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 13.08,
+     "angleToNormalDeg": 58.1,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 15.59,
+     "angleToNormalDeg": 64,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 18.3,
+     "angleToNormalDeg": 68.8,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 20.83,
+     "angleToNormalDeg": 74.3,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 22.38,
+     "angleToNormalDeg": 82.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 23.25,
+     "angleToNormalDeg": 91.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 24.43,
+     "angleToNormalDeg": 97.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 26.45,
+     "angleToNormalDeg": 103.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 28.86,
+     "angleToNormalDeg": 107.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 30.88,
+     "angleToNormalDeg": 111.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 32.64,
+     "angleToNormalDeg": 116.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 34.18,
+     "angleToNormalDeg": 121.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 34.35,
+     "angleToNormalDeg": 117.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 33.18,
+     "angleToNormalDeg": 112.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 31.2,
+     "angleToNormalDeg": 108.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-03/front",
+   "buildingId": "lp-row-03",
+   "role": "street-front",
+   "midpointLocal": [
+    25.67,
+    68.31
+   ],
+   "outwardNormal": [
+    -0.0582,
+    -0.9983
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 23.15,
+     "angleToNormalDeg": 106.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 20.85,
+     "angleToNormalDeg": 100.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 19.53,
+     "angleToNormalDeg": 91.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 18.82,
+     "angleToNormalDeg": 82.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 17.71,
+     "angleToNormalDeg": 72.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 15.73,
+     "angleToNormalDeg": 64.7,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 13.11,
+     "angleToNormalDeg": 56.9,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 10.61,
+     "angleToNormalDeg": 48,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 7.44,
+     "angleToNormalDeg": 23.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 9.17,
+     "angleToNormalDeg": 41.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 11.25,
+     "angleToNormalDeg": 52.6,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 13.68,
+     "angleToNormalDeg": 61.1,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 15.99,
+     "angleToNormalDeg": 69.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 17.35,
+     "angleToNormalDeg": 80.6,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 18.16,
+     "angleToNormalDeg": 91.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 19.4,
+     "angleToNormalDeg": 99.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 21.53,
+     "angleToNormalDeg": 106.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 24.06,
+     "angleToNormalDeg": 111.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 26.23,
+     "angleToNormalDeg": 116.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 28.19,
+     "angleToNormalDeg": 121.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 29.95,
+     "angleToNormalDeg": 126.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 29.93,
+     "angleToNormalDeg": 122.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 28.55,
+     "angleToNormalDeg": 116.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 26.43,
+     "angleToNormalDeg": 112.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-05/front",
+   "buildingId": "lp-row-05",
+   "role": "street-front",
+   "midpointLocal": [
+    32.96,
+    67.89
+   ],
+   "outwardNormal": [
+    -0.057,
+    -0.9984
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 16.29,
+     "angleToNormalDeg": 114.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 13.72,
+     "angleToNormalDeg": 105.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 12.23,
+     "angleToNormalDeg": 91.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 11.63,
+     "angleToNormalDeg": 77,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 10.97,
+     "angleToNormalDeg": 60.8,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 9.65,
+     "angleToNormalDeg": 45.7,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 8.06,
+     "angleToNormalDeg": 27.1,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 7.13,
+     "angleToNormalDeg": 4.5,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 8.13,
+     "angleToNormalDeg": 32.7,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 7.03,
+     "angleToNormalDeg": 10.5,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 7.03,
+     "angleToNormalDeg": 13.3,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 8.1,
+     "angleToNormalDeg": 35.2,
+     "frontFacing": true,
+     "visibility": "direct",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 9.52,
+     "angleToNormalDeg": 53.6,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 10.21,
+     "angleToNormalDeg": 73.8,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 10.86,
+     "angleToNormalDeg": 92.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 12.27,
+     "angleToNormalDeg": 105.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 14.66,
+     "angleToNormalDeg": 114.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 17.45,
+     "angleToNormalDeg": 119.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 19.92,
+     "angleToNormalDeg": 125.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 22.27,
+     "angleToNormalDeg": 131.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 24.46,
+     "angleToNormalDeg": 136.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 24.06,
+     "angleToNormalDeg": 131.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 22.26,
+     "angleToNormalDeg": 125,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 19.85,
+     "angleToNormalDeg": 119.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-06/front",
+   "buildingId": "lp-row-06",
+   "role": "street-front",
+   "midpointLocal": [
+    65.04,
+    75.81
+   ],
+   "outwardNormal": [
+    -0.0578,
+    -0.9983
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 16.99,
+     "angleToNormalDeg": 79.6,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 19.33,
+     "angleToNormalDeg": 71.7,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 21.48,
+     "angleToNormalDeg": 64.2,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 23.71,
+     "angleToNormalDeg": 58.6,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 26.67,
+     "angleToNormalDeg": 55.5,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 29.67,
+     "angleToNormalDeg": 56.2,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 32.62,
+     "angleToNormalDeg": 58.7,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 35.29,
+     "angleToNormalDeg": 61.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 39.6,
+     "angleToNormalDeg": 65.2,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 36.84,
+     "angleToNormalDeg": 63.1,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 34.23,
+     "angleToNormalDeg": 61,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 31.49,
+     "angleToNormalDeg": 58.7,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 28.44,
+     "angleToNormalDeg": 57.2,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 25.14,
+     "angleToNormalDeg": 59.9,
+     "frontFacing": true,
+     "visibility": "oblique",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 22.7,
+     "angleToNormalDeg": 65.9,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 20.78,
+     "angleToNormalDeg": 72,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 18.59,
+     "angleToNormalDeg": 78.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 16.48,
+     "angleToNormalDeg": 86.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 15.41,
+     "angleToNormalDeg": 96.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 15.57,
+     "angleToNormalDeg": 108.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 16.8,
+     "angleToNormalDeg": 118.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 14.83,
+     "angleToNormalDeg": 114.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 13.67,
+     "angleToNormalDeg": 102.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 14.37,
+     "angleToNormalDeg": 90.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-07/front",
+   "buildingId": "lp-row-07",
+   "role": "street-front",
+   "midpointLocal": [
+    79.9,
+    63.12
+   ],
+   "outwardNormal": [
+    0.2164,
+    0.9763
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 33.44,
+     "angleToNormalDeg": 84.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 34.4,
+     "angleToNormalDeg": 89.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 35,
+     "angleToNormalDeg": 95.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 35.8,
+     "angleToNormalDeg": 100.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 37.7,
+     "angleToNormalDeg": 104.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 40.5,
+     "angleToNormalDeg": 105.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 43.76,
+     "angleToNormalDeg": 105.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 46.84,
+     "angleToNormalDeg": 105.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 51.74,
+     "angleToNormalDeg": 104.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 48.66,
+     "angleToNormalDeg": 104.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 45.76,
+     "angleToNormalDeg": 105.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 42.71,
+     "angleToNormalDeg": 105.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 39.64,
+     "angleToNormalDeg": 104.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 37.34,
+     "angleToNormalDeg": 100.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 36.37,
+     "angleToNormalDeg": 95.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 35.74,
+     "angleToNormalDeg": 90.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 34.75,
+     "angleToNormalDeg": 85.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 33.77,
+     "angleToNormalDeg": 80.6,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 33.72,
+     "angleToNormalDeg": 75.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 34.64,
+     "angleToNormalDeg": 70.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 36.24,
+     "angleToNormalDeg": 66,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 34.16,
+     "angleToNormalDeg": 67.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 32.48,
+     "angleToNormalDeg": 72,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 32.24,
+     "angleToNormalDeg": 77.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-08/front",
+   "buildingId": "lp-row-08",
+   "role": "street-front",
+   "midpointLocal": [
+    80.05,
+    69.03
+   ],
+   "outwardNormal": [
+    0.2387,
+    0.9711
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 32.21,
+     "angleToNormalDeg": 95.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 33.73,
+     "angleToNormalDeg": 100.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 34.89,
+     "angleToNormalDeg": 106.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 36.19,
+     "angleToNormalDeg": 110.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 38.48,
+     "angleToNormalDeg": 114.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 41.41,
+     "angleToNormalDeg": 115.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 44.65,
+     "angleToNormalDeg": 114.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 47.65,
+     "angleToNormalDeg": 113.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 52.43,
+     "angleToNormalDeg": 112.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 49.42,
+     "angleToNormalDeg": 113.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 46.56,
+     "angleToNormalDeg": 113.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 43.55,
+     "angleToNormalDeg": 114.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 40.42,
+     "angleToNormalDeg": 114.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 37.73,
+     "angleToNormalDeg": 110.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 36.25,
+     "angleToNormalDeg": 105.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 35.14,
+     "angleToNormalDeg": 101.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 33.67,
+     "angleToNormalDeg": 96.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 32.19,
+     "angleToNormalDeg": 91.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 31.62,
+     "angleToNormalDeg": 86.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 32.03,
+     "angleToNormalDeg": 80.8,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 33.2,
+     "angleToNormalDeg": 75.7,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 31.29,
+     "angleToNormalDeg": 77.9,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 30.06,
+     "angleToNormalDeg": 83.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 30.36,
+     "angleToNormalDeg": 89,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-09/front",
+   "buildingId": "lp-row-09",
+   "role": "street-front",
+   "midpointLocal": [
+    86.38,
+    75.82
+   ],
+   "outwardNormal": [
+    0,
+    -1
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 38.26,
+     "angleToNormalDeg": 86.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 40.32,
+     "angleToNormalDeg": 82.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 42,
+     "angleToNormalDeg": 78.7,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 43.7,
+     "angleToNormalDeg": 75.2,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 46.27,
+     "angleToNormalDeg": 72.6,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 49.27,
+     "angleToNormalDeg": 72.2,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 52.44,
+     "angleToNormalDeg": 73,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 55.35,
+     "angleToNormalDeg": 74.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 59.97,
+     "angleToNormalDeg": 76,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 57.04,
+     "angleToNormalDeg": 75,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 54.26,
+     "angleToNormalDeg": 74.1,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 51.32,
+     "angleToNormalDeg": 73.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 48.18,
+     "angleToNormalDeg": 73.1,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 45.23,
+     "angleToNormalDeg": 75.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 43.32,
+     "angleToNormalDeg": 79.3,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 41.78,
+     "angleToNormalDeg": 82.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 39.83,
+     "angleToNormalDeg": 86.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 37.82,
+     "angleToNormalDeg": 89.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 36.61,
+     "angleToNormalDeg": 94.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 36.27,
+     "angleToNormalDeg": 99.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 36.7,
+     "angleToNormalDeg": 103.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 35.15,
+     "angleToNormalDeg": 101.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 34.68,
+     "angleToNormalDeg": 96.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 35.69,
+     "angleToNormalDeg": 91.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-10/front",
+   "buildingId": "lp-row-10",
+   "role": "street-front",
+   "midpointLocal": [
+    91.06,
+    62.28
+   ],
+   "outwardNormal": [
+    0.2494,
+    0.9684
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 44.37,
+     "angleToNormalDeg": 89.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 45.49,
+     "angleToNormalDeg": 93.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 46.18,
+     "angleToNormalDeg": 97.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 46.99,
+     "angleToNormalDeg": 101.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 48.84,
+     "angleToNormalDeg": 104.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 51.61,
+     "angleToNormalDeg": 106.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 54.87,
+     "angleToNormalDeg": 106.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 57.96,
+     "angleToNormalDeg": 105.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 62.88,
+     "angleToNormalDeg": 105.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 59.79,
+     "angleToNormalDeg": 105.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 56.89,
+     "angleToNormalDeg": 105.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 53.83,
+     "angleToNormalDeg": 105.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 50.78,
+     "angleToNormalDeg": 105,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 48.52,
+     "angleToNormalDeg": 101.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 47.55,
+     "angleToNormalDeg": 97.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 46.85,
+     "angleToNormalDeg": 94.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 45.74,
+     "angleToNormalDeg": 90.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 44.57,
+     "angleToNormalDeg": 86.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 44.26,
+     "angleToNormalDeg": 83,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 44.85,
+     "angleToNormalDeg": 79,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 46.1,
+     "angleToNormalDeg": 75.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 44.16,
+     "angleToNormalDeg": 76.9,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 42.81,
+     "angleToNormalDeg": 80.6,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 42.89,
+     "angleToNormalDeg": 84.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-11/front",
+   "buildingId": "lp-row-11",
+   "role": "street-front",
+   "midpointLocal": [
+    94.67,
+    65.94
+   ],
+   "outwardNormal": [
+    -0.0367,
+    0.9993
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 47.13,
+     "angleToNormalDeg": 78.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 48.54,
+     "angleToNormalDeg": 82.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 49.51,
+     "angleToNormalDeg": 86,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 50.56,
+     "angleToNormalDeg": 89.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 52.6,
+     "angleToNormalDeg": 92.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 55.44,
+     "angleToNormalDeg": 93.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 58.7,
+     "angleToNormalDeg": 93.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 61.77,
+     "angleToNormalDeg": 92.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 66.64,
+     "angleToNormalDeg": 91.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 63.58,
+     "angleToNormalDeg": 92.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 60.68,
+     "angleToNormalDeg": 92.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 57.64,
+     "angleToNormalDeg": 92.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 54.55,
+     "angleToNormalDeg": 92.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 52.1,
+     "angleToNormalDeg": 89.5,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 50.88,
+     "angleToNormalDeg": 85.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 49.94,
+     "angleToNormalDeg": 82.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 48.57,
+     "angleToNormalDeg": 79.3,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 47.13,
+     "angleToNormalDeg": 75.9,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 46.52,
+     "angleToNormalDeg": 72.3,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 46.79,
+     "angleToNormalDeg": 68.4,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 47.73,
+     "angleToNormalDeg": 64.8,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 45.93,
+     "angleToNormalDeg": 66.5,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 44.89,
+     "angleToNormalDeg": 70.2,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 45.29,
+     "angleToNormalDeg": 74,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-12/front",
+   "buildingId": "lp-row-12",
+   "role": "street-front",
+   "midpointLocal": [
+    97.9,
+    76.13
+   ],
+   "outwardNormal": [
+    -0.1815,
+    -0.9834
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 49.78,
+     "angleToNormalDeg": 76.7,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 51.8,
+     "angleToNormalDeg": 73.6,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 53.4,
+     "angleToNormalDeg": 70.3,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 54.98,
+     "angleToNormalDeg": 67.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 57.44,
+     "angleToNormalDeg": 65.3,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 60.42,
+     "angleToNormalDeg": 64.8,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 63.62,
+     "angleToNormalDeg": 65.3,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 66.58,
+     "angleToNormalDeg": 66.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 71.27,
+     "angleToNormalDeg": 67.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 68.3,
+     "angleToNormalDeg": 66.8,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 65.49,
+     "angleToNormalDeg": 66.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 62.52,
+     "angleToNormalDeg": 65.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 59.37,
+     "angleToNormalDeg": 65.6,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 56.52,
+     "angleToNormalDeg": 67.7,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 54.73,
+     "angleToNormalDeg": 70.7,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 53.26,
+     "angleToNormalDeg": 73.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 51.35,
+     "angleToNormalDeg": 76.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 49.34,
+     "angleToNormalDeg": 79.1,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 48.1,
+     "angleToNormalDeg": 82.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 47.65,
+     "angleToNormalDeg": 86.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 47.91,
+     "angleToNormalDeg": 89.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 46.46,
+     "angleToNormalDeg": 87.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 46.13,
+     "angleToNormalDeg": 83.8,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 47.2,
+     "angleToNormalDeg": 80.3,
+     "frontFacing": true,
+     "visibility": "grazing",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-13/front",
+   "buildingId": "lp-row-13",
+   "role": "street-front",
+   "midpointLocal": [
+    105.17,
+    74.78
+   ],
+   "outwardNormal": [
+    -0.181,
+    -0.9835
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 57,
+     "angleToNormalDeg": 78.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 58.93,
+     "angleToNormalDeg": 75.7,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 60.41,
+     "angleToNormalDeg": 72.7,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 61.88,
+     "angleToNormalDeg": 70.1,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 64.23,
+     "angleToNormalDeg": 68.1,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 67.18,
+     "angleToNormalDeg": 67.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 70.41,
+     "angleToNormalDeg": 67.9,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 73.4,
+     "angleToNormalDeg": 68.6,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 78.15,
+     "angleToNormalDeg": 69.6,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 75.15,
+     "angleToNormalDeg": 69.1,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 72.31,
+     "angleToNormalDeg": 68.6,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 69.31,
+     "angleToNormalDeg": 68.1,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 66.17,
+     "angleToNormalDeg": 68.3,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 63.42,
+     "angleToNormalDeg": 70.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 61.75,
+     "angleToNormalDeg": 73,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 60.38,
+     "angleToNormalDeg": 75.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 58.55,
+     "angleToNormalDeg": 78,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 56.62,
+     "angleToNormalDeg": 80.5,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 55.43,
+     "angleToNormalDeg": 83.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 55.03,
+     "angleToNormalDeg": 86.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 55.3,
+     "angleToNormalDeg": 89.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 53.85,
+     "angleToNormalDeg": 88,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 53.49,
+     "angleToNormalDeg": 84.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 54.51,
+     "angleToNormalDeg": 81.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  },
+  {
+   "surfaceId": "lp-row-14/front",
+   "buildingId": "lp-row-14",
+   "role": "street-front",
+   "midpointLocal": [
+    105.83,
+    67.78
+   ],
+   "outwardNormal": [
+    0.0561,
+    0.9984
+   ],
+   "status": "draft",
+   "captures": {
+    "337419198931532": {
+     "distanceM": 57.95,
+     "angleToNormalDeg": 87.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "interior-motorbike",
+      "gate-bars",
+      "person-foreground",
+      "bougainvillea-tree"
+     ]
+    },
+    "358673096644114": {
+     "distanceM": 59.54,
+     "angleToNormalDeg": 90.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "grille-bars",
+      "awning-shadow"
+     ]
+    },
+    "881304290241660": {
+     "distanceM": 60.64,
+     "angleToNormalDeg": 93.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1063484284806251": {
+     "distanceM": 61.78,
+     "angleToNormalDeg": 96.1,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    },
+    "372664001878393": {
+     "distanceM": 63.87,
+     "angleToNormalDeg": 98.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural",
+      "temple-roof"
+     ]
+    },
+    "1008501783782887": {
+     "distanceM": 66.73,
+     "angleToNormalDeg": 99.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle"
+     ]
+    },
+    "1578290136275277": {
+     "distanceM": 69.99,
+     "angleToNormalDeg": 99.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "parked-bicycle",
+      "interior-motorbike"
+     ]
+    },
+    "375805434890582": {
+     "distanceM": 73.05,
+     "angleToNormalDeg": 98.7,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "925689798974587": {
+     "distanceM": 77.91,
+     "angleToNormalDeg": 98,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "interior-motorbike",
+      "parked-bicycle",
+      "parked-car"
+     ]
+    },
+    "362177889560712": {
+     "distanceM": 74.85,
+     "angleToNormalDeg": 98.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection"
+     ]
+    },
+    "773610431448793": {
+     "distanceM": 71.96,
+     "angleToNormalDeg": 98.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "window-reflection",
+      "shutter"
+     ]
+    },
+    "1096607824673692": {
+     "distanceM": 68.92,
+     "angleToNormalDeg": 98.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "200344136454032": {
+     "distanceM": 65.82,
+     "angleToNormalDeg": 98.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-bicycle",
+      "parked-car",
+      "flags",
+      "wall-mural"
+     ]
+    },
+    "6878686365543355": {
+     "distanceM": 63.33,
+     "angleToNormalDeg": 96.2,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "308046602061256": {
+     "distanceM": 62.01,
+     "angleToNormalDeg": 93.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "hanging-lantern"
+     ]
+    },
+    "7026511420742354": {
+     "distanceM": 60.95,
+     "angleToNormalDeg": 90.6,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "gate-bars",
+      "awning-shadow",
+      "interior-motorbike",
+      "overhead-wires"
+     ]
+    },
+    "899341835241466": {
+     "distanceM": 59.43,
+     "angleToNormalDeg": 88,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "parked-truck",
+      "interior-motorbike",
+      "gate-bars"
+     ]
+    },
+    "347087154635886": {
+     "distanceM": 57.82,
+     "angleToNormalDeg": 85.3,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "bucket"
+     ]
+    },
+    "249848458097020": {
+     "distanceM": 56.98,
+     "angleToNormalDeg": 82.4,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree"
+     ]
+    },
+    "1041426900431907": {
+     "distanceM": 56.96,
+     "angleToNormalDeg": 79.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "1410822449858628": {
+     "distanceM": 57.6,
+     "angleToNormalDeg": 76.2,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole"
+     ]
+    },
+    "361895486201905": {
+     "distanceM": 55.95,
+     "angleToNormalDeg": 77.7,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "verification",
+     "occluders": [
+      "overhead-wires",
+      "bougainvillea-tree",
+      "person-foreground"
+     ]
+    },
+    "1032166334733908": {
+     "distanceM": 55.21,
+     "angleToNormalDeg": 80.9,
+     "frontFacing": true,
+     "visibility": "outside",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "flags",
+      "bougainvillea-tree",
+      "street-sign-pole",
+      "person-foreground"
+     ]
+    },
+    "3634175706844496": {
+     "distanceM": 55.86,
+     "angleToNormalDeg": 83.9,
+     "frontFacing": false,
+     "visibility": "behind",
+     "role": "build",
+     "occluders": [
+      "overhead-wires",
+      "hanging-lantern",
+      "bougainvillea-tree",
+      "flags"
+     ]
+    }
+   }
+  }
+ ]
+}

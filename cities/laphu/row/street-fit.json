@@ -1,0 +1,13 @@
+{
+  "overtureId": "442ccd1e-ec93-44c2-b100-90792dd9c6e2",
+  "schemaVersion": 2,
+  "anchor": [48.72, 71.73],
+  "basis": "Provisional village collision. Preserve the G2 gate recess, extend the two ends along the estimated main and veranda walls. The tree stem and branches are inferred beneath the G2 canopy.",
+  "rear": [[57.2,65.2],[53.9,65.2],[53.5,64.58],[53.5,59.68],[46.5,61.96]],
+  "tree": [
+    [[56.85,-0.08,70.77],[56.78,2.5,71.04],0.15,0.115],
+    [[56.78,2.5,71.04],[56.55,5.95,71.7],0.12,0.065],
+    [[56.78,2.5,71.04],[55.45,4.85,71.5],0.09,0.045],
+    [[56.7,3.12,71.16],[58.24,5.22,72.03],0.085,0.035]
+  ]
+}

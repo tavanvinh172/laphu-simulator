@@ -75,29 +75,51 @@ export function checkBuild(dir,{required=REQUIRED_FILES,maxBytes=MAX_FILE_BYTES,
 }
 // Files other commands add to a built city (extension regions, place photo textures, Mapillary furniture),
 // carried from the current city into the new one so a rebuild keeps them; city:build regenerates what it can.
-export const CARRIED=['extensions','places','furniture.json'];
+export const CARRIED=['extensions','places','furniture.json','house-poc','civic'];
 export function carryOver(from,to,{names=CARRIED,io=fs}={}){
  const kept=names.filter(n=>io.existsSync(path.join(from,n)));
  for(const n of kept)io.cpSync(path.join(from,n),path.join(to,n),{recursive:true});
  return kept;
 }
 // The registry entry keeps what those commands registered (furniture, places, their credits) unless the new
-// build sets it itself; terrain is always the new build's own.
-export function keepRegistered(prev,next){
+// build sets it itself; terrain is always the new build's own. With `exists(rel)` a file the entry points at
+// must really be in the new folder, so a rebuild never registers a house or furniture file that is gone.
+export function keepRegistered(prev,next,{exists=null}={}){
  if(!prev)return next;const out={...next,counts:{...prev.counts,...next.counts}};
- for(const [k,v] of Object.entries(prev))if(!(k in out)&&k!=='terrain')out[k]=v;
+ for(const [k,v] of Object.entries(prev))if(!(k in out)&&k!=='terrain'){
+  if(exists&&typeof v==='string'&&/\.(json|pack|png|geojson)$/i.test(v)&&!exists(v)){if(out.counts&&k in out.counts)delete out.counts[k];continue;}
+  out[k]=v;
+ }
  for(const s of (prev.attribution||'').split(/(?<=\.) (?=\p{Lu})/u))if(s&&!s.startsWith('Elevation:')&&!out.attribution.includes(s))out.attribution+=` ${s}`;
  return out;
 }
+// The registry entry must only point at files that exist in the folder about to be published
+// (the house PoC's declared atlas included), so the switch never leaves a dangling reference.
+export function validateEntryPaths(entry,dir,{io=fs}={}){
+ const missing=[];
+ for(const k of ['housePoc','furniture','reconstruction'])if(typeof entry?.[k]==='string'&&!io.existsSync(path.join(dir,entry[k])))missing.push(`${k}: ${entry[k]}`);
+ if(entry?.terrain?.file&&!io.existsSync(path.join(dir,entry.terrain.file)))missing.push(`terrain: ${entry.terrain.file}`);
+ if(typeof entry?.housePoc==='string'&&io.existsSync(path.join(dir,entry.housePoc))){
+  try{const house=JSON.parse(io.readFileSync(path.join(dir,entry.housePoc),'utf8'));
+   if(house.atlas&&!io.existsSync(path.join(path.dirname(path.join(dir,entry.housePoc)),house.atlas)))missing.push(`housePoc atlas: ${house.atlas}`);}
+  catch(error){missing.push(`housePoc unreadable: ${error.message}`);}
+ }
+ if(missing.length)throw Error(`Registry entry points at missing files (the previous version stays): ${missing.join('; ')}`);
+ return entry;
+}
 // Starts an empty staging folder. commit() checks it and swaps it in (restoring the old folder if the swap
-// fails); abort() removes it unless it was committed, so it is safe to call on every exit.
+// fails); with {keepPrevious:true} the old folder is kept until finalize(), so a failure while writing the
+// registry can rollback() to it; abort() removes the staging folder unless it was committed, so it is safe
+// to call on every exit.
 export function beginStage(root,id,{io=fs,check=checkBuild}={}){
- const p=stagePaths(root,id);let done=false;
+ const p=stagePaths(root,id);let done=false,swapped=false;
  io.rmSync(p.stage,{recursive:true,force:true});io.rmSync(p.previous,{recursive:true,force:true});io.mkdirSync(p.stage,{recursive:true});
  return {...p,
-  commit(){check(p.stage,{io});const had=io.existsSync(p.out);if(had)io.renameSync(p.out,p.previous);
+  commit({keepPrevious=false}={}){check(p.stage,{io});const had=io.existsSync(p.out);if(had)io.renameSync(p.out,p.previous);
    try{io.renameSync(p.stage,p.out);}catch(error){if(had)io.renameSync(p.previous,p.out);throw error;}
-   done=true;io.rmSync(p.previous,{recursive:true,force:true});},
+   done=true;swapped=true;if(!keepPrevious)io.rmSync(p.previous,{recursive:true,force:true});},
+  rollback(){if(!swapped)throw Error('Nothing to roll back');io.rmSync(p.out,{recursive:true,force:true});if(io.existsSync(p.previous))io.renameSync(p.previous,p.out);swapped=false;},
+  finalize(){if(swapped){io.rmSync(p.previous,{recursive:true,force:true});swapped=false;}},
   abort(){if(!done)io.rmSync(p.stage,{recursive:true,force:true});}};
 }
 
